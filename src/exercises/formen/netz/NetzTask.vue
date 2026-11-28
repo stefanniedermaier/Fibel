@@ -16,7 +16,8 @@ const squares = computed(() =>
   ),
 )
 
-// gegenueber: the squares themselves are the buttons.
+// gegenueber: the squares themselves are the buttons (tap or keyboard).
+const tappable = (key: string) => props.data.mode === 'gegenueber' && key !== props.data.marked
 const wrong = ref(new Set<string>())
 const solved = ref(false)
 watch(
@@ -28,7 +29,7 @@ watch(
 )
 
 function tap(key: string) {
-  if (props.data.mode !== 'gegenueber' || key === props.data.marked) return
+  if (!tappable(key)) return
   if (props.locked || props.revealed || solved.value || wrong.value.has(key)) return
   if (key === props.data.correctKey) {
     solved.value = true
@@ -58,7 +59,7 @@ function fill(key: string) {
       class="net"
       :viewBox="`0 0 ${width * S + 8} ${data.rows.length * S + 8}`"
       :style="{ maxWidth: `${(width * S + 8) * 1.3}px` }"
-      role="img"
+      :role="data.mode === 'gegenueber' ? 'group' : 'img'"
       aria-label="Netz aus sechs Quadraten"
     >
       <rect
@@ -71,12 +72,13 @@ function fill(key: string) {
         :fill="fill(sq.key)"
         stroke="#000"
         stroke-width="3"
-        :class="{ tap: data.mode === 'gegenueber' && sq.key !== data.marked }"
-        :role="data.mode === 'gegenueber' && sq.key !== data.marked ? 'button' : undefined"
-        :aria-label="
-          data.mode === 'gegenueber' && sq.key !== data.marked ? `Quadrat ${i + 1}` : undefined
-        "
+        :class="{ tap: tappable(sq.key) }"
+        :role="tappable(sq.key) ? 'button' : undefined"
+        :tabindex="tappable(sq.key) ? 0 : undefined"
+        :aria-label="tappable(sq.key) ? `Quadrat ${i + 1}` : undefined"
         @click="tap(sq.key)"
+        @keydown.enter.prevent="tap(sq.key)"
+        @keydown.space.prevent="tap(sq.key)"
       />
     </svg>
     <ChoiceButtons
@@ -108,6 +110,12 @@ function fill(key: string) {
 
 .tap {
   cursor: pointer;
+  outline: none;
+}
+
+.tap:focus-visible {
+  stroke: var(--accent-strong);
+  stroke-width: 7;
 }
 
 .label {

@@ -13,7 +13,9 @@ import { randomInt, shuffle, type Rng } from '@/core/random'
 import type { ProgressRecord } from '@/core/types'
 import type { ExerciseModule, LearnerContext } from '../../types'
 import { itemPart } from '../shared'
-import ReihenTask from './ReihenTask.vue'
+import { lazy } from '../../lazy'
+
+const ReihenTask = lazy(() => import('./ReihenTask.vue'))
 
 export type Shape = 'kreis' | 'quadrat' | 'dreieck' | 'stern' | 'raute'
 

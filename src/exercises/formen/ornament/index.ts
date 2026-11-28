@@ -4,7 +4,9 @@
  */
 import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import OrnamentTask from './OrnamentTask.vue'
+import { lazy } from '../../lazy'
+
+const OrnamentTask = lazy(() => import('./OrnamentTask.vue'))
 
 /** How a motif is drawn: unchanged, mirrored left-right, mirrored up-down, turned. */
 export type Lage = 'normal' | 'spiegel-x' | 'spiegel-y' | 'gedreht'

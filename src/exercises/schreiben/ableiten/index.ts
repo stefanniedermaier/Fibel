@@ -7,8 +7,11 @@ import { shuffle } from '@/core/random'
 import type { Word } from '@/core/types'
 import type { ExerciseModule } from '../../types'
 import { findWord, gradeWords, itemId, writingPool, type SchreibenParams } from '../shared'
-import WahlTask, { type WahlData } from '../schreibung/WahlTask.vue'
+import type { WahlData } from '../schreibung/WahlTask.vue'
 import { textChoices } from '../../choices'
+import { lazy } from '../../lazy'
+
+const WahlTask = lazy(() => import('../schreibung/WahlTask.vue'))
 
 const HARD: Record<string, string> = { b: 'p', d: 't', g: 'k' }
 

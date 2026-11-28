@@ -5,7 +5,9 @@
  */
 import type { ExerciseModule } from '../../types'
 import { THEMEN, getThema, type SacheParams, type Suchbild } from '../shared'
-import SuchbildTask from './SuchbildTask.vue'
+import { lazy } from '../../lazy'
+
+const SuchbildTask = lazy(() => import('./SuchbildTask.vue'))
 
 export interface SuchbildData {
   scene: Suchbild

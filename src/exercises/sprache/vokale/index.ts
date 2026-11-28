@@ -7,7 +7,9 @@ import { lauttreu } from '@/core/words'
 import type { Word } from '@/core/types'
 import type { ExerciseModule, LearnerContext } from '../../types'
 import { findWord, itemId, readingPool, spoken } from '../../lesen/shared'
-import VokaleTask from './VokaleTask.vue'
+import { lazy } from '../../lazy'
+
+const VokaleTask = lazy(() => import('./VokaleTask.vue'))
 
 export interface VokaleData {
   letters: string[]

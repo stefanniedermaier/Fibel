@@ -3,7 +3,9 @@ import { resolveListenWords } from '@/core/hoeren'
 import { numberWord } from '@/core/numbers'
 import type { ExerciseModule, LearnerContext } from '../../types'
 import { gradeWords, itemId, type LesenParams } from '../shared'
-import SilbenKlatschenTask from './SilbenKlatschenTask.vue'
+import { lazy } from '../../lazy'
+
+const SilbenKlatschenTask = lazy(() => import('./SilbenKlatschenTask.vue'))
 
 interface Clappable {
   id: string

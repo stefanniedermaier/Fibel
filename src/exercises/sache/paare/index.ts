@@ -4,9 +4,11 @@
  */
 import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import BildWahlTask from '@/components/BildWahlTask.vue'
 import { capitalize } from '@/core/text'
 import { getBegriff, getThema, type SacheData, type SacheParams } from '../shared'
+import { lazy } from '../../lazy'
+
+const BildWahlTask = lazy(() => import('@/components/BildWahlTask.vue'))
 
 export const paare: ExerciseModule<SacheParams, SacheData> = {
   id: 'sache.paare',

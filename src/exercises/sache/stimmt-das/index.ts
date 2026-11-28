@@ -3,8 +3,10 @@
  * stehen."), the child taps thumbs up or down; then the rule is spoken.
  */
 import type { ExerciseModule } from '../../types'
-import BildWahlTask from '@/components/BildWahlTask.vue'
 import { getThema, type SacheData, type SacheParams } from '../shared'
+import { lazy } from '../../lazy'
+
+const BildWahlTask = lazy(() => import('@/components/BildWahlTask.vue'))
 
 export const stimmtDas: ExerciseModule<SacheParams, SacheData> = {
   id: 'sache.stimmt-das',

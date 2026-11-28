@@ -5,7 +5,9 @@
  */
 import type { ExerciseModule } from '../../types'
 import { findPlain, readablePlain } from '../shared'
-import GrossKleinTask from './GrossKleinTask.vue'
+import { lazy } from '../../lazy'
+
+const GrossKleinTask = lazy(() => import('./GrossKleinTask.vue'))
 
 export interface GrossKleinData {
   /** The words in small letters (punctuation stays at the last word). */

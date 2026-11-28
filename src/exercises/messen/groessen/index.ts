@@ -5,7 +5,9 @@
  */
 import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import AblesenTask from './AblesenTask.vue'
+import { lazy } from '../../lazy'
+
+const AblesenTask = lazy(() => import('./AblesenTask.vue'))
 
 export type Instrument = 'lineal' | 'waage' | 'messbecher'
 

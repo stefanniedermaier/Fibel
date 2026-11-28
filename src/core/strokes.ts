@@ -51,11 +51,54 @@ export const LINES = { top: 0, middle: 50, base: 100, bottom: 140 } as const
 /** Gap between letters of a multigraph. */
 export const LETTER_GAP = 16
 
-export const SCRIPTS: Record<string, Script> = {
-  druckschrift: druckschrift as unknown as Script,
-  'vereinfachte-ausgangsschrift': vereinfachteAusgangsschrift as unknown as Script,
-  schulausgangsschrift: schulausgangsschrift as unknown as Script,
+const SEGMENT_SIZE = { l: 4, a: 6, c: 8, p: 2 } as const
+
+const isNumbers = (v: unknown, n: number) =>
+  Array.isArray(v) && v.length === n && v.every((x) => typeof x === 'number' && Number.isFinite(x))
+
+function isSegment(v: unknown): v is Segment {
+  if (typeof v !== 'object' || v === null) return false
+  const [key, ...more] = Object.keys(v)
+  return (
+    more.length === 0 &&
+    key !== undefined &&
+    key in SEGMENT_SIZE &&
+    isNumbers((v as Record<string, unknown>)[key], SEGMENT_SIZE[key as keyof typeof SEGMENT_SIZE])
+  )
 }
+
+const isStroke = (v: unknown): v is Stroke => Array.isArray(v) && v.length > 0 && v.every(isSegment)
+const isOptionalNumber = (v: unknown) => v === undefined || typeof v === 'number'
+
+/**
+ * Checks a script's JSON when it is loaded, so a broken template fails at once (and in
+ * the tests) instead of while a child is tracing.
+ */
+export function parseScript(raw: unknown): Script {
+  const s = raw as Partial<Script> | null
+  if (typeof s?.id !== 'string' || typeof s.name !== 'string' || typeof s.glyphs !== 'object')
+    throw new Error('Schrift: id, name oder glyphs fehlt')
+  for (const [ch, value] of Object.entries(s.glyphs)) {
+    const g = value as Partial<Glyph>
+    const ok =
+      typeof g.w === 'number' &&
+      Array.isArray(g.strokes) &&
+      g.strokes.every(isStroke) &&
+      isOptionalNumber(g.ein) &&
+      isOptionalNumber(g.aus) &&
+      isOptionalNumber(g.einSegs) &&
+      (g.einAlt === undefined || Object.values(g.einAlt).every(isStroke))
+    if (!ok) throw new Error(`Schrift ${s.id}: Buchstabe „${ch}“ ist fehlerhaft`)
+  }
+  return s as Script
+}
+
+export const SCRIPTS: Record<string, Script> = Object.fromEntries(
+  [druckschrift, vereinfachteAusgangsschrift, schulausgangsschrift].map((raw) => {
+    const script = parseScript(raw)
+    return [script.id, script]
+  }),
+)
 
 /** The two connected scripts taught in grade 2 (the parents choose one). */
 export type Schreibschrift = 'va' | 'sas'

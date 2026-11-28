@@ -5,7 +5,9 @@
  */
 import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import LaengenTask from './LaengenTask.vue'
+import { lazy } from '../../lazy'
+
+const LaengenTask = lazy(() => import('./LaengenTask.vue'))
 
 export type LaengenFrage = 'laenger' | 'kuerzer' | 'laengster' | 'kuerzester'
 

@@ -33,6 +33,8 @@ function tap(stelle: SuchStelle) {
   }
 }
 
+const LABEL: Record<string, string> = { right: ', richtig', wrong: ', falsch' }
+
 function state(key: string): string | undefined {
   if (found.value === key || (props.revealed && props.data.correct.includes(key))) return 'right'
   return wrong.value.has(key) ? 'wrong' : undefined
@@ -120,12 +122,18 @@ const stripes = (box: SuchStelle['box']) =>
       </template>
 
       <!-- Places -->
+      <!-- Neutral names ("Stelle 1"), so a screen reader does not give the answer away. -->
       <g
-        v-for="s in data.scene.stellen"
+        v-for="(s, i) in data.scene.stellen"
         :key="s.key"
         class="stelle"
         :class="state(s.key)"
+        role="button"
+        tabindex="0"
+        :aria-label="`Stelle ${i + 1}${LABEL[state(s.key) ?? ''] ?? ''}`"
         @click="tap(s)"
+        @keydown.enter.prevent="tap(s)"
+        @keydown.space.prevent="tap(s)"
       >
         <template v-if="s.form === 'zebra'">
           <rect
@@ -208,6 +216,12 @@ const stripes = (box: SuchStelle['box']) =>
 
 .stelle {
   cursor: pointer;
+  outline: none;
+}
+
+.stelle:focus-visible .hit {
+  stroke: var(--accent-strong);
+  stroke-width: 6;
 }
 
 .hit {

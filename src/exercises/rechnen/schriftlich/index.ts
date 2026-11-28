@@ -10,7 +10,9 @@ import { numberWord } from '@/core/numbers'
 import type { Rng } from '@/core/random'
 import type { ExerciseModule } from '../../types'
 import { itemPart } from '../shared'
-import SchriftlichTask from './SchriftlichTask.vue'
+import { lazy } from '../../lazy'
+
+const SchriftlichTask = lazy(() => import('./SchriftlichTask.vue'))
 
 export interface SchriftlichParams {
   op: '+' | '-'

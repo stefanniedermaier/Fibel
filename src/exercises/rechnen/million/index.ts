@@ -9,7 +9,9 @@
  */
 import { pickOne, shuffle, type Rng } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import MillionTask from './MillionTask.vue'
+import { lazy } from '../../lazy'
+
+const MillionTask = lazy(() => import('./MillionTask.vue'))
 
 export type MillionMode = 'tafel' | 'hoeren' | 'stelle' | 'runden' | 'strahl' | 'ordnen'
 

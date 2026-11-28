@@ -9,8 +9,10 @@ import mehrschritt from '@/data/basis/klasse-4/sachaufgaben.json'
 import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
 import { itemPart } from '../shared'
-import SachaufgabenTask from './SachaufgabenTask.vue'
 import { textChoices } from '../../choices'
+import { lazy } from '../../lazy'
+
+const SachaufgabenTask = lazy(() => import('./SachaufgabenTask.vue'))
 
 export type SachOp = '+' | '-' | '·' | ':'
 

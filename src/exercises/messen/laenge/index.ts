@@ -5,7 +5,9 @@
 import { numberWord } from '@/core/numbers'
 import type { ExerciseModule } from '../../types'
 import { textChoices as choices } from '../../choices'
-import LinealTask from './LinealTask.vue'
+import { lazy } from '../../lazy'
+
+const LinealTask = lazy(() => import('./LinealTask.vue'))
 
 // --- Lineal ---------------------------------------------------------------------
 

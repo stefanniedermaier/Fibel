@@ -7,7 +7,9 @@ import type { ExerciseModule, LearnerContext } from '../../types'
 import { readableWords } from '../../lesen/shared'
 import { findWord, itemId, spoken, writingPool, type SchreibenParams } from '../shared'
 import { tippenData, type TippenData } from '../tippen'
-import AbschreibenTask from './AbschreibenTask.vue'
+import { lazy } from '../../lazy'
+
+const AbschreibenTask = lazy(() => import('./AbschreibenTask.vue'))
 
 export interface AbschreibenData extends TippenData {
   merkwort: boolean

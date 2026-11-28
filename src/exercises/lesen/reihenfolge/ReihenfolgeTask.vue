@@ -45,7 +45,9 @@ function tap(index: number) {
         type="button"
         class="picture"
         :class="{ done: p.number, shake: shaking === p.index }"
-        :aria-label="`Bild ${i + 1}`"
+        :aria-label="
+          data.texts ? undefined : `Bild ${i + 1}${p.number ? `, Nummer ${p.number}` : ''}`
+        "
         @click="tap(p.index)"
       >
         <EmojiPicture :code="p.image" :size="data.texts ? 48 : 80" />

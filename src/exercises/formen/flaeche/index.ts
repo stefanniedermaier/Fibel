@@ -5,7 +5,9 @@
  */
 import { shuffle, type Rng } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import FlaecheTask from './FlaecheTask.vue'
+import { lazy } from '../../lazy'
+
+const FlaecheTask = lazy(() => import('./FlaecheTask.vue'))
 
 export const GRID_W = 5
 export const GRID_H = 5

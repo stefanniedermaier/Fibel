@@ -70,6 +70,9 @@ describe('Rechenzeichen beim Vorlesen', () => {
     expect(spokenSigns('(34 + 26) : 2 = 30')).toBe('34 + 26 geteilt durch 2 = 30')
     expect(spokenSigns('7 · 8 − 6')).toBe('7 mal 8 minus 6')
     expect(spokenSigns('Hör zu: 9:05')).toBe('Hör zu: 9:05')
+    expect(spokenSigns('Merke : das gilt (fast) immer')).toBe('Merke : das gilt (fast) immer')
+    expect(spokenSigns('12 · (3 + 4) = ?')).toBe('12 mal 3 + 4 = ?')
+    expect(spokenSigns('_ : 4 = 6')).toBe('_ geteilt durch 4 = 6')
   })
 })
 

@@ -6,9 +6,11 @@ import { capitalize } from '@/core/text'
 import daten from '@/data/basis/klasse-2/koerper.json'
 import { numberWord } from '@/core/numbers'
 import { shuffle } from '@/core/random'
-import BildWahlTask from '@/components/BildWahlTask.vue'
 import type { SacheData } from '@/exercises/sache/shared'
 import type { ExerciseModule } from '../../types'
+import { lazy } from '../../lazy'
+
+const BildWahlTask = lazy(() => import('@/components/BildWahlTask.vue'))
 
 export interface Koerper {
   id: string

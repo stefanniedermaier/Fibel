@@ -4,10 +4,13 @@
  * fractions, time, prices, estimates).
  */
 import { numberWord } from '@/core/numbers'
-import WahlTask, { type WahlData } from '@/exercises/schreiben/schreibung/WahlTask.vue'
+import type { WahlData } from '@/exercises/schreiben/schreibung/WahlTask.vue'
 import type { ExerciseModule } from '../../types'
 import { textChoices as choices } from '../../choices'
 import { HILFE, sayUnits, solved, UMRECHNUNGEN, type GroessenArt } from './tabelle'
+import { lazy } from '../../lazy'
+
+const WahlTask = lazy(() => import('@/exercises/schreiben/schreibung/WahlTask.vue'))
 
 export interface UmrechnenParams {
   /** Grade 3: money, lengths, weights, capacity, fractions, time (default: m and cm). */

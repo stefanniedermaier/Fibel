@@ -13,7 +13,9 @@ import {
   type Op,
 } from '../shared'
 import { numberWord } from '@/core/numbers'
-import PlusMinusTask from './PlusMinusTask.vue'
+import { lazy } from '../../lazy'
+
+const PlusMinusTask = lazy(() => import('./PlusMinusTask.vue'))
 
 export interface PlusMinusParams {
   max: number

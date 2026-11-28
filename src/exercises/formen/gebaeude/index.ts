@@ -9,7 +9,9 @@
 import { numberWord } from '@/core/numbers'
 import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import GebaeudeTask from './GebaeudeTask.vue'
+import { lazy } from '../../lazy'
+
+const GebaeudeTask = lazy(() => import('./GebaeudeTask.vue'))
 
 /** Rows from back to front, numbers = cubes per square (0 = empty). */
 export type Plan = number[][]

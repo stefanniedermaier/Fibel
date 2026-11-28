@@ -4,7 +4,9 @@
  */
 import { shuffle, type Rng } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import SymmetrieTask from './SymmetrieTask.vue'
+import { lazy } from '../../lazy'
+
+const SymmetrieTask = lazy(() => import('./SymmetrieTask.vue'))
 
 export const COLS = 6
 export const ROWS = 6

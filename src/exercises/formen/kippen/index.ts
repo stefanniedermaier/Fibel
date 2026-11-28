@@ -5,7 +5,9 @@
  */
 import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import KippenTask from './KippenTask.vue'
+import { lazy } from '../../lazy'
+
+const KippenTask = lazy(() => import('./KippenTask.vue'))
 
 export type Richtung = 'rechts' | 'links' | 'vorne' | 'hinten'
 

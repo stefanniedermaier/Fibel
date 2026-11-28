@@ -11,7 +11,9 @@ import {
   withImage,
   type LesenParams,
 } from '../shared'
-import WortBildTask from './WortBildTask.vue'
+import { lazy } from '../../lazy'
+
+const WortBildTask = lazy(() => import('./WortBildTask.vue'))
 
 export interface WortBildData {
   syllables: string[]

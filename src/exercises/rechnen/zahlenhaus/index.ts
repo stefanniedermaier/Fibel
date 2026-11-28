@@ -4,7 +4,9 @@ import { numberWord } from '@/core/numbers'
 import { randomInt } from '@/core/random'
 import type { ExerciseModule } from '../../types'
 import { itemPart } from '../shared'
-import ZahlenhausTask from './ZahlenhausTask.vue'
+import { lazy } from '../../lazy'
+
+const ZahlenhausTask = lazy(() => import('./ZahlenhausTask.vue'))
 
 export interface ZahlenhausParams {
   max: number

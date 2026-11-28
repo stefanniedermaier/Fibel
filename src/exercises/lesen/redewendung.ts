@@ -4,9 +4,12 @@
  * mean? One meaning and two that take the words literally.
  */
 import daten from '@/data/basis/klasse-4/redewendungen.json'
-import WahlTask, { type WahlData } from '@/exercises/schreiben/schreibung/WahlTask.vue'
+import type { WahlData } from '@/exercises/schreiben/schreibung/WahlTask.vue'
 import type { ExerciseModule } from '../types'
 import { textChoices } from '../choices'
+import { lazy } from '../lazy'
+
+const WahlTask = lazy(() => import('@/exercises/schreiben/schreibung/WahlTask.vue'))
 
 export interface Redewendung {
   id: string

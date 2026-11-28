@@ -7,7 +7,9 @@ import { numberWord } from '@/core/numbers'
 import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
 import { itemPart } from '../shared'
-import ZahlenstrahlTask from './ZahlenstrahlTask.vue'
+import { lazy } from '../../lazy'
+
+const ZahlenstrahlTask = lazy(() => import('./ZahlenstrahlTask.vue'))
 
 export interface ZahlenstrahlParams {
   max: number

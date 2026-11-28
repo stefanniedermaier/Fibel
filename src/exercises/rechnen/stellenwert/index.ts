@@ -8,7 +8,9 @@ import { numberWord } from '@/core/numbers'
 import { shuffle, type Rng } from '@/core/random'
 import type { ExerciseModule } from '../../types'
 import { itemPart } from '../shared'
-import StellenwertTask from './StellenwertTask.vue'
+import { lazy } from '../../lazy'
+
+const StellenwertTask = lazy(() => import('./StellenwertTask.vue'))
 
 export interface StellenwertParams {
   max: number

@@ -5,10 +5,13 @@
 import luecken from '@/data/basis/klasse-2/luecken.json'
 import sprache3 from '@/data/basis/klasse-3/sprache.json'
 
-import WahlTask, { type WahlData } from '@/exercises/schreiben/schreibung/WahlTask.vue'
+import type { WahlData } from '@/exercises/schreiben/schreibung/WahlTask.vue'
 import type { ExerciseModule } from '../../types'
 import { itemId } from '../shared'
 import { textChoices } from '../../choices'
+import { lazy } from '../../lazy'
+
+const WahlTask = lazy(() => import('@/exercises/schreiben/schreibung/WahlTask.vue'))
 
 export interface Lueckensatz {
   id: string

@@ -4,7 +4,9 @@
  */
 import type { Rng } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import PfeilwegTask from './PfeilwegTask.vue'
+import { lazy } from '../../lazy'
+
+const PfeilwegTask = lazy(() => import('./PfeilwegTask.vue'))
 
 export const SIZE = 5
 export type Pfeil = 'hoch' | 'runter' | 'links' | 'rechts'

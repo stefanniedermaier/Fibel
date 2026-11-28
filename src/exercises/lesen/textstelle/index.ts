@@ -5,7 +5,9 @@
 import { splitSentences } from '@/core/saetze'
 import type { ExerciseModule } from '../../types'
 import { textsFor } from '../text-fragen'
-import TextstelleTask from './TextstelleTask.vue'
+import { lazy } from '../../lazy'
+
+const TextstelleTask = lazy(() => import('./TextstelleTask.vue'))
 
 export interface TextstelleData {
   sentences: string[]

@@ -9,8 +9,11 @@ import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
 import { itemPart } from '../../rechnen/shared'
 import { digital, fromTotal, spokenTime } from '../time'
-import UhrWahlTask, { type UhrWahlData } from '../digital/UhrWahlTask.vue'
+import type { UhrWahlData } from '../digital/UhrWahlTask.vue'
 import { textChoices } from '../../choices'
+import { lazy } from '../../lazy'
+
+const UhrWahlTask = lazy(() => import('../digital/UhrWahlTask.vue'))
 
 export interface ZeitspanneParams {
   mode: 'spaeter' | 'frueher' | 'dauer'

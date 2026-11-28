@@ -9,7 +9,9 @@ import { numberWord } from '@/core/numbers'
 import { pickOne, shuffle, type Rng } from '@/core/random'
 import type { ShapeKind } from '@/components/shapes'
 import type { ExerciseModule } from '../../types'
-import ErkennenTask from './ErkennenTask.vue'
+import { lazy } from '../../lazy'
+
+const ErkennenTask = lazy(() => import('./ErkennenTask.vue'))
 
 export interface ErkennenParams {
   mode: 'name' | 'ecken'

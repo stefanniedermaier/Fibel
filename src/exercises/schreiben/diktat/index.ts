@@ -15,7 +15,9 @@ import type { ExerciseModule, LearnerContext } from '../../types'
 import { readableWords } from '../../lesen/shared'
 import { itemId } from '../shared'
 import { type TippenData } from '../tippen'
-import TippenTask from '../tippen/TippenTask.vue'
+import { lazy } from '../../lazy'
+
+const TippenTask = lazy(() => import('../tippen/TippenTask.vue'))
 
 export interface DiktatParams {
   /** 'haeufig': the frequent words of grade 2 (S2-9), with an example phrase. */

@@ -2,7 +2,9 @@
 import { numberWord } from '@/core/numbers'
 import type { ExerciseModule } from '../../types'
 import { itemPart } from '../shared'
-import MengeLegenTask from './MengeLegenTask.vue'
+import { lazy } from '../../lazy'
+
+const MengeLegenTask = lazy(() => import('./MengeLegenTask.vue'))
 
 export interface MengeLegenParams {
   max: number

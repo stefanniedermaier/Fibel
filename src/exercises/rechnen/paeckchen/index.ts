@@ -11,7 +11,9 @@ import { numberWord } from '@/core/numbers'
 import { pickOne, type Rng } from '@/core/random'
 import type { ExerciseModule } from '../../types'
 import { itemPart, shownOp, spokenArithmetic, type Arithmetic } from '../shared'
-import PaeckchenTask from './PaeckchenTask.vue'
+import { lazy } from '../../lazy'
+
+const PaeckchenTask = lazy(() => import('./PaeckchenTask.vue'))
 
 export type Strategie =
   | 'verdoppeln'

@@ -7,7 +7,9 @@
 import { rad } from '@/core/geometry'
 import { pickOne, shuffle, type Rng } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import WinkelTask from './WinkelTask.vue'
+import { lazy } from '../../lazy'
+
+const WinkelTask = lazy(() => import('./WinkelTask.vue'))
 
 export interface WinkelParams {
   mode: 'winkel' | 'figur'

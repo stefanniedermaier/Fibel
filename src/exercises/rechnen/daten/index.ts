@@ -5,7 +5,9 @@
  */
 import { shuffle, type Rng } from '@/core/random'
 import type { ExerciseModule, LearnerContext } from '../../types'
-import DatenTask from './DatenTask.vue'
+import { lazy } from '../../lazy'
+
+const DatenTask = lazy(() => import('./DatenTask.vue'))
 
 export const SORTEN = [
   { id: 'apfel', image: '1F34E', name: 'Äpfel', wen: 'Äpfel' },

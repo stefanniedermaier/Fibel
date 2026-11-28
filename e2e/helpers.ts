@@ -13,7 +13,7 @@ export function watchErrors(page: Page): string[] {
 }
 
 /** Fails on accessibility violations (WCAG 2.1 A/AA) that axe can detect. */
-export async function expectAccessible(page: Page) {
+export async function expectAccessible(page: Page, where = 'axe-Verstöße') {
   const result = await new AxeBuilder({ page })
     .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
     .analyze()
@@ -21,7 +21,7 @@ export async function expectAccessible(page: Page) {
     (v) =>
       `${v.id} (${v.impact}): ${v.help} – ${v.nodes.map((n) => n.target.join(' ')).join(', ')}`,
   )
-  expect(summary, 'axe-Verstöße').toEqual([])
+  expect(summary, where).toEqual([])
 }
 
 /** Passes the parent gate: hold the button, then solve the multiplication. */
@@ -38,12 +38,21 @@ export async function passParentGate(page: Page) {
   await page.getByRole('button', { name: 'Fertig' }).click()
 }
 
-/** Sets the app up with one profile (first start) and ends on the home screen. */
-export async function createProfile(page: Page, name = 'Testkind') {
+/**
+ * Sets the app up with one profile (first start) and ends on the home screen. With
+ * `grade` the profile is for that grade, with all teaching units switched on.
+ */
+export async function createProfile(page: Page, name = 'Testkind', grade?: number) {
   await page.goto('./')
   await page.getByRole('link', { name: 'App einrichten' }).click()
   await passParentGate(page)
   await page.getByRole('textbox').first().fill(name)
+  if (grade) {
+    await page.locator('select:has(option[value="3"])').first().selectOption(String(grade))
+    await expect(page.locator('fieldset.units').first()).toBeVisible()
+    for (const box of await page.locator('fieldset.units input[type=checkbox]').all())
+      await box.check()
+  }
   await page.getByRole('button', { name: 'Speichern' }).click()
   // Saving ends in the parent area; only then go to the child's home screen.
   await page.waitForURL(/#\/eltern$/)

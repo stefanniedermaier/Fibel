@@ -51,6 +51,7 @@ const months = MONATE.map((name, m) => {
     d: segment(92, 145, m * 30, m * 30 + 30),
     fill: COLORS[seasonOfMonth(m).id]![1],
     label: name.slice(0, 3),
+    name,
     x,
     y,
   }
@@ -65,6 +66,7 @@ const seasons = JAHRESZEITEN.map((s, i) => {
     d: segment(18, 88, a, a + 90),
     fill: COLORS[s.id]![0],
     image: `${import.meta.env.BASE_URL}img/openmoji/${s.image}.svg`,
+    name: s.title.replace(/^der /, ''),
     x,
     y,
   }
@@ -82,6 +84,9 @@ function tap(ring: JahreskreisData['ring'], key: string) {
   }
 }
 
+/** Only the ring of the question can be tapped (or used with the keyboard). */
+const active = (ring: JahreskreisData['ring']) => ring === props.data.ring
+
 function state(ring: JahreskreisData['ring'], key: string): string {
   if (ring !== props.data.ring) return 'off'
   if ((found.value || props.revealed) && key === props.data.correctKey) return 'right'
@@ -97,7 +102,12 @@ function state(ring: JahreskreisData['ring'], key: string): string {
         :key="m.key"
         class="seg"
         :class="state('monat', m.key)"
+        :role="active('monat') ? 'button' : undefined"
+        :tabindex="active('monat') ? 0 : undefined"
+        :aria-label="active('monat') ? m.name : undefined"
         @click="tap('monat', m.key)"
+        @keydown.enter.prevent="tap('monat', m.key)"
+        @keydown.space.prevent="tap('monat', m.key)"
       >
         <path :d="m.d" :fill="m.fill" stroke="#000" stroke-width="1.5" />
         <text :x="m.x" :y="m.y" text-anchor="middle" dominant-baseline="central">
@@ -109,7 +119,12 @@ function state(ring: JahreskreisData['ring'], key: string): string {
         :key="s.key"
         class="seg"
         :class="state('jahreszeit', s.key)"
+        :role="active('jahreszeit') ? 'button' : undefined"
+        :tabindex="active('jahreszeit') ? 0 : undefined"
+        :aria-label="active('jahreszeit') ? s.name : undefined"
         @click="tap('jahreszeit', s.key)"
+        @keydown.enter.prevent="tap('jahreszeit', s.key)"
+        @keydown.space.prevent="tap('jahreszeit', s.key)"
       >
         <path :d="s.d" :fill="s.fill" stroke="#000" stroke-width="1.5" />
         <image :href="s.image" :x="s.x - 20" :y="s.y - 20" width="40" height="40" />
@@ -133,6 +148,12 @@ function state(ring: JahreskreisData['ring'], key: string): string {
 
 .seg {
   cursor: pointer;
+  outline: none;
+}
+
+.seg:focus-visible path {
+  stroke: var(--accent-strong);
+  stroke-width: 5;
 }
 
 .seg text {

@@ -3,8 +3,11 @@
  * halbschriftlich oder schriftlich"): only clear cases – round numbers in the head,
  * big uneven ones in writing. Halbschriftlich is left out, it is never the only answer.
  */
-import WahlTask, { type WahlData } from '@/exercises/schreiben/schreibung/WahlTask.vue'
+import type { WahlData } from '@/exercises/schreiben/schreibung/WahlTask.vue'
 import type { ExerciseModule } from '../../types'
+import { lazy } from '../../lazy'
+
+const WahlTask = lazy(() => import('@/exercises/schreiben/schreibung/WahlTask.vue'))
 
 export const WAHL = [
   { task: '3000 + 4000', key: 'kopf' },

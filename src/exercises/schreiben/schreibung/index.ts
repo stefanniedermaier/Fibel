@@ -9,8 +9,11 @@ import { shuffle } from '@/core/random'
 import type { Word } from '@/core/types'
 import type { ExerciseModule } from '../../types'
 import { findWord, gradeWords, itemId, spoken, writingPool, type SchreibenParams } from '../shared'
-import WahlTask, { type WahlData } from './WahlTask.vue'
+import type { WahlData } from './WahlTask.vue'
 import { textChoices } from '../../choices'
+import { lazy } from '../../lazy'
+
+const WahlTask = lazy(() => import('./WahlTask.vue'))
 
 const V = 'aeiouäöü'
 

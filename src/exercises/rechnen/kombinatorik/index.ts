@@ -5,7 +5,9 @@
 import { numberWord } from '@/core/numbers'
 import { pickOne, shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import KombinatorikTask from './KombinatorikTask.vue'
+import { lazy } from '../../lazy'
+
+const KombinatorikTask = lazy(() => import('./KombinatorikTask.vue'))
 
 export const THEMEN = [
   {

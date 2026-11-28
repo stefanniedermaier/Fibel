@@ -8,7 +8,9 @@ import { capitalize } from '@/core/text'
 import lage from '@/data/common/lage.json'
 import { pickOne, shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import LageTask from './LageTask.vue'
+import { lazy } from '../../lazy'
+
+const LageTask = lazy(() => import('./LageTask.vue'))
 
 export type Relation =
   'links' | 'rechts' | 'ueber' | 'unter' | 'zwischen' | 'links-neben' | 'rechts-neben'

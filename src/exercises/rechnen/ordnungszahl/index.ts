@@ -6,9 +6,11 @@
 import lage from '@/data/common/lage.json'
 import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import LageTask from '../../formen/lage/LageTask.vue'
 import type { LageData } from '../../formen/lage'
 import { itemPart } from '../shared'
+import { lazy } from '../../lazy'
+
+const LageTask = lazy(() => import('../../formen/lage/LageTask.vue'))
 
 export const ORDINALS = ['erste', 'zweite', 'dritte', 'vierte', 'fünfte']
 

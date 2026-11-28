@@ -6,7 +6,9 @@
 import { capitalize } from '@/core/text'
 import type { ExerciseModule } from '../../types'
 import { MONATE } from '../../uhr/kalender'
-import JahreskreisTask from './JahreskreisTask.vue'
+import { lazy } from '../../lazy'
+
+const JahreskreisTask = lazy(() => import('./JahreskreisTask.vue'))
 
 export const JAHRESZEITEN = [
   { id: 'fruehling', title: 'der Frühling', image: '1F338', months: [2, 3, 4] },

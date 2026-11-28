@@ -7,8 +7,11 @@
  * - `anna`: ANNA numbers (4554) and their difference with the reversed number.
  */
 import { pickOne, shuffle, type Rng } from '@/core/random'
-import WahlTask, { type WahlData } from '@/exercises/schreiben/schreibung/WahlTask.vue'
+import type { WahlData } from '@/exercises/schreiben/schreibung/WahlTask.vue'
 import type { ExerciseModule } from '../types'
+import { lazy } from '../lazy'
+
+const WahlTask = lazy(() => import('@/exercises/schreiben/schreibung/WahlTask.vue'))
 
 export interface TeilerParams {
   mode: 'teiler' | 'vielfache' | 'folge' | 'anna'

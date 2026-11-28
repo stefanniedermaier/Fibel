@@ -5,7 +5,9 @@
  */
 import type { ExerciseModule } from '../../types'
 import { findPlain, readablePlain } from '../shared'
-import SatzzeichenTask from './SatzzeichenTask.vue'
+import { lazy } from '../../lazy'
+
+const SatzzeichenTask = lazy(() => import('./SatzzeichenTask.vue'))
 
 export interface SatzzeichenData {
   text: string

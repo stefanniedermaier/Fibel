@@ -7,8 +7,10 @@
  */
 import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import MassstabTask from './MassstabTask.vue'
 import { textChoices } from '../../choices'
+import { lazy } from '../../lazy'
+
+const MassstabTask = lazy(() => import('./MassstabTask.vue'))
 
 /** A figure as rows of '#' on squared paper. */
 export type Figur = string[]

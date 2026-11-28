@@ -1,5 +1,5 @@
 <script setup lang="ts" generic="T extends { key: string }">
-import { ref, watch } from 'vue'
+import { onMounted, ref, watch } from 'vue'
 
 // Answer buttons shared by the exercises: a wrong choice shakes and gets greyed out,
 // the right one turns green; when the solution is revealed it pulses.
@@ -13,7 +13,8 @@ const props = withDefaults(
     minWidth?: number
     /**
      * For buttons without text (pictures, shapes): accessible names "Bild 1", "Bild 2" …
-     * A neutral name, so a screen reader does not give the answer away.
+     * A neutral name, so a screen reader does not give the answer away. Buttons that
+     * show text keep it as their name.
      */
     labelPrefix?: string
   }>(),
@@ -21,6 +22,16 @@ const props = withDefaults(
 )
 const emit = defineEmits<{ answer: [correct: boolean] }>()
 defineSlots<{ default(props: { option: T }): unknown }>()
+
+// Which buttons show no text (only those get the neutral name).
+const buttons: (HTMLButtonElement | undefined)[] = []
+const textless = ref<boolean[]>([])
+function measure() {
+  const now = props.options.map((_, i) => !buttons[i]?.textContent?.trim())
+  if (now.join() !== textless.value.join()) textless.value = now
+}
+onMounted(measure)
+watch(() => props.options, measure, { flush: 'post' })
 
 const wrong = ref(new Set<string>())
 const shaking = ref<string>()
@@ -54,7 +65,8 @@ function choose(option: T) {
       v-for="(option, i) in options"
       :key="option.key"
       class="choice"
-      :aria-label="labelPrefix ? `${labelPrefix} ${i + 1}` : undefined"
+      :ref="(el) => (buttons[i] = (el as HTMLButtonElement | null) ?? undefined)"
+      :aria-label="labelPrefix && textless[i] ? `${labelPrefix} ${i + 1}` : undefined"
       :class="{
         wrong: wrong.has(option.key),
         correct: (solved || revealed) && option.key === correctKey,

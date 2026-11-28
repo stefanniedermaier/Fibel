@@ -5,9 +5,11 @@
  */
 import zusammensetzungen from '@/data/basis/klasse-1/zusammensetzungen.json'
 import { shuffle } from '@/core/random'
-import BildWahlTask from '@/components/BildWahlTask.vue'
 import type { SacheData } from '@/exercises/sache/shared'
 import type { ExerciseModule } from '../../types'
+import { lazy } from '../../lazy'
+
+const BildWahlTask = lazy(() => import('@/components/BildWahlTask.vue'))
 
 export interface Zusammensetzung {
   id: string

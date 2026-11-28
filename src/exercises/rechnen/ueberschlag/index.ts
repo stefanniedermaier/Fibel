@@ -6,8 +6,11 @@
 import { numberWord } from '@/core/numbers'
 import { randomInt, shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import WahlTask, { type WahlData } from '@/exercises/schreiben/schreibung/WahlTask.vue'
+import type { WahlData } from '@/exercises/schreiben/schreibung/WahlTask.vue'
 import { itemPart } from '../shared'
+import { lazy } from '../../lazy'
+
+const WahlTask = lazy(() => import('@/exercises/schreiben/schreibung/WahlTask.vue'))
 
 export interface UeberschlagParams {
   mode: 'ungefaehr' | 'pruefen'

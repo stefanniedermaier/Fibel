@@ -11,7 +11,9 @@ import {
   withImage,
   type LesenParams,
 } from '../shared'
-import BildWortTask from './BildWortTask.vue'
+import { lazy } from '../../lazy'
+
+const BildWortTask = lazy(() => import('./BildWortTask.vue'))
 
 export interface BildWortData {
   image: string

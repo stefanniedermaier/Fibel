@@ -7,8 +7,11 @@ import { numberWord } from '@/core/numbers'
 import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
 import { itemPart } from '../../rechnen/shared'
-import UhrWahlTask, { type UhrWahlData } from './UhrWahlTask.vue'
+import type { UhrWahlData } from './UhrWahlTask.vue'
 import { textChoices } from '../../choices'
+import { lazy } from '../../lazy'
+
+const UhrWahlTask = lazy(() => import('./UhrWahlTask.vue'))
 
 export interface DigitalParams {
   mode: 'tageszeit' | 'analog'

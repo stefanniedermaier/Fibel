@@ -3,9 +3,11 @@
  * "Zu welcher Jahreszeit passt das?"); the child taps the right group.
  */
 import type { ExerciseModule } from '../../types'
-import BildWahlTask from '@/components/BildWahlTask.vue'
 import { capitalize } from '@/core/text'
 import { getBegriff, getThema, visibleGroups, type SacheData, type SacheParams } from '../shared'
+import { lazy } from '../../lazy'
+
+const BildWahlTask = lazy(() => import('@/components/BildWahlTask.vue'))
 
 export const sortieren: ExerciseModule<SacheParams, SacheData> = {
   id: 'sache.sortieren',

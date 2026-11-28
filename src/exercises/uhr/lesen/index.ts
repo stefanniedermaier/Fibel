@@ -20,7 +20,9 @@ import {
   type ClockParams,
   type ClockTime,
 } from '../time'
-import UhrLesenTask from './UhrLesenTask.vue'
+import { lazy } from '../../lazy'
+
+const UhrLesenTask = lazy(() => import('./UhrLesenTask.vue'))
 
 export const CLOCK_CHOICE_COUNT = 3
 

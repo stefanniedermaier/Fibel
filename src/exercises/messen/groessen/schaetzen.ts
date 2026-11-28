@@ -2,9 +2,12 @@
  * Schätzen with reference sizes: lengths in grade 2 (M2-5; a door is about 2 m high),
  * weights, capacity and distances from grade 3 (M3-6: 1 kg, 1 l, 1 km).
  */
-import WahlTask, { type WahlData } from '@/exercises/schreiben/schreibung/WahlTask.vue'
+import type { WahlData } from '@/exercises/schreiben/schreibung/WahlTask.vue'
 import type { ExerciseModule } from '../../types'
 import { textChoices as choices } from '../../choices'
+import { lazy } from '../../lazy'
+
+const WahlTask = lazy(() => import('@/exercises/schreiben/schreibung/WahlTask.vue'))
 export type SchaetzArt = 'gewicht' | 'hohlmass' | 'strecke'
 
 export interface Schaetzung {

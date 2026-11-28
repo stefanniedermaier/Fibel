@@ -9,7 +9,9 @@ import { lauttreu } from '@/core/words'
 import type { ExerciseModule, LearnerContext } from '../../types'
 import { knownLetters } from '../anlaut'
 import { findWord, gradeWords, itemId, spoken, withImage, type LesenParams } from '../shared'
-import LautpositionTask from './LautpositionTask.vue'
+import { lazy } from '../../lazy'
+
+const LautpositionTask = lazy(() => import('./LautpositionTask.vue'))
 
 export type Position = 'anfang' | 'mitte' | 'ende'
 

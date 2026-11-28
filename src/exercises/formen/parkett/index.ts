@@ -5,8 +5,10 @@
 import { regularPolygon } from '@/core/geometry'
 import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import WinkelTask from '../winkel/WinkelTask.vue'
 import type { WinkelData, Zeichnung } from '../winkel'
+import { lazy } from '../../lazy'
+
+const WinkelTask = lazy(() => import('../winkel/WinkelTask.vue'))
 
 export const PARKETT: Record<string, { name: string; passt: boolean; points: [number, number][] }> =
   {

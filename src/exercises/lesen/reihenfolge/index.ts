@@ -9,7 +9,9 @@ import ablaeufe from '@/data/common/ablaeufe.json'
 import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
 import { itemId } from '../shared'
-import ReihenfolgeTask from './ReihenfolgeTask.vue'
+import { lazy } from '../../lazy'
+
+const ReihenfolgeTask = lazy(() => import('./ReihenfolgeTask.vue'))
 
 export interface Ablauf {
   id: string

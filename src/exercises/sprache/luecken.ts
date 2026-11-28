@@ -5,9 +5,12 @@
  */
 import sprache4 from '@/data/basis/klasse-4/sprache.json'
 
-import WahlTask, { type WahlData } from '@/exercises/schreiben/schreibung/WahlTask.vue'
+import type { WahlData } from '@/exercises/schreiben/schreibung/WahlTask.vue'
 import type { ExerciseModule } from '../types'
 import { textChoices } from '../choices'
+import { lazy } from '../lazy'
+
+const WahlTask = lazy(() => import('@/exercises/schreiben/schreibung/WahlTask.vue'))
 
 export interface Luecke {
   satz: string

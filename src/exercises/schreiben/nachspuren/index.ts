@@ -10,7 +10,9 @@ import { scriptFor } from '@/core/words'
 import type { ExerciseModule, LearnerContext } from '../../types'
 import { knownLetters } from '../../lesen/anlaut'
 import { gradeWords, itemId } from '../shared'
-import NachspurenTask from './NachspurenTask.vue'
+import { lazy } from '../../lazy'
+
+const NachspurenTask = lazy(() => import('./NachspurenTask.vue'))
 
 export interface NachspurenData {
   text: string

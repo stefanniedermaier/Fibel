@@ -9,8 +9,10 @@ import { numberWord } from '@/core/numbers'
 import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
 import { itemPart, shownOp, type Op } from '../shared'
-import SachaufgabeTask from './SachaufgabeTask.vue'
 import { textChoice } from '../../choices'
+import { lazy } from '../../lazy'
+
+const SachaufgabeTask = lazy(() => import('./SachaufgabeTask.vue'))
 
 export interface Rechengeschichte {
   id: string

@@ -7,7 +7,9 @@ import { shuffle, type Rng } from '@/core/random'
 import type { Word } from '@/core/types'
 import type { ExerciseModule, LearnerContext } from '../../types'
 import { findWord, itemId, readableWords, readingPool, spoken, type LesenParams } from '../shared'
-import BlitzlesenTask from './BlitzlesenTask.vue'
+import { lazy } from '../../lazy'
+
+const BlitzlesenTask = lazy(() => import('./BlitzlesenTask.vue'))
 
 export interface BlitzlesenData {
   word: string

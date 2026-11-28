@@ -10,7 +10,9 @@ import { randomInt } from '@/core/random'
 import { numberWord } from '@/core/numbers'
 import type { ExerciseModule } from '../../types'
 import { itemPart } from '../shared'
-import HalbschriftlichTask from './HalbschriftlichTask.vue'
+import { lazy } from '../../lazy'
+
+const HalbschriftlichTask = lazy(() => import('./HalbschriftlichTask.vue'))
 
 export type HalbOp = '+' | '-' | '·' | ':'
 

@@ -7,7 +7,9 @@ import { numberWord } from '@/core/numbers'
 import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
 import { itemPart } from '../shared'
-import HunderterTask from './HunderterTask.vue'
+import { lazy } from '../../lazy'
+
+const HunderterTask = lazy(() => import('./HunderterTask.vue'))
 
 export interface HunderterData {
   mode: 'tafel' | 'gerade'

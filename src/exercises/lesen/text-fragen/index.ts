@@ -10,7 +10,9 @@ import { textReadable, textTokens, type SentenceToken } from '@/core/saetze'
 import { shuffle } from '@/core/random'
 import { resolveWords } from '@/core/words'
 import type { ExerciseModule } from '../../types'
-import TextFragenTask from './TextFragenTask.vue'
+import { lazy } from '../../lazy'
+
+const TextFragenTask = lazy(() => import('./TextFragenTask.vue'))
 
 export interface Frage {
   frage: string

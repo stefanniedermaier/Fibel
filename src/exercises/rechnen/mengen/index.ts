@@ -4,7 +4,9 @@
 import { numberWord } from '@/core/numbers'
 import { randomInt, shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import MengenTask from './MengenTask.vue'
+import { lazy } from '../../lazy'
+
+const MengenTask = lazy(() => import('./MengenTask.vue'))
 
 export interface MengenParams {
   max: number

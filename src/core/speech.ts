@@ -32,13 +32,16 @@ export function segments(text: string): Segment[] {
   return out
 }
 
-/** Arithmetic signs as words, so every voice reads "7 · 8" as "7 mal 8". */
+/**
+ * Arithmetic signs as words, so every voice reads "7 · 8" as "7 mal 8". Only in
+ * calculations: a colon or brackets in a sentence stay as they are.
+ */
 export const spokenSigns = (text: string) =>
   text
-    .replace(/ · /g, ' mal ')
-    .replace(/ : /g, ' geteilt durch ')
-    .replace(/ − /g, ' minus ')
-    .replace(/[()]/g, '')
+    .replace(/\(([\d\s+−·:=?_]+)\)/g, '$1')
+    .replace(/(?<=[\d?_]) · (?=[\d?_])/g, ' mal ')
+    .replace(/(?<=[\d?_]) : (?=[\d?_])/g, ' geteilt durch ')
+    .replace(/(?<=[\d?_]) − (?=[\d?_])/g, ' minus ')
 
 /** The text as shown: English markers removed ("Hör zu: dog."). */
 export const shownText = (text: string) => text.replace(/\[\[en:(.+?)\]\]/g, '$1')

@@ -8,7 +8,9 @@
 import { numberWord } from '@/core/numbers'
 import { pickOne, shuffle, type Rng } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import GeldTask from './GeldTask.vue'
+import { lazy } from '../../lazy'
+
+const GeldTask = lazy(() => import('./GeldTask.vue'))
 
 export const PIECES = [1, 2, 5, 10, 20] as const
 /** Grade 2: up to 100 € with the 50 € note, and the cent coins. */

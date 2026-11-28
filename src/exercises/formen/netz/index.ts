@@ -6,7 +6,9 @@
  */
 import { pickOne, shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import NetzTask from './NetzTask.vue'
+import { lazy } from '../../lazy'
+
+const NetzTask = lazy(() => import('./NetzTask.vue'))
 
 /** A net as rows of '#' (square) and '.' (empty). */
 export type Netz = readonly string[]

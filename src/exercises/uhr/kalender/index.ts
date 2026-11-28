@@ -7,8 +7,10 @@
  */
 import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import KalenderTask from './KalenderTask.vue'
 import { textChoice } from '../../choices'
+import { lazy } from '../../lazy'
+
+const KalenderTask = lazy(() => import('./KalenderTask.vue'))
 
 export const WOCHENTAGE = [
   'Montag',

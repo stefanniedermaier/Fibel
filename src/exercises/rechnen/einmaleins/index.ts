@@ -9,8 +9,10 @@ import { numberWord } from '@/core/numbers'
 import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
 import { itemPart } from '../shared'
-import EinmaleinsTask from './EinmaleinsTask.vue'
 import { textChoices } from '../../choices'
+import { lazy } from '../../lazy'
+
+const EinmaleinsTask = lazy(() => import('./EinmaleinsTask.vue'))
 
 export interface EinmaleinsParams {
   mode: 'bild' | 'rechnen' | 'rest'

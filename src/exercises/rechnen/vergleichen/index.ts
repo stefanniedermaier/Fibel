@@ -3,7 +3,9 @@ import { capitalize } from '@/core/text'
 import { numberWord } from '@/core/numbers'
 import type { ExerciseModule } from '../../types'
 import { itemPart } from '../shared'
-import VergleichenTask from './VergleichenTask.vue'
+import { lazy } from '../../lazy'
+
+const VergleichenTask = lazy(() => import('./VergleichenTask.vue'))
 
 export interface VergleichenParams {
   max: number

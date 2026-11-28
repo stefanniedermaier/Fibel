@@ -5,7 +5,9 @@
  */
 import { pickOne, shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import ZufallTask from './ZufallTask.vue'
+import { lazy } from '../../lazy'
+
+const ZufallTask = lazy(() => import('./ZufallTask.vue'))
 
 export const FARBEN = { rot: '#EA5A47', blau: '#61B2E4', gelb: '#F1B31C' } as const
 type Farbe = keyof typeof FARBEN

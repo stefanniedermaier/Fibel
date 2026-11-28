@@ -5,11 +5,9 @@
  */
 import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../types'
-import BildWahlTask from '@/components/BildWahlTask.vue'
 import texteEn from '@/data/basis/englisch/texte.json'
-import UhrWahlTask, { type UhrWahlData } from '../uhr/digital/UhrWahlTask.vue'
-import WahlTask, { type WahlData } from '../schreiben/schreibung/WahlTask.vue'
-import AbschreibenTask from '../schreiben/abschreiben/AbschreibenTask.vue'
+import type { UhrWahlData } from '../uhr/digital/UhrWahlTask.vue'
+import type { WahlData } from '../schreiben/schreibung/WahlTask.vue'
 import type { AbschreibenData } from '../schreiben/abschreiben'
 import {
   choiceOf,
@@ -23,6 +21,12 @@ import {
   type EnglischParams,
 } from './shared'
 import { textChoice, textChoices } from '../choices'
+import { lazy } from '../lazy'
+
+const BildWahlTask = lazy(() => import('@/components/BildWahlTask.vue'))
+const UhrWahlTask = lazy(() => import('../uhr/digital/UhrWahlTask.vue'))
+const WahlTask = lazy(() => import('../schreiben/schreibung/WahlTask.vue'))
+const AbschreibenTask = lazy(() => import('../schreiben/abschreiben/AbschreibenTask.vue'))
 
 export const CHOICES = 4
 const itemOf = (key: string) => key.slice(key.indexOf(':') + 1)

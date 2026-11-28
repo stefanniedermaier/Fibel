@@ -8,7 +8,9 @@ import sprache3 from '@/data/basis/klasse-3/sprache.json'
 import sprache4 from '@/data/basis/klasse-4/sprache.json'
 import { pickOne, shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import SatzgliederTask from './SatzgliederTask.vue'
+import { lazy } from '../../lazy'
+
+const SatzgliederTask = lazy(() => import('./SatzgliederTask.vue'))
 
 interface Satz {
   id: string

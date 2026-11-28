@@ -3,7 +3,9 @@
  * blocks, one built sturdier (wide base, straight, low). Afterwards the rule is spoken.
  */
 import type { ExerciseModule } from '../../types'
-import TurmTask from './TurmTask.vue'
+import { lazy } from '../../lazy'
+
+const TurmTask = lazy(() => import('./TurmTask.vue'))
 
 /** A block or a ball in a 120 × 160 box, ground at y = 150. */
 export interface TurmTeil {

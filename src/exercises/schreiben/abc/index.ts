@@ -6,8 +6,11 @@
 import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
 import { gradeWords, itemId, type SchreibenParams } from '../shared'
-import WahlTask, { type WahlData } from '../schreibung/WahlTask.vue'
+import type { WahlData } from '../schreibung/WahlTask.vue'
 import { textChoices } from '../../choices'
+import { lazy } from '../../lazy'
+
+const WahlTask = lazy(() => import('../schreibung/WahlTask.vue'))
 
 export const ABC = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')
 

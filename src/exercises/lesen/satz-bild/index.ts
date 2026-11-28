@@ -16,7 +16,9 @@ import { pickOne, shuffle, type Rng } from '@/core/random'
 import { resolveWords } from '@/core/words'
 import type { ExerciseModule } from '../../types'
 import { itemId } from '../shared'
-import SatzBildTask from './SatzBildTask.vue'
+import { lazy } from '../../lazy'
+
+const SatzBildTask = lazy(() => import('./SatzBildTask.vue'))
 
 export interface SatzBildParams {
   mode: 'waehlen' | 'stimmt'

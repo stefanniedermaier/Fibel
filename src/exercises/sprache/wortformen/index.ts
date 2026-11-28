@@ -7,10 +7,13 @@ import { capitalize } from '@/core/text'
 import sprache3 from '@/data/basis/klasse-3/sprache.json'
 import { pickOne, shuffle } from '@/core/random'
 import type { Word } from '@/core/types'
-import WahlTask, { type WahlData } from '@/exercises/schreiben/schreibung/WahlTask.vue'
+import type { WahlData } from '@/exercises/schreiben/schreibung/WahlTask.vue'
 import type { ExerciseModule, LearnerContext } from '../../types'
 import { findWord, gradeWords, itemId } from '../../lesen/shared'
 import { textChoice, textChoices as choices } from '../../choices'
+import { lazy } from '../../lazy'
+
+const WahlTask = lazy(() => import('@/exercises/schreiben/schreibung/WahlTask.vue'))
 
 const words3 = (ctx: LearnerContext) => gradeWords(ctx, { wordGrade: 3 })
 const UML: Record<string, string> = { ä: 'a', ö: 'o', ü: 'u' }
