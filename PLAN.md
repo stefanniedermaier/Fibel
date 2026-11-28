@@ -1,9 +1,9 @@
 # Fibel – Umsetzungsplan
 
-> Eine Lern-PWA für eine Erstklässlerin (6 Jahre) mit den Bereichen Lesen, Schreiben und Rechnen in kurzen Einheiten von etwa 5 Minuten.
+> Eine Lern-PWA für Grundschulkinder mit kurzen Einheiten von etwa 5 Minuten. Begonnen für eine Erstklässlerin (6 Jahre) mit Lesen, Schreiben und Rechnen; inzwischen mit Inhalten für die Klassen 1–4 nach dem LehrplanPLUS Bayern.
 > Sie läuft komplett offline auf dem Gerät: kein Server, kein Konto, alle Daten bleiben lokal.
 
-Stand: 19.11.2026
+Stand: 28.11.2026. Dieser Plan beschreibt Konzept und Architektur. Die Inhalte pro Klasse stehen in [plaene/](plaene/README.md), die Änderungen pro Version im [CHANGELOG](CHANGELOG.md), der Code-Aufbau in [docs/entwicklung.md](docs/entwicklung.md).
 
 ---
 
@@ -15,12 +15,12 @@ Stand: 19.11.2026
 | Stack                    | Vite + Vue 3 + TypeScript                                          | Pinia für den State, Vue Router im Hash-Modus, vite-plugin-pwa                                                                 |
 | Hosting                  | GitHub Pages                                                       | Deployment per GitHub Action; das Repo ist öffentlich, deshalb stehen keine Daten des Kindes im Code                           |
 | Profile                  | mehrere                                                            | Profilauswahl beim Start; Fortschritt und Einstellungen pro Kind                                                               |
-| Klassenstufen            | 1–4 vorgesehen, Inhalte in Version 1 nur für Klasse 1              | Jedes Profil hat eine Klassenstufe; die Übungen sind in einem Katalog nach Klasse und Fach gruppiert (Abschnitt 4)             |
+| Klassenstufen            | 1–4; zuerst Klasse 1, inzwischen alle vier Klassen                 | Jedes Profil hat eine Klassenstufe; die Übungen sind in einem Katalog nach Klasse und Fach gruppiert (Abschnitt 4)             |
 | Andere Klassen           | eigene Klasse und alle darunter                                    | Die Klassen darunter dienen zum Wiederholen; höhere Klassen schaltet nur der Elternbereich frei                                |
 | Klassenwechsel           | nur manuell                                                        | Kein automatischer Wechsel zum Schuljahr; die Klasse wird im Elternbereich umgestellt                                          |
 | Klasse und Einstellungen | Klasse setzt Startwerte                                            | Jede Klasse bringt Voreinstellungen mit (Buchstaben-Filter, Zahlenraum, Silbenfärbung …), die sich weiter fein anpassen lassen |
 | Bundesland               | pro Profil, Standard Bayern                                        | Bundesland und Klasse bestimmen zusammen Übungskatalog, Startwerte, Wortlisten und Schrift (Abschnitt 4)                       |
-| Länder in Version 1      | nur Bayern wählbar                                                 | Die anderen 15 Länder erscheinen ausgegraut („kommt später“)                                                                   |
+| Länder                   | nur Bayern wählbar                                                 | Die anderen 15 Länder erscheinen ausgegraut („kommt später“)                                                                   |
 | Silbenfärbung            | umschaltbar                                                        | Standard: an (blau/rot); Silbenbögen optional; beides im Elternbereich abschaltbar                                             |
 | Wortauswahl              | nach gelernten Buchstaben                                          | Eltern haken die Buchstaben ab, die App filtert das Wörterbuch danach                                                          |
 | Schreiben                | alle vier Formen                                                   | Silben legen, Buchstaben legen, ABC-Tastatur, Nachspuren                                                                       |
@@ -59,20 +59,24 @@ Stand: 19.11.2026
 | `session.ts`   | Generischer Ablauf einer Einheit: Aufgaben erzeugen, Antworten auswerten, Sterne und Krone vergeben, speichern                                                                                                                                            |
 | `content.ts`   | Stellt die Inhalte für ein Profil zusammen: Basis plus Anpassung des Bundeslands, gefiltert nach Klasse (Katalog, Startwerte, Wortlisten, Schrift)                                                                                                        |
 | `storage/`     | IndexedDB-Schema, Migrationen, Repositories, Export/Import                                                                                                                                                                                                |
+| weitere        | `words.ts` (Wörterbücher), `speech.ts` (deutsche und englische Stimme), `strokes.ts` (Schrift-Vorlagen), `recognizer.ts` (Kästchen-Erkennung), `datacheck/` (Datenprüfung) – Übersicht in [docs/entwicklung.md](docs/entwicklung.md)                      |
 
 ### Übungsmodule und Katalog
 
-Ein Übungsmodul ist ein Übungs*typ* wie „Wort → Bild“, bestehend aus Generator und Vue-Komponente, und meldet sich in einer Registry an. Die Klassenstufe kennt es nicht: Inhalte und Schwierigkeit bekommt es über Parameter.
+Ein Übungsmodul ist ein Übungs*typ* wie „Wort → Bild“, bestehend aus Generator und Vue-Komponente. Die Registry findet jedes exportierte Modul selbst. Die Klassenstufe kennt es nicht: Inhalte und Schwierigkeit bekommt es über Parameter.
 
 ```ts
-interface ExerciseModule<P, T> {
+interface ExerciseModule<P, D> {
   id: string // z. B. 'lesen.wort-bild'
-  topic: 'lesen' | 'schreiben' | 'rechnen'
-  isAvailable(ctx: LearnerContext, params: P): boolean // z. B.: genug Wörter mit freigeschalteten Buchstaben?
-  generate(ctx: LearnerContext, params: P): Task<T> // wählt Items über Leitner aus
-  component: Component // zeigt die Aufgabe und meldet 'answer'
+  topic: Topic // lesen, schreiben, sprache, rechnen, formen, messen, uhr, sache, englisch
+  items(ctx: LearnerContext, params: P): string[] // Item-Schlüssel; leer = nicht verfügbar
+  generate(ctx: LearnerContext, params: P, itemKey: string, rng: Rng): GeneratedTask<D>
+  component: Component // zeigt die Aufgabe und meldet 'answer'; wird erst bei Bedarf geladen
+  layout?: 'fit' // Freihand-Aufgaben füllen im Hochformat genau den Bildschirm
 }
 ```
+
+Die Session-Engine wählt die Items über den Lernstand (Leitner) aus und ruft dann `generate` auf.
 
 Welche Übungen es in welcher Klasse gibt, legt der Übungskatalog fest. Ausgangspunkt ist ein länderneutraler Basis-Katalog (`src/data/basis/catalog.json`), den jedes Bundesland anpassen kann (siehe Abschnitt 4):
 
@@ -80,10 +84,13 @@ Welche Übungen es in welcher Klasse gibt, legt der Übungskatalog fest. Ausgang
 interface CatalogEntry {
   id: string // z. B. 'k1.rechnen.plus-minus-10'
   grade: number // 1–4; die Länderliste legt die gültigen Klassen fest
-  topic: 'lesen' | 'schreiben' | 'rechnen'
+  topic: Topic
+  category: string // z. B. 'rechnen.plus-minus' – was das Kind im Fach wählen kann
+  unit: string // Unterrichtseinheit, die die Eltern freischalten
   exercise: string // Modul-ID, z. B. 'rechnen.plus-minus'
   params: object // z. B. { max: 10, ops: ['+', '-'] } oder { words: 'klasse-1' }
   title: string // Anzeigename im Elternbereich
+  weight?: number // Anteil in „Alles gemischt“ (Standard 1)
 }
 ```
 
@@ -93,43 +100,32 @@ Die Session-Engine mischt für jede Einheit die verfügbaren Katalog-Einträge e
 
 ```
 fibel/
-├─ .github/workflows/deploy.yml   # Format, Lint, data:check, Tests, Audit, Build, dist:check, Deploy
-├─ .github/workflows/security.yml # npm audit, Gitleaks, Dependency Review (CodeQL: Default setup)
-├─ .github/dependabot.yml         # wöchentliche Updates (npm, Actions)
-├─ public/
-│  ├─ img/                        # generiert: benötigte OpenMoji-SVGs
-│  └─ icons/                      # App-Icons (maskable)
-├─ scripts/
-│  ├─ check-data.ts               # prüft die Wörterbücher
-│  ├─ check-dist.mjs              # prüft den Build: CSP, keine externen Zugriffe
-│  └─ sync-openmoji.ts            # kopiert die verwendeten Bilder
+├─ .github/              # deploy.yml, security.yml, scorecard.yml, dependabot.yml
+├─ docs/entwicklung.md   # Code-Aufbau, neue Übungen, Katalog, Schreibschrift
+├─ e2e/                  # Playwright + axe gegen den Build
+├─ plaene/               # Pläne nach Lehrplan: Klassen 1–4, HSU
+├─ public/img/           # generiert: benötigte OpenMoji-SVGs
+├─ scripts/              # catalog-add, schreibschrift, check-dist, check-licenses, sync-openmoji
 ├─ src/
 │  ├─ data/
-│  │  ├─ common/                  # letters, phrases (länderneutral)
-│  │  ├─ basis/                   # länderneutraler Grundstock
-│  │  │  ├─ catalog.json          # Übungskatalog: Klasse → Fach → Übungen
-│  │  │  ├─ grade-defaults.json   # Startwerte der Einstellungen pro Klasse
-│  │  │  └─ klasse-1/             # words, syllables (später klasse-2 … klasse-4)
-│  │  ├─ laender/
-│  │  │  ├─ index.json            # alle 16 Länder: Code, Name, aktiv ja/nein, gültige Klassen
-│  │  │  └─ DE-BY/                # Bayern: overlay.json, eigene Wortlisten
-│  │  └─ schriften/               # Strichvorlagen je Schrift, z. B. druckschrift/strokes.json
-│  ├─ core/                       # tts, sounds, graphemes, leitner, session, storage/
-│  ├─ exercises/
-│  │  ├─ registry.ts
-│  │  ├─ lesen/
-│  │  ├─ schreiben/
-│  │  └─ rechnen/
-│  ├─ components/                 # BigButton, SpeakerButton, SyllableWord, TileBoard,
-│  │                              # TenFrame, NumberHouse, NumberInput, StarBurst, Crown …
-│  ├─ views/                      # ProfileSelect, Home, Session, SessionEnd, Trophies,
-│  │                              # parent/*, dev/* (nur im Dev-Build)
-│  ├─ stores/                     # Pinia: profile, settings, session
+│  │  ├─ basis/          # catalog, categories, units, grade-defaults, klasse-1 … klasse-4, englisch
+│  │  ├─ common/         # letters, phrases, sache, ablaeufe … (klassenübergreifend)
+│  │  ├─ bilder/         # eigene Bilder
+│  │  ├─ laender/        # index.json (16 Länder), DE-BY/overlay.json und Wortlisten
+│  │  └─ schriften/      # druckschrift, vereinfachte-ausgangsschrift, schulausgangsschrift
+│  ├─ core/              # Logik ohne Oberfläche
+│  ├─ exercises/         # Module nach Fach: lesen, schreiben, sprache, rechnen, formen,
+│  │                     # messen, uhr, sache, englisch; registry.ts
+│  ├─ components/        # gemeinsame Bausteine (ChoiceButtons, BildWahlTask, TileBoard …)
+│  ├─ composables/
+│  ├─ views/             # Seiten; parent/ = Elternbereich
+│  ├─ stores/app.ts      # Pinia
 │  ├─ router.ts
 │  └─ main.ts
-├─ tests/
+├─ tests/                # Vitest
+├─ CHANGELOG.md
 ├─ PLAN.md
-└─ vite.config.ts                 # base: '/<repo-name>/' für GitHub Pages
+└─ vite.config.ts        # base für GitHub Pages, PWA, Chunks, Coverage-Schwellen
 ```
 
 ## 4. Klassenstufen, Bundesländer und Übungskatalog
@@ -139,14 +135,15 @@ fibel/
 Welche Übungen ein Kind bekommt, hängt von Bundesland und Klasse seines Profils ab. Gegliedert sind die Übungen in drei Ebenen: **Klasse → Fach → Übung**. Innerhalb einer Übung steigt die Schwierigkeit über Level (Abschnitte 5 und 7).
 
 - Jedes Profil hat ein Bundesland (Standard: Bayern) und eine Klassenstufe von 1 bis 4. Beides wird beim Anlegen gewählt.
-- Version 1 enthält nur Inhalte für Klasse 1. Für die Klassen 2–4 sind Struktur, Datenordner und Startwerte schon angelegt; die Inhalte kommen später.
+- Zuerst entstand Klasse 1 (Version 0.1–0.9), danach die Klassen 2–4 (Version 0.10–0.14) nach den Plänen in [plaene/](plaene/README.md).
+- Innerhalb einer Klasse gliedert sich ein Fach in **Kategorien** (was das Kind wählt, z. B. „Plus und Minus“) und **Unterrichtseinheiten** (was die Eltern passend zur Schule freischalten).
 - Die Klasse wechselt nur, wenn sie im Elternbereich umgestellt wird. Der Fortschritt bleibt dabei erhalten.
 
 ### Welche Klassen ein Kind sieht
 
 | Bereich          | Inhalt                                                                                   |
 | ---------------- | ---------------------------------------------------------------------------------------- |
-| Startseite       | Lesen, Schreiben, Rechnen und Uhr der eigenen Klasse                                     |
+| Startseite       | die Fächer der eigenen Klasse (Lesen, Schreiben, Rechnen, Uhr, Sache …)                  |
 | „Wiederholen“ 🔁 | die Übungen aller niedrigeren Klassen, nach Klasse gruppiert; erscheint erst ab Klasse 2 |
 | Höhere Klassen   | nur sichtbar, wenn der Elternbereich sie für dieses Profil freischaltet                  |
 
@@ -158,30 +155,29 @@ Wenn ein Profil angelegt wird, übernimmt es die Startwerte seiner Klasse; das B
 | ---------------------------- | --------------------------------- | -------- | -------- | --------- |
 | Buchstaben-Filter            | an, Start mit A, E, I, O, U, M, L | aus      | aus      | aus       |
 | Silbenfärbung                | an                                | an       | aus      | aus       |
+| Zehnerübergang               | aus                               | an       | an       | an        |
 | Groß-/Kleinschreibung werten | aus                               | an       | an       | an        |
 | Zahlenraum                   | 10 (20 freischaltbar)             | 100      | 1000     | 1 000 000 |
 | Aufgaben pro Einheit         | 8                                 | 8        | 10       | 10        |
 
-Die Werte für die Klassen 2–4 sind nur ein Vorschlag. Festgelegt werden sie, wenn die Inhalte dieser Klassen entstehen.
+Ab Klasse 2 wählen die Eltern zusätzlich die verbundene Schrift der Schule (Vereinfachte Ausgangsschrift oder Schulausgangsschrift); bis dahin übt die App mit der VA.
 
 ### Katalog-Skizze
 
-| Klasse            | Lesen                                               | Schreiben                                                                                                         | Rechnen                                                                                  |
-| ----------------- | --------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| **1** (Version 1) | Silben, lauttreue Wörter, Anlaute, Silben klatschen | Silben und Buchstaben legen, ABC-Tastatur, Nachspuren                                                             | Mengen bis 10, Vergleichen, Zahlenhaus, Plus/Minus bis 10 und 20                         |
-| 2 (später)        | Sätze lesen, Satz und Bild zuordnen                 | Wörter mit Besonderheiten (ie, Doppelkonsonanten, ck/tz, Dehnungs-h, Auslautverhärtung), Großschreibung von Nomen | Zahlenraum 100, Zehner und Einer, Einmaleins, Uhrzeit (umgesetzt, eigener Bereich), Geld |
-| 3 (später)        | kurze Texte mit Fragen zum Inhalt                   | Wortfamilien, Ableiten (ä/äu), Wortarten                                                                          | Zahlenraum 1000, halbschriftliches Rechnen, Größen                                       |
-| 4 (später)        | längere Texte, Informationen entnehmen              | Satzglieder, Fälle, wörtliche Rede (das/dass steht nicht im LehrplanPLUS Bayern)                                  | Zahlenraum 1 Million, schriftliche Rechenverfahren                                       |
+| Klasse | Lesen                                               | Schreiben                                                                                                         | Rechnen                                                                                  |
+| ------ | --------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| **1**  | Silben, lauttreue Wörter, Anlaute, Silben klatschen | Silben und Buchstaben legen, ABC-Tastatur, Nachspuren                                                             | Mengen bis 10, Vergleichen, Zahlenhaus, Plus/Minus bis 10 und 20                         |
+| **2**  | Sätze lesen, Satz und Bild zuordnen                 | Wörter mit Besonderheiten (ie, Doppelkonsonanten, ck/tz, Dehnungs-h, Auslautverhärtung), Großschreibung von Nomen | Zahlenraum 100, Zehner und Einer, Einmaleins, Uhrzeit (umgesetzt, eigener Bereich), Geld |
+| **3**  | kurze Texte mit Fragen zum Inhalt                   | Wortfamilien, Ableiten (ä/äu), Wortarten                                                                          | Zahlenraum 1000, halbschriftliches Rechnen, Größen                                       |
+| **4**  | längere Texte, Informationen entnehmen              | Satzglieder, Fälle, wörtliche Rede (das/dass steht nicht im LehrplanPLUS Bayern)                                  | Zahlenraum 1 Million, schriftliche Rechenverfahren                                       |
 
 **Uhr (umgesetzt, eigener Bereich 🕒 neben Lesen, Schreiben und Rechnen, damit sie gezielt geübt werden kann):** „Uhr lesen“ (analoge Uhr, drei Uhrzeiten zur Wahl) und „Uhr stellen“ (Zeiger mit dem Finger ziehen; wie bei einer Lernuhr läuft der Stundenzeiger mit). Fünf Level: volle Stunden, halbe Stunden, Viertelstunden, 5-Minuten-Schritte, einzelne Minuten (nur lesen). Das Level steigt automatisch, sobald 6 Uhrzeiten eines Levels sicher sitzen (Leitner-Fach ≥ 2); frühere Level werden mitgeübt. Klasse 1 übt bis „halb“, Klasse 2 beginnt bei Viertelstunden. Gesprochen wird, wie in der Schule: „halb vier“, „Viertel nach drei“, „fünf vor halb vier“, „drei Uhr siebzehn“. Die falschen Antworten sind typische Lesefehler (falsche Stunde bei „halb“, „nach“ und „vor“ vertauscht, Zeiger verwechselt). Im Elternbereich lässt sich das Level festlegen.
 
-Die Skizze beschreibt den länderneutralen Basis-Katalog und ist für die Klassen 2–4 bewusst grob. Was ein Land anders macht, steht in seiner Länderanpassung (siehe unten).
-
-**Ausgearbeitet (27.11.2026):** Fächer und Unterrichtseinheiten für die Klassen 2, 3 und 4 nach dem LehrplanPLUS Bayern sowie ein Machbarkeits- und Umsetzungsplan für Heimat- und Sachunterricht in Klasse 1 stehen in [plaene/](plaene/README.md). Dort kommen neue Bereiche dazu (Sprache, Formen, Messen, HSU, Englisch) und Unterrichtseinheiten, die die Eltern passend zum Stand der Schule freischalten.
+Die Skizze war der Ausgangspunkt und ist bewusst grob; was ein Land anders macht, steht in seiner Länderanpassung (siehe unten). **Umgesetzt** sind die Klassen 1–4 nach den Plänen in [plaene/](plaene/README.md): dazu kamen die Bereiche Sprache, Formen, Messen, Heimat- und Sachunterricht (alle Klassen) und Englisch (ab Klasse 3), jeweils mit Unterrichtseinheiten, die die Eltern passend zum Stand der Schule freischalten.
 
 ### Bundesländer
 
-Jedes Profil hat ein Bundesland, vorbelegt ist Bayern. In Version 1 lässt sich nur Bayern auswählen. Die anderen 15 Länder stehen ausgegraut in der Liste („kommt später“) und werden aktiviert, sobald es für sie eine Anpassung gibt.
+Jedes Profil hat ein Bundesland, vorbelegt ist Bayern. Bisher lässt sich nur Bayern auswählen. Die anderen 15 Länder stehen ausgegraut in der Liste („kommt später“) und werden aktiviert, sobald es für sie eine Anpassung gibt.
 
 Ein Bundesland kann vier Bereiche anpassen:
 
@@ -203,7 +199,7 @@ Ein Bundesland kann vier Bereiche anpassen:
     "remove": ["k1.lesen.silben-klatschen"],
     "patch": { "k1.rechnen.plus-minus-20": { "grade": 1, "params": { "max": 20 } } }
   },
-  "words": { "klasse-1": { "add": "klasse-1/words.json", "remove": ["mofa"] } },
+  "words": { "1": { "add": "klasse-1/words.json", "remove": ["mofa"] } },
   "script": { "1": "druckschrift" }
 }
 ```
@@ -213,10 +209,11 @@ Das Beispiel zeigt nur, wie der Mechanismus funktioniert. Es sind nicht die echt
 - `core/content.ts` setzt Basis und Länderanpassung zur Laufzeit zusammen. Es ist eine reine Funktion und hat Unit-Tests.
 - `data:check` prüft jede Länderanpassung: Alle Verweise auf Einträge und Wörter müssen existieren, die Parameter müssen gültig sein, und der zusammengesetzte Inhalt jedes aktiven Landes muss alle Regeln erfüllen.
 - Für die Wortlisten der Länder gelten dieselben Regeln wie für die Basis, in Klasse 1 also strenge Lauttreue. Wörter eines Grundwortschatzes mit Besonderheiten gehören deshalb in die Listen ab Klasse 2.
-- **Bayern in Version 1:** Abgeglichen mit dem LehrplanPLUS Grundschule (Deutsch 1/2, Abschnitt 4.4 „Richtig schreiben“) und dem ISB-Grundwortschatz für die Jahrgangsstufen 1 und 2. Ergebnis:
+- **Bayern:** Abgeglichen mit dem LehrplanPLUS Grundschule (Deutsch 1/2, Abschnitt 4.4 „Richtig schreiben“) und dem ISB-Grundwortschatz für die Jahrgangsstufen 1 und 2. Ergebnis:
   - **Wortliste:** Die lauttreuen Wörter des Grundwortschatzes stehen größtenteils schon in der Basis, z. B. Oma, Hase, Tomate, Esel und Gabel. `laender/DE-BY/klasse-1/words.json` ergänzt Blüte, Buch, Raupe, Schere, Nadel, Nebel und Euro. Das Feld `grundwortschatz` in `overlay.json` markiert alle Wörter, die auf der offiziellen Liste stehen.
   - **Wörter mit Besonderheiten:** Wörter mit ie, Doppelkonsonanten, Auslautverhärtung, Dehnungs-h, ck/tz, v/x/y usw. ordnet der Grundwortschatz eigenen Übungsschwerpunkten zu. Sie kommen in Klasse 2, das passt zu unserer Lauttreue-Regel.
-  - **Schrift:** Klasse 1 schreibt in Druckschrift. Für die verbundene Schrift nennt der Lehrplan die Vereinfachte Ausgangsschrift oder die Schulausgangsschrift; welche, entscheidet die Schule. Sobald Klasse 2 dazukommt, braucht es dafür also eine Einstellung pro Profil.
+  - **Schrift:** Klasse 1 schreibt in Druckschrift. Für die verbundene Schrift nennt der Lehrplan die Vereinfachte Ausgangsschrift oder die Schulausgangsschrift; welche, entscheidet die Schule. Deshalb gibt es dafür eine Einstellung pro Profil (umgesetzt in Version 0.14).
+  - **Grundwortschatz 3/4:** Er gilt für beide Klassen gemeinsam. Das Wörterbuch von Klasse 4 baut deshalb auf dem von Klasse 3 auf, und ein Land ohne eigenen Eintrag für Klasse 4 übernimmt seine Anpassung von Klasse 3.
   - **Rechnen:** Für Klasse 1 gibt es keine Abweichung vom Basis-Katalog.
 - In Berlin und Brandenburg dauert die Grundschule sechs Jahre. Die gültigen Klassen sind deshalb nicht fest im Code verdrahtet, sondern stehen pro Land in `laender/index.json`.
 
@@ -224,14 +221,17 @@ Das Beispiel zeigt nur, wie der Mechanismus funktioniert. Es sind nicht die echt
 
 ### Dateien
 
-| Datei                                 | Inhalt                                                                                                           |
-| ------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| `common/letters.json`                 | Grapheme in typischer Schulreihenfolge mit Typ (Vokal, Konsonant, Mehrgraph), Groß- und Kleinform und Anlautbild |
-| `common/phrases.json`                 | Anweisungen und wechselnde Lobsätze („Super!“, „Toll gelesen!“) für die Sprachausgabe                            |
-| `schriften/druckschrift/strokes.json` | Strichvorlagen fürs Nachspuren (Phase 6); jede weitere Schrift bekommt einen eigenen Ordner                      |
-| `basis/klasse-1/words.json`           | Wörter mit Silben, Kategorie, Bild und Ablenker-Gruppe                                                           |
-| `basis/klasse-1/syllables.json`       | Silben, vor allem Konsonant + Vokal (ma, lo, ri …), mit optionaler TTS-Korrektur                                 |
-| `laender/DE-BY/…`                     | Anpassung und zusätzliche Wortlisten für Bayern (Abschnitt 4)                                                    |
+| Datei                           | Inhalt                                                                                                           |
+| ------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| `common/letters.json`           | Grapheme in typischer Schulreihenfolge mit Typ (Vokal, Konsonant, Mehrgraph), Groß- und Kleinform und Anlautbild |
+| `common/phrases.json`           | Anweisungen und wechselnde Lobsätze („Super!“, „Toll gelesen!“) für die Sprachausgabe                            |
+| `common/sache.json`             | Heimat- und Sachunterricht aller Klassen: Begriffe, Themen, Suchbilder                                           |
+| `schriften/*/strokes.json`      | Strichvorlagen fürs Nachspuren: Druckschrift (von Hand), VA und SAS (erzeugt von `scripts/schreibschrift.mjs`)   |
+| `basis/klasse-1/words.json`     | Wörter mit Silben, Kategorie, Bild und Ablenker-Gruppe                                                           |
+| `basis/klasse-1/syllables.json` | Silben, vor allem Konsonant + Vokal (ma, lo, ri …), mit optionaler TTS-Korrektur                                 |
+| `basis/klasse-2` … `klasse-4`   | Wörter mit Phänomen, Sätze, Texte, Sprache, Sachaufgaben; Klasse 4 erbt die Wörter von Klasse 3                  |
+| `basis/englisch/`               | englische Wörter, Dialoge und Texte (ab Klasse 3)                                                                |
+| `laender/DE-BY/…`               | Anpassung und zusätzliche Wortlisten für Bayern (Abschnitt 4)                                                    |
 
 Jede Klasse bekommt einen eigenen Ordner, und das Prüfskript wendet pro Klasse eigene Regeln an. In Klasse 1 gilt strenge Lauttreue. Ab Klasse 2 muss jedes Wort seine Besonderheit angeben, zum Beispiel `"phenomena": ["ie"]`. Diese Regeln gelten auch für die Wortlisten der Länder.
 
@@ -321,7 +321,7 @@ In jeder Aufgabe wird die Anweisung automatisch vorgelesen, der 🔊-Button wied
 | S3  | ABC-Tastatur     | Tastatur des Geräts; das Wort wird frei geschrieben, ohne Kästchen. Groß-/Kleinschreibung zählt anfangs nicht (umschaltbar).                                         |
 | S4  | Nachspuren       | Buchstabe groß und klein mit Startpunkt und Richtungspfeilen. Der Finger muss die Kontrollpunkte in der richtigen Reihenfolge treffen, die Toleranz ist einstellbar. |
 
-Für S4 entsteht ein eigener Editor (`#/dev/strokes`), mit dem die Strichvorlagen gezeichnet und als `strokes.json` gespeichert werden: normierte Koordinaten, Striche in Reihenfolge, Schreibrichtung nach der Schrift, die das Bundesland für die Klasse vorgibt (in Klasse 1 Druckschrift). Jede Schrift hat einen eigenen Ordner unter `schriften/`.
+Für S4 war ein eigener Editor (`#/dev/strokes`) geplant; stattdessen gibt es die Seite „Schrift-Vorlagen“ im Elternbereich und für die verbundenen Schriften einen Generator (Abschnitt 11, Phase 6). Die Vorlagen haben normierte Koordinaten, Striche in Reihenfolge, Schreibrichtung nach der Schrift, die das Bundesland für die Klasse vorgibt (in Klasse 1 Druckschrift). Jede Schrift hat einen eigenen Ordner unter `schriften/`.
 
 ### Rechnen
 
@@ -370,15 +370,17 @@ Die Rechenaufgaben brauchen kein Wörterbuch, sie werden nach Regeln erzeugt. Da
 - **Zugang:** Eine Eltern-Schranke verlangt 2 Sekunden Gedrückthalten und dann eine Rechenaufgabe für Erwachsene (z. B. 7 × 8). Eine PIN ist nicht nötig.
 - **Profile:** anlegen (mit Bundesland und Klassenstufe), umbenennen, Avatar wählen, löschen (mit Bestätigung)
 - **Klassenstufe:** von Hand umstellen. Die App fragt dann, ob sie die Startwerte der neuen Klasse übernehmen soll. Höhere Klassen lassen sich einzeln freischalten.
-- **Bundesland:** Lässt sich genauso umstellen wie die Klasse, inklusive der Frage nach den Startwerten. In Version 1 ist nur Bayern aktiv.
+- **Bundesland:** Lässt sich genauso umstellen wie die Klasse, inklusive der Frage nach den Startwerten. Bisher ist nur Bayern aktiv.
 - **Buchstaben:** Raster aller Grapheme zum Abhaken, dazu die Anzeige „Damit gibt es 23 Wörter“
 - **Darstellung:** Silbenfärbung an/aus, Farben, Silbenbögen
-- **Rechnen:** Zahlenraum 10 oder 20, Minus an/aus, Zehnerübergang
+- **Rechnen:** Zahlenraum (bis zur Startgröße der Klasse), Minus an/aus, Zehnerübergang, Level von Reihen und Uhr
+- **Schreiben:** Groß-/Kleinschreibung werten, Genauigkeit beim Nachspuren, Lernwörter der Woche, verbundene Schrift (VA oder SAS), Experimente (Schreibwerkstatt, Kästchen)
 - **Einheit:** Aufgaben pro Einheit, Kronen-Schwelle, Ton
-- **Stimme:** Auswahl unter den deutschen Stimmen, Tempo, Testsatz. Ist keine Offline-Stimme installiert, erscheint eine Warnung.
+- **Stimme:** Auswahl unter den deutschen Stimmen, ab Klasse 3 auch der englischen, Tempo, Testsatz. Fehlt eine Stimme, erscheint eine Warnung.
 - **Statistik:** Einheiten der letzten 14 Tage, Trefferquote pro Klasse und Fach, „Stolperwörter“ (geplant: auch pro Kategorie)
 - **Einheiten und Schwerpunkt:** Unterrichtseinheiten pro Fach freischalten, einen Schwerpunkt für 1–2 Wochen setzen ([plaene/README.md](plaene/README.md), Abschnitt 4)
 - **Backup und Update:** Export und Import; ein bereitstehendes App-Update hier einspielen
+- **Schrift-Vorlagen:** jeden Buchstaben der gewählten Schrift ansehen, animiert vorführen und nachspuren
 - **Info:** Lizenzen (OpenMoji CC BY-SA 4.0, Andika OFL)
 
 ## 10. UI/UX
@@ -422,7 +424,7 @@ Die Rechenaufgaben brauchen kein Wörterbuch, sie werden nach Regeln erzeugt. Da
 - Phase 6 ist umgesetzt:
   - S4 Nachspuren für alle Buchstaben, groß und klein. Mehrgraphe werden aus Einzelbuchstaben zusammengesetzt (Sch = S + c + h).
   - Die Vorlagen der Druckschrift liegen in `src/data/schriften/druckschrift/strokes.json`. Jeder Buchstabe besteht aus Strichen aus Linien, Bögen und Punkten, mit Schreibrichtung und Reihenfolge.
-  - **Abweichung vom Plan:** Statt eines Zeichen-Editors gibt es im Elternbereich die Seite „Schrift-Vorlagen“. Sie zeigt jeden Buchstaben mit nummerierten Strichen, führt die Reihenfolge als Animation vor, lässt dich selbst nachspuren und zeigt alle Buchstaben auf einen Blick. Angepasst wird direkt in der JSON-Datei; `data:check` prüft, ob alle Buchstaben vorhanden sind, ob die Striche zusammenhängen und ob sie innerhalb der Lineatur liegen.
+  - **Abweichung vom Plan:** Statt eines Zeichen-Editors gibt es im Elternbereich die Seite „Schrift-Vorlagen“. Sie zeigt jeden Buchstaben mit nummerierten Strichen, führt die Reihenfolge als Animation vor, lässt dich selbst nachspuren und zeigt alle Buchstaben auf einen Blick. Die Druckschrift wird direkt in ihrer JSON-Datei angepasst, die verbundenen Schriften VA und SAS im Generator `scripts/schreibschrift.mjs` ([docs/entwicklung.md](docs/entwicklung.md)). `data:check` prüft, ob alle Buchstaben vorhanden sind, ob die Striche zusammenhängen und ob sie innerhalb der Lineatur liegen.
   - Beim Nachspuren gilt: am Startpunkt beginnen, auf der Linie bleiben, alle Kontrollpunkte in der richtigen Reihenfolge treffen. Ein Abrutschen setzt nur den aktuellen Strich zurück und zeigt einen Hinweis; es kostet keinen Stern.
   - Die Genauigkeit ist im Elternbereich einstellbar (locker/normal/genau). Dort lässt sich jetzt auch die Groß-/Kleinschreibung werten.
   - Offen ist der Abgleich der Strichreihenfolge mit dem, was die Schule vorgibt. M und A (in einem Zug von unten) sowie l (mit Bogen unten) sind bereits angepasst.
@@ -432,15 +434,7 @@ Die Rechenaufgaben brauchen kein Wörterbuch, sie werden nach Regeln erzeugt. Da
   - **Version und Deployment** (aus ToDo.md): Die Version kommt aus `package.json` und `version.json` liegt neben der App. Im Elternbereich stehen die installierte und die neueste Version, jeweils mit Build-Zeitpunkt. Veröffentlicht wird nur bei Versions-Tags `v*`; Pushes auf `main` werden nur geprüft (während der Testrunden wurde zeitweise auch `main` veröffentlicht). Ablauf siehe README.
   - **Lighthouse** (Version 12, ohne die entfernte PWA-Kategorie): Performance 99, Barrierefreiheit 100, Best Practices 100 für den Produktions-Build.
   - **Offen:** Version 1.0 taggen und veröffentlichen, die Testrunde mit dem Kind und das Anhören aller Wörter im Sprachtest auf dem Gerät.
-- **Klasse 1 nach Lehrplan ergänzt (Version 0.6.0):** Die Phasen 1–4 aus [plaene/klasse-1-abgleich.md](plaene/klasse-1-abgleich.md) und HSU Stufe 1 aus [plaene/hsu-klasse-1.md](plaene/hsu-klasse-1.md) sind umgesetzt: Einheiten, Kategorien, Wochenschwerpunkt und Stolpersteine; Sätze, Texte, Zuhören, Diktate und Sprache; Zahlen bis 20, Formen, Geld, Längen und Kalender; das Fach HSU mit neun Themen. Der Stand steht in den beiden Plänen.
-- **HSU Stufe 2 (Version 0.7.0):** „Stimmt das?“, sieben weitere Themen (Verkehr, Sichtbarkeit, Ernährung und Zähne, Gefühle, Müll, Wirklichkeit und Fantasie, Früher und heute), eigene Bilder für Verkehrszeichen und Mülltonnen, Mülltonnen und Forscheraufträge im Elternbereich.
-- **HSU Stufe 3 (Version 0.8.0):** Suchbilder (Straße, Küche, Zimmer von oben), Draufsicht, „Welcher Turm steht sicherer?“, Jahreskreis; neue Themen Sicher zu Hause, Von oben gesehen, Bauen.
-- **Klasse 1, Phase 5 (Version 0.9.0):** Zusätze, anfangs aus: Wörter zusammensetzen, St/Sp als Buchstabengruppen, Schreibwerkstatt (Experiment), Pfeilwege, Symmetrie, Strichlisten.
-- **Klasse 2 (Version 0.10.0):** K2-0 bis K2-10 aus [plaene/klasse-2.md](plaene/klasse-2.md) sind umgesetzt: neue Bereiche Sprache, Formen und Messen, Wörterbuch mit dem ISB-Grundwortschatz 1/2, Rechnen bis 100 und Einmaleins, Rechtschreiben nach Phänomenen, Sätze und Texte, digitale Uhr und Zeitspannen, Geld und Längen, Sachaufgaben, Daten und Zufall, Körper und Symmetrie. Offen ist die verbundene Schrift (K2-11).
-- **Klasse 2 ergänzt (Version 0.11.0):** Wortbausteine ver-, vor-, un-, Umfang an Kästchen, HSU-Themen Stoffe und Berufe nach Arbeitsfeldern, mehr Sätze, Texte und Sachaufgaben.
-- **Klasse 3 (Version 0.12.0):** K3-1 bis K3-12 aus [plaene/klasse-3.md](plaene/klasse-3.md) sind umgesetzt: Wörterbuch mit dem ISB-Grundwortschatz 3/4, Rechnen bis 1000 mit halbschriftlichen und schriftlichen Verfahren, Rechtschreiben, Lesen mit Texten, Sprache mit Zeitformen und Satzgliedern, das neue Fach Englisch mit englischer Stimme, Messen mit Waage und Messbecher, Würfelnetze und Würfelgebäude, Zeitspannen mit Minuten und acht HSU-Themen. Dazu kamen Bandornamente, die Teile des Auges, 20 Lesetexte und 39 englische Dialoge. Offen ist der Abgleich der englischen Wortliste mit der Liste der Schule.
-- **Klasse 4 (Version 0.13.0):** K4-1 bis K4-10 aus [plaene/klasse-4.md](plaene/klasse-4.md) sind umgesetzt: Zahlen bis zur Million, schriftliches Multiplizieren und Dividieren Schritt für Schritt, Satzglieder und Fälle, Zeitformen und wörtliche Rede, längere Texte, Redewendungen, mehrschrittige Sachaufgaben, Maßstab und Würfel kippen, Englisch mit Uhrzeit und Einkaufen, acht HSU-Themen. Klasse 3 ist um Bandornamente, die Teile des Auges, mehr Texte und Dialoge ergänzt.
-- **Verbundene Schrift (Version 0.14.0):** K2-11 ist umgesetzt: Vereinfachte Ausgangsschrift und Schulausgangsschrift als Strichvorlagen, wählbar pro Profil im Elternbereich. Wörter werden in einem Zug nachgespurt, i-Punkte und Querstriche kommen zum Schluss. Die Vorlagen sind eigene Annäherungen und sollten mit der Vorlage der Schule abgeglichen werden.
+- **Danach:** Klasse 1 nach Lehrplan, HSU und die Klassen 2–4 (Versionen 0.6–0.14) sowie das Review mit Aufräumen (0.15) stehen im [CHANGELOG](CHANGELOG.md), der Stand pro Klasse in [plaene/](plaene/README.md).
 
 | Phase                          | Inhalt                                                                                                                                                                                                                                                                                                                                                                    | Fertig, wenn …                                                                                               | Umfang |
 | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ------ |
@@ -455,9 +449,9 @@ Die Rechenaufgaben brauchen kein Wörterbuch, sie werden nach Regeln erzeugt. Da
 
 **Abhängigkeiten:** Rechnen (Phase 4) braucht nur den Kern und kann deshalb parallel zu den Wörterbüchern und zu Lesen entstehen. Lesen und Schreiben brauchen die Wörterbücher aus Phase 2.
 
-**Klassen 2–4:** Sie sind keine Phase von Version 1. Später entsteht jede Klasse nach demselben Muster wie die Phasen 2–6: Wörterbuch, Katalog-Einträge und neue Module nur dort, wo die vorhandenen nicht ausreichen. Die Pläne pro Klasse stehen in [plaene/](plaene/README.md).
+**Klassen 2–4:** Sie entstanden nach demselben Muster wie die Phasen 2–6: Wörterbuch, Katalog-Einträge und neue Module nur dort, wo die vorhandenen nicht ausreichen. Die Pläne pro Klasse stehen in [plaene/](plaene/README.md).
 
-**Weitere Bundesländer:** Auch sie gehören nicht zu Version 1. Für ein neues Land wird eine Anpassung unter `laender/<Code>/` angelegt und das Land danach in `laender/index.json` aktiviert.
+**Weitere Bundesländer:** Für ein neues Land wird eine Anpassung unter `laender/<Code>/` angelegt und das Land danach in `laender/index.json` aktiviert.
 
 ## 12. Tests
 
@@ -468,7 +462,10 @@ Die Rechenaufgaben brauchen kein Wörterbuch, sie werden nach Regeln erzeugt. Da
   - Rechen-Generatoren als Property-Tests: Ergebnis immer im Zahlenraum, nie negativ
   - Wertung der Einheit (Sterne, Krone)
   - Storage-Migrationen
-- **Komponenten-Tests:** Logik der Kacheln (Reihenfolge, Ablenker)
+- **Komponenten-Tests:** Kacheln (Reihenfolge, Ablenker), Uhr, Zahleneingabe, Antwortknöpfe, Bild-Auswahl, Rechnung wählen, schriftliches Rechnen, Tastaturbedienung
+- **Daten-Tests:** `data:check` als Test (Wörterbücher, Texte, Katalog, Bilder, Schriften, Länder); jedes Modul wird im Katalog benutzt
+- **E2E (Playwright + axe):** erster Start, Profil, eine Einheit je Fach, jede Kategorie der Klassen 2–4, keine externen Anfragen, WCAG 2.1 AA
+- **Coverage** mit Schwellen als Ratsche (nur anheben)
 - **Katalog-Tests:**
   - Jeder Eintrag verweist auf ein vorhandenes Modul mit gültigen Parametern.
   - Jedes Profil sieht genau das, was es sehen soll: die eigene Klasse, die Klassen darunter und freigeschaltete höhere Klassen.
@@ -493,17 +490,15 @@ Die Rechenaufgaben brauchen kein Wörterbuch, sie werden nach Regeln erzeugt. Da
 | Basis-Katalog und Lehrpläne der Länder weichen voneinander ab       | Abweichungen kommen in die Länderanpassung. Bayern wird vor jeder neuen Klasse mit dem LehrplanPLUS abgeglichen, andere Länder erst, wenn sie aktiviert werden. |
 | Eine Länderanpassung verweist ins Leere oder widerspricht der Basis | `data:check` prüft den zusammengesetzten Inhalt jedes aktiven Landes                                                                                            |
 
-## 14. Später (nicht in Version 1)
+## 14. Später
 
-- Inhalte für die Klassen 3 und 4 nach den Plänen in [plaene/](plaene/README.md); in Klasse 2 fehlt noch die verbundene Schrift
-- Heimat- und Sachunterricht: Stufen 1 bis 3 sind umgesetzt ([plaene/hsu-klasse-1.md](plaene/hsu-klasse-1.md))
+- Abgleich mit der Schule: Schrift-Vorlagen (Strichreihenfolge, VA/SAS), englische Wortliste
 - Weitere Bundesländer: jeweils eine Länderanpassung, danach das Land in der Länderliste aktivieren
 - Laute, die die Eltern selbst aufnehmen (Mikrofon, lokal gespeichert)
 - Sticker-Album oder Welten zum Freischalten mit Kronen
-- Geometrie und Formen (als Bereich „Formen“ ab Klasse 2 geplant, siehe [plaene/klasse-2.md](plaene/klasse-2.md))
 - Tageslimit für Einheiten
 
-## 15. Erweiterungen vor Version 1.0 (aus der ToDo-Bewertung)
+## 15. Erweiterungen in Klasse 1 (E1–E6, aus der ToDo-Bewertung)
 
 Bewertet am 20.11.2026, Punkt für Punkt:
 
@@ -638,24 +633,4 @@ Bewertet am 20.11.2026, Punkt für Punkt:
 
 **Reihenfolge:** E1 → E2 → E3 und E4 → E5 → E6. E5 hängt von nichts ab und kann auch früher kommen.
 
-## 16. ToDos vom 23.11.2026 – ✅ umgesetzt
-
-- **Erste Aufgabe ohne Ton:** Auf Touch-Geräten zählt erst das Loslassen des Fingers als Nutzer-Geste, nicht `pointerdown`. Der Audio-Kontext startete deshalb pausiert, und die Sprachausgabe war beim ersten Satz einer Einheit oft noch nicht bereit. Jetzt werden Audio und Sprachausgabe bei `pointerup`, `touchend`, `click` und `keydown` freigeschaltet, die Sprachausgabe wird mit einem stummen Satz geweckt, und `speak()` bricht nur ab, wenn wirklich etwas läuft, und wartet danach kurz (Chrome verschluckt sonst den nächsten Satz). Der aktuelle Satz wird festgehalten, damit Chrome ihn nicht vorzeitig aufräumt.
-- **Native Tastatur:** Die eigene Bildschirmtastatur ist entfernt. „ABC-Tastatur“ und „Buchstaben legen“ nutzen ein gemeinsames Eingabefeld (`schreiben/tippen`) mit der Tastatur des Geräts. Ein unsichtbares `<input>` liegt über der großen Buchstabenanzeige, sodass Markierungen nach Fehlern und der automatische Großbuchstabe erhalten bleiben. Nur Buchstaben werden übernommen; Vorschläge, Autokorrektur und automatische Großschreibung der Tastatur sind aus. „Buchstaben legen“ zeigt ein Kästchen pro Buchstabe (die Wortlänge ist sichtbar), „ABC-Tastatur“ schreibt frei. Mit `interactive-widget=resizes-content` verkleinert die eingeblendete Tastatur das Layout, und ✓ steht neben dem Feld, damit alles sichtbar bleibt.
-- **Freihand-Aufgaben im Hochformat ohne Scrollen:** Übungsmodule können `layout: 'fit'` setzen. Die Einheit füllt dann im Hochformat genau die Bildschirmhöhe, und das Schreibfeld nimmt den restlichen Platz. Bei „Wort in Kästchen schreiben“ stehen Bild und Kästchen nebeneinander, und der Hinweis liegt über dem Schreibfeld. „Nachspuren“ nutzt dasselbe Layout.
-
-## 17. CI/CD: QA- und Sicherheitsschritte (23.11.2026) – ✅ umgesetzt
-
-- **Qualität:** eigener Typecheck-Schritt, Unit-Tests mit Coverage (V8) und Schwellen knapp unter dem aktuellen Stand als Ratsche, Coverage-Bericht als Artefakt.
-- **E2E und Barrierefreiheit:** Playwright testet genau das Artefakt, das deployt wird (gleicher `BASE_PATH`), auf einem Pixel-7-Profil. axe prüft nach WCAG 2.1 AA. Dabei gefunden und behoben: zu wenig Kontrast im Gerätetest, Bild-, Formen- und Zehnerfeld-Knöpfe ohne zugänglichen Namen (jetzt neutral „Bild 1“, „Antwort 2“, „Feld 3“, damit die Lösung nicht verraten wird), Name und Sterne auf der Startseite mit abweichendem zugänglichem Namen.
-- **Lieferkette:** Lizenzprüfung der Laufzeit-Abhängigkeiten (`scripts/check-licenses.mjs`), SBOM (CycloneDX), Build-Provenienz bei Releases, alle Actions auf Commit-SHAs gepinnt, `persist-credentials: false`, kein Cache im Deploy-Workflow.
-- **Workflows:** actionlint (inkl. shellcheck) und zizmor.
-- **OpenSSF Scorecard** als eigener Workflow, Ergebnisse in Code scanning; die Prüfung neuer Abhängigkeiten zeigt deren Scorecard-Wert.
-- **Nicht aufgenommen:** Lighthouse (die PWA-Kategorie gibt es nicht mehr, Barrierefreiheit deckt axe ab) und ein zweiter SAST-Scanner neben CodeQL.
-
-## 18. ToDos vom 23.11.2026 (2) – ✅ umgesetzt
-
-- **Zifferntastatur beim Rechnen:** `NumberPad` ist durch `NumberInput` ersetzt: ein unsichtbares `<input inputmode="numeric">` über der großen Anzeige, nur Ziffern ohne führende Null, ✓ neben dem Feld. Plus/Minus und Zahlenhaus nutzen es; Gleichung und Haus werden bei geöffneter Tastatur kleiner.
-- **Elternbereich:** Die Rechenaufgabe der Eltern-Sperre nutzt ebenfalls `NumberInput`, die eigene Tastatur ist entfernt.
-- **Sterne, Kronen und Statistik laufen ab:** neue Einstellung `rewardDays` pro Profil (14 Tage oder 1 Monat, Standard 14 Tage). Einheiten, die vor Beginn des Zeitraums (Tagesanfang vor `rewardDays − 1` Tagen) gestartet wurden, werden beim Öffnen des Profils, nach jeder Einheit und in der Statistik vom Gerät gelöscht (`currentSessions`). Der Lernstand pro Aufgabe bleibt erhalten. Kronen-Regal und Statistik zeigen den Zeitraum an; die Statistik zeigt bei einem Monat 30 Balken.
-- **Datenschutz-Seite** (`/datenschutz`), verlinkt auf dem Startbildschirm, der Profilauswahl und im Elternbereich: was auf dem Gerät liegt und wie lange, Sicherung, Sprachausgabe (Online-Stimmen können Text an den Anbieter schicken), Bereitstellung über GitHub Pages, Rechte, Projekt. Ohne Links nach außen.
+Die ToDos vom 23.11.2026 (Ton bei der ersten Aufgabe, Tastatur des Geräts, Freihand-Layout, Ablauf von Sternen und Kronen, Datenschutz-Seite) und die CI/CD-Schritte stehen jetzt im [CHANGELOG](CHANGELOG.md) unter 0.3 und 0.4.

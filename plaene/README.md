@@ -47,19 +47,19 @@ In den Klassenplänen steht bei jedem Fach, welche Lernbereiche die App abdeckt 
 
 ## 3. Bereiche (Fächer) in der App
 
-| Kachel       | ab Klasse           | Lehrplan                                                                       | Status                                            |
-| ------------ | ------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------- |
-| Lesen 📖     | 1                   | Deutsch 2 (und 4.3, soweit es ums Erlesen von Wortbausteinen geht)             | vorhanden                                         |
-| Schreiben ✏️ | 1                   | Deutsch 3.1 (Schrift) und 4.4 (Richtig schreiben)                              | vorhanden                                         |
-| Sprache 🧩   | 2                   | Deutsch 4.3 (Wortarten, Satz, Wortbildung)                                     | **neu**                                           |
-| Rechnen 🔢   | 1                   | Mathematik 1 Zahlen und Operationen, 4 Daten und Zufall                        | vorhanden                                         |
-| Formen 🔷    | 2 (optional auch 1) | Mathematik 2 Raum und Form                                                     | **neu**                                           |
-| Messen 📏    | 2                   | Mathematik 3 Größen und Messen: Geld, Längen, ab Klasse 3 Gewicht und Hohlmaße | **neu**                                           |
-| Uhr 🕒       | 1                   | Mathematik 3 (Uhrzeit, Zeitspannen, Kalender), HSU 4.1                         | vorhanden, wird erweitert                         |
-| HSU 🔍       | 1                   | Heimat- und Sachunterricht                                                     | **neu**, siehe [hsu-klasse-1.md](hsu-klasse-1.md) |
-| Englisch 🇬🇧  | 3                   | Englisch 3/4                                                                   | **neu**                                           |
+| Kachel       | ab Klasse           | Lehrplan                                                                       | Status                                                  |
+| ------------ | ------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------- |
+| Lesen 📖     | 1                   | Deutsch 2 (und 4.3, soweit es ums Erlesen von Wortbausteinen geht)             | ✅ Klasse 1–4                                           |
+| Schreiben ✏️ | 1                   | Deutsch 3.1 (Schrift) und 4.4 (Richtig schreiben)                              | ✅ Klasse 1–4, verbundene Schrift ab Klasse 2           |
+| Sprache 🧩   | 2                   | Deutsch 4.3 (Wortarten, Satz, Wortbildung)                                     | ✅ Klasse 2–4 (erste Übungen schon in Klasse 1)         |
+| Rechnen 🔢   | 1                   | Mathematik 1 Zahlen und Operationen, 4 Daten und Zufall                        | ✅ Klasse 1–4                                           |
+| Formen 🔷    | 2 (optional auch 1) | Mathematik 2 Raum und Form                                                     | ✅ Klasse 2–4 (in Klasse 1 unter Rechnen)               |
+| Messen 📏    | 2                   | Mathematik 3 Größen und Messen: Geld, Längen, ab Klasse 3 Gewicht und Hohlmaße | ✅ Klasse 2–4                                           |
+| Uhr 🕒       | 1                   | Mathematik 3 (Uhrzeit, Zeitspannen, Kalender), HSU 4.1                         | ✅ Klasse 1–4                                           |
+| HSU 🔍       | 1                   | Heimat- und Sachunterricht                                                     | ✅ Klasse 1–4, siehe [hsu-klasse-1.md](hsu-klasse-1.md) |
+| Englisch 🇬🇧  | 3                   | Englisch 3/4                                                                   | ✅ Klasse 3–4                                           |
 
-Technisch ist ein neuer Bereich klein: `Topic` und `TOPIC_INFO` in `src/core/types.ts` erweitern, Elternbereich und E2E-Test ergänzen. Beim Umzug der Uhr in einen eigenen Bereich waren es 18 Dateien mit kleinen Änderungen.
+Stand 28.11.2026: alle Bereiche umgesetzt. Technisch ist ein neuer Bereich klein: `Topic` und `TOPIC_INFO` in `src/core/types.ts` erweitern, Elternbereich und E2E-Test ergänzen. Beim Umzug der Uhr in einen eigenen Bereich waren es 18 Dateien mit kleinen Änderungen.
 
 Zwei Anpassungen sind nötig, weil es mehr Bereiche werden:
 
@@ -233,18 +233,18 @@ Aufwand wie in PLAN.md: S = klein, M = mittel, L = groß.
 
 ## 7. Reihenfolge der Umsetzung
 
-Das Kind ist jetzt in Klasse 1. Daraus ergibt sich die Reihenfolge:
+Geplant war die Reihenfolge nach dem Schuljahr des Kindes (es ist jetzt in Klasse 1). Umgesetzt sind inzwischen alle Schritte, schneller als geplant (Versionen 0.6–0.14, siehe [CHANGELOG](../CHANGELOG.md)); die Spalte „Wann gebraucht“ sagt deshalb nur noch, wann die Inhalte spätestens auf dem Gerät sein müssen.
 
 | Schritt | Inhalt                                                                                                          | Wann gebraucht                 | Aufwand |
 | ------- | --------------------------------------------------------------------------------------------------------------- | ------------------------------ | ------- |
 | 1       | Querschnitt: neue Bereiche, Kacheln pro Klasse, Einheiten, Kategorien, Schwerpunkt, Stolpersteine (Abschnitt 4) | vor allem anderen              | M–L     |
-| 2a      | Lücken der Klasse 1 schließen ([klasse-1-abgleich.md](klasse-1-abgleich.md))                                    | sofort, im laufenden Schuljahr | XL      |
-| 2b      | HSU Klasse 1, Stufe 1 ([hsu-klasse-1.md](hsu-klasse-1.md)), parallel zu 2a                                      | sofort, im laufenden Schuljahr | M–L     |
-| 3       | Klasse 2 ([klasse-2.md](klasse-2.md))                                                                           | ab September 2027              | XL      |
-| 4       | Klasse 3 ([klasse-3.md](klasse-3.md)), mit Englisch                                                             | ab September 2028              | XL      |
-| 5       | Klasse 4 ([klasse-4.md](klasse-4.md))                                                                           | ab September 2029              | L       |
+| 2a      | Lücken der Klasse 1 schließen ([klasse-1-abgleich.md](klasse-1-abgleich.md)) – ✅ 0.6.0, 0.9.0                  | sofort, im laufenden Schuljahr | XL      |
+| 2b      | HSU Klasse 1, Stufe 1–3 ([hsu-klasse-1.md](hsu-klasse-1.md)) – ✅ 0.6.0–0.8.0                                   | sofort, im laufenden Schuljahr | M–L     |
+| 3       | Klasse 2 ([klasse-2.md](klasse-2.md)) – ✅ 0.10.0, 0.11.0, verbundene Schrift 0.14.0                            | ab September 2027              | XL      |
+| 4       | Klasse 3 ([klasse-3.md](klasse-3.md)), mit Englisch – ✅ 0.12.0                                                 | ab September 2028              | XL      |
+| 5       | Klasse 4 ([klasse-4.md](klasse-4.md)) – ✅ 0.13.0                                                               | ab September 2029              | L       |
 
-Jede Klasse entsteht wie in PLAN.md (Abschnitt 11) beschrieben: Wörterbuch und Inhalte, Katalog-Einträge, neue Module nur dort, wo die vorhandenen nicht reichen. Vor jeder Klasse wird der Lehrplan erneut abgeglichen (PLAN.md, Abschnitt 13), denn Bayern überarbeitet einzelne Fachlehrpläne (zuletzt Englisch zur Flexibilisierung der Stundentafel).
+Jede Klasse entstand wie in PLAN.md (Abschnitt 11) beschrieben: Wörterbuch und Inhalte, Katalog-Einträge, neue Module nur dort, wo die vorhandenen nicht reichen. Bevor das Kind in eine neue Klasse kommt, wird der Lehrplan erneut abgeglichen (PLAN.md, Abschnitt 13), denn Bayern überarbeitet einzelne Fachlehrpläne (zuletzt Englisch zur Flexibilisierung der Stundentafel).
 
 ## 8. Quellen
 

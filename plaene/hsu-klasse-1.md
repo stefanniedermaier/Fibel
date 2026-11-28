@@ -126,7 +126,7 @@ Für alle Module gilt:
 
 ### Datendatei
 
-`src/data/basis/klasse-1/sache.json` enthält Begriffe und Themen:
+`src/data/common/sache.json` (anfangs `basis/klasse-1/sache.json`) enthält Begriffe und Themen aller Klassen:
 
 ```json
 {
@@ -192,7 +192,7 @@ OpenMoji 17 (im Projekt vorhanden) wurde auf die Motive der Stufe 1 und 2 geprü
 | Startseite          | HSU-Kachel nur, wenn mindestens ein Thema freigeschaltet ist; Kacheln nur für Bereiche der eigenen Klasse (README, Abschnitt 3)                                                                                                                                                 | S       |
 | Themenwahl          | Die Themen sind die Kategorien des Fachs (README, Abschnitt 4): Nach dem Tipp auf HSU wählt das Kind ein Thema (Bildkachel, Name wird vorgelesen); die Einheit mischt nur die Aufgaben dieses Themas. Kein „Alles gemischt“; „Stolpersteine“ gibt es wie in den anderen Fächern | M       |
 | Module              | `sache.hoeren-bild`, `sache.paare`, `sache.sortieren`, `sache.reihenfolge`, `sache.stimmt-das` (Abschnitt 5)                                                                                                                                                                    | M       |
-| Daten               | `basis/klasse-1/sache.json`, Typen, Laden in `content.ts`, Länderanpassung (Feste, Namen)                                                                                                                                                                                       | M       |
+| Daten               | `common/sache.json`, Typen, Laden in `content.ts`, Länderanpassung (Feste, Namen)                                                                                                                                                                                               | M       |
 | Elternbereich       | „HSU“: Themen-Raster zum Freischalten, Mülltonnen zu Hause, Forscheraufträge zum Vorlesen                                                                                                                                                                                       | S–M     |
 | Prüfungen und Tests | `data:check`-Regeln (Abschnitt 6), Unit-Tests der Generatoren (keine Dopplungen, eindeutige Lösung), E2E: eine HSU-Einheit                                                                                                                                                      | S–M     |
 
@@ -212,7 +212,7 @@ Session-Engine, Leitner, Sterne, Kronen und Statistik bleiben unverändert; die 
 - Die neun Themen sind die Kategorien, ohne „Alles gemischt“. Halbjahr 1: Obst und Gemüse, Sinne, Jahreszeiten, Feste, Wetter. Halbjahr 2 (anfangs aus): Wiese, Haus- und Nutztiere, Hecke, Berufe und Werkzeuge.
 - Module: `sache.hoeren-bild` („Tippe auf den Apfel.“), `sache.paare` („Was gibt uns die Kuh?“), `sache.sortieren` (Obst/Gemüse, Erntezeit, Jahreszeit, Feste, Haus-/Nutztier, „Kann es fliegen?“) und `lesen.reihenfolge` mit eigenen Abläufen (Nahrungsketten Pflanze – Schnecke – Amsel und Körner – Maus – Eule, Raupe – Schmetterling).
 - Nach jeder richtigen Antwort spricht die App den Merksatz des Begriffs.
-- Inhalte: `src/data/basis/klasse-1/sache.json` mit 112 Begriffen; `data:check` prüft Begriffe, Bilder, Gruppen, Paare und Abläufe.
+- Inhalte: `src/data/common/sache.json` (damals `basis/klasse-1/sache.json`) mit 112 Begriffen; `data:check` prüft Begriffe, Bilder, Gruppen, Paare und Abläufe.
 - **Abweichungen:** „Zeit“ heißt „Zeit und Jahreszeiten“ und übt Jahreszeiten und Tagesabläufe; die Uhr selbst bleibt im Fach Uhr. Abläufe zählen im HSU weniger (Gewicht 0,4), damit sich zwei Abläufe in einer Einheit nicht ständig wiederholen.
 
 **Stand (27.11.2026, Version 0.7.0):** Stufe 2 ist umgesetzt.
