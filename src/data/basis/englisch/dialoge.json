@@ -1,0 +1,320 @@
+[
+  {
+    "id": "d1",
+    "frage": "Hello! What's your name?",
+    "antwort": "My name is Tom.",
+    "falsch": ["I'm fine, thank you.", "I'm eight."]
+  },
+  {
+    "id": "d2",
+    "frage": "How are you?",
+    "antwort": "I'm fine, thank you.",
+    "falsch": ["My name is Lisa.", "Goodbye!"]
+  },
+  {
+    "id": "d3",
+    "frage": "How old are you?",
+    "antwort": "I'm eight.",
+    "falsch": ["I'm fine.", "Yes, please."]
+  },
+  {
+    "id": "d4",
+    "frage": "Goodbye!",
+    "antwort": "Bye-bye! See you!",
+    "falsch": ["Hello!", "Thank you."]
+  },
+  {
+    "id": "d5",
+    "frage": "Good morning!",
+    "antwort": "Good morning!",
+    "falsch": ["Good night!", "I'm nine."]
+  },
+  {
+    "id": "d6",
+    "frage": "Do you like apples?",
+    "antwort": "Yes, I do.",
+    "falsch": ["I'm fine.", "My name is Anna."]
+  },
+  {
+    "id": "d7",
+    "frage": "Thank you!",
+    "antwort": "You're welcome.",
+    "falsch": ["Goodbye.", "I'm ten."]
+  },
+  {
+    "id": "d8",
+    "frage": "Can I have a pencil, please?",
+    "antwort": "Here you are.",
+    "falsch": ["Good night.", "I'm sad."]
+  },
+  {
+    "id": "d9",
+    "frage": "Sorry!",
+    "antwort": "That's okay.",
+    "falsch": ["Thank you.", "Hello."]
+  },
+  {
+    "id": "d10",
+    "frage": "Have you got a pet?",
+    "antwort": "Yes, I've got a dog.",
+    "falsch": ["I'm fine, thank you.", "It's blue."]
+  },
+  {
+    "id": "d11",
+    "frage": "What's your favourite colour?",
+    "antwort": "My favourite colour is blue.",
+    "falsch": ["I'm eight.", "Yes, please."]
+  },
+  {
+    "id": "d12",
+    "frage": "Happy birthday!",
+    "antwort": "Thank you!",
+    "falsch": ["Sorry!", "Goodbye!"]
+  },
+  {
+    "id": "d13",
+    "frage": "Hi! I'm Ben. And you?",
+    "antwort": "I'm Mia.",
+    "falsch": ["I'm fine, thank you.", "Yes, I do."]
+  },
+  {
+    "id": "d14",
+    "frage": "Good night!",
+    "antwort": "Good night! Sleep well.",
+    "falsch": ["Good morning!", "Here you are."]
+  },
+  {
+    "id": "d15",
+    "frage": "How are you today?",
+    "antwort": "I'm happy.",
+    "falsch": ["I'm eight.", "It's red."]
+  },
+  {
+    "id": "d16",
+    "frage": "Who is this?",
+    "antwort": "This is my sister.",
+    "falsch": ["It's a dog.", "I'm fine."]
+  },
+  {
+    "id": "d17",
+    "frage": "Is this your mum?",
+    "antwort": "Yes, it is.",
+    "falsch": ["I'm nine.", "Thank you."]
+  },
+  {
+    "id": "d18",
+    "frage": "Have you got a brother?",
+    "antwort": "No, I haven't.",
+    "falsch": ["It's green.", "Good night."]
+  },
+  {
+    "id": "d19",
+    "frage": "What's this?",
+    "antwort": "It's a pencil.",
+    "falsch": ["This is my dad.", "I'm fine."]
+  },
+  {
+    "id": "d20",
+    "frage": "What colour is it?",
+    "antwort": "It's green.",
+    "falsch": ["It's a ruler.", "I'm ten."]
+  },
+  {
+    "id": "d21",
+    "frage": "How many cats?",
+    "antwort": "Three cats.",
+    "falsch": ["Blue cats.", "Yes, please."]
+  },
+  {
+    "id": "d22",
+    "frage": "Do you like pizza?",
+    "antwort": "No, I don't.",
+    "falsch": ["It's yellow.", "My name is Paul."]
+  },
+  {
+    "id": "d23",
+    "frage": "Can you swim?",
+    "antwort": "Yes, I can.",
+    "falsch": ["It's a fish.", "Goodbye."]
+  },
+  {
+    "id": "d24",
+    "frage": "What's your favourite animal?",
+    "antwort": "My favourite animal is the lion.",
+    "falsch": ["It's Monday.", "I'm sad."]
+  },
+  {
+    "id": "d25",
+    "frage": "Where is my book?",
+    "antwort": "It's on the table.",
+    "falsch": ["It's blue.", "Yes, I do."]
+  },
+  {
+    "id": "d26",
+    "frage": "Do you like Maths?",
+    "antwort": "Yes, I do. It's great!",
+    "falsch": ["It's a pen.", "Good night."]
+  },
+  {
+    "id": "d27",
+    "frage": "Would you like an apple?",
+    "antwort": "Yes, please.",
+    "falsch": ["I'm eight.", "My name is Tim."]
+  },
+  {
+    "id": "d28",
+    "frage": "Can I go to the toilet, please?",
+    "antwort": "Yes, you can.",
+    "falsch": ["It's red.", "I'm fine."]
+  },
+  {
+    "id": "d29",
+    "frage": "What's the weather like?",
+    "antwort": "It's sunny.",
+    "falsch": ["It's a cat.", "I'm nine."]
+  },
+  {
+    "id": "d30",
+    "frage": "Where are you from?",
+    "antwort": "I'm from Germany.",
+    "falsch": ["I'm fine.", "It's blue."]
+  },
+  {
+    "id": "d31",
+    "frage": "Can you play football?",
+    "antwort": "Yes, I can.",
+    "falsch": ["It's red.", "Good night."]
+  },
+  {
+    "id": "d32",
+    "frage": "Is it a cat?",
+    "antwort": "No, it isn't. It's a dog.",
+    "falsch": ["Yes, please.", "I'm happy."]
+  },
+  {
+    "id": "d33",
+    "frage": "How many pencils have you got?",
+    "antwort": "I've got five pencils.",
+    "falsch": ["It's yellow.", "Goodbye."]
+  },
+  {
+    "id": "d34",
+    "frage": "What's your teacher's name?",
+    "antwort": "Her name is Mrs Miller.",
+    "falsch": ["It's Monday.", "I'm sad."]
+  },
+  {
+    "id": "d35",
+    "frage": "Do you like bananas?",
+    "antwort": "Yes, I do. They're yummy!",
+    "falsch": ["It's green.", "Bye-bye."]
+  },
+  {
+    "id": "d36",
+    "frage": "Are you hungry?",
+    "antwort": "Yes, I am.",
+    "falsch": ["It's a book.", "I'm from Germany."]
+  },
+  {
+    "id": "d37",
+    "frage": "Let's play!",
+    "antwort": "Okay, great idea!",
+    "falsch": ["I'm eight.", "It's a pen."]
+  },
+  {
+    "id": "d38",
+    "frage": "What's in your schoolbag?",
+    "antwort": "A book and a ruler.",
+    "falsch": ["I'm fine.", "It's sunny."]
+  },
+  {
+    "id": "d39",
+    "frage": "Merry Christmas!",
+    "antwort": "Merry Christmas to you too!",
+    "falsch": ["Good morning.", "I can swim."]
+  },
+  {
+    "id": "d40",
+    "frage": "What do you like doing?",
+    "antwort": "I like swimming.",
+    "falsch": ["I'm nine.", "It's a dog."],
+    "klasse": 4
+  },
+  {
+    "id": "d41",
+    "frage": "What's your hobby?",
+    "antwort": "My hobby is reading.",
+    "falsch": ["It's blue.", "Thank you."],
+    "klasse": 4
+  },
+  {
+    "id": "d42",
+    "frage": "Can I help you?",
+    "antwort": "Yes, please. I'd like an apple.",
+    "falsch": ["I'm fine.", "Happy birthday!"],
+    "klasse": 4
+  },
+  {
+    "id": "d43",
+    "frage": "How much is the T-shirt?",
+    "antwort": "It's ten euros.",
+    "falsch": ["It's red.", "Yes, I can."],
+    "klasse": 4
+  },
+  {
+    "id": "d44",
+    "frage": "Here you are.",
+    "antwort": "Thank you!",
+    "falsch": ["How old are you?", "It's sunny."],
+    "klasse": 4
+  },
+  {
+    "id": "d45",
+    "frage": "Would you like to come to my party?",
+    "antwort": "Yes, I'd love to!",
+    "falsch": ["It's a cake.", "I'm from Germany."],
+    "klasse": 4
+  },
+  {
+    "id": "d46",
+    "frage": "When is your birthday?",
+    "antwort": "It's in May.",
+    "falsch": ["I'm ten.", "It's a present."],
+    "klasse": 4
+  },
+  {
+    "id": "d47",
+    "frage": "What do you want for Christmas?",
+    "antwort": "I want a new bike.",
+    "falsch": ["It's Monday.", "I like Easter."],
+    "klasse": 4
+  },
+  {
+    "id": "d48",
+    "frage": "Do you like this dress?",
+    "antwort": "Yes, it's very nice.",
+    "falsch": ["I'm fine.", "It's two o'clock."],
+    "klasse": 4
+  },
+  {
+    "id": "d49",
+    "frage": "Anything else?",
+    "antwort": "No, thank you.",
+    "falsch": ["Goodbye!", "It's in June."],
+    "klasse": 4
+  },
+  {
+    "id": "d50",
+    "frage": "What's the time?",
+    "antwort": "It's three o'clock.",
+    "falsch": ["It's three euros.", "I'm three."],
+    "klasse": 4
+  },
+  {
+    "id": "d51",
+    "frage": "Trick or treat!",
+    "antwort": "Here's some chocolate!",
+    "falsch": ["Merry Christmas!", "How are you?"],
+    "klasse": 4
+  }
+]

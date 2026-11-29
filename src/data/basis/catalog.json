@@ -3,200 +3,5755 @@
     "id": "k1.lesen.silben-hoeren",
     "grade": 1,
     "topic": "lesen",
+    "category": "lesen.hoeren",
+    "unit": "k1.lesen.silben",
     "exercise": "lesen.silben-hoeren",
-    "params": { "wordGrade": 1 },
+    "params": {
+      "wordGrade": 1
+    },
     "title": "Silben hören"
   },
   {
     "id": "k1.lesen.wort-bild",
     "grade": 1,
     "topic": "lesen",
+    "category": "lesen.woerter",
+    "unit": "k1.lesen.woerter",
     "exercise": "lesen.wort-bild",
-    "params": { "wordGrade": 1 },
+    "params": {
+      "wordGrade": 1
+    },
     "title": "Wort lesen, Bild finden"
   },
   {
     "id": "k1.lesen.bild-wort",
     "grade": 1,
     "topic": "lesen",
+    "category": "lesen.woerter",
+    "unit": "k1.lesen.woerter",
     "exercise": "lesen.bild-wort",
-    "params": { "wordGrade": 1 },
+    "params": {
+      "wordGrade": 1
+    },
     "title": "Bild ansehen, Wort finden"
+  },
+  {
+    "id": "k1.lesen.blitzlesen",
+    "grade": 1,
+    "topic": "lesen",
+    "category": "lesen.woerter",
+    "unit": "k1.lesen.woerter",
+    "exercise": "lesen.blitzlesen",
+    "params": {
+      "wordGrade": 1
+    },
+    "title": "Blitzlesen"
+  },
+  {
+    "id": "k1.lesen.satz-bild",
+    "grade": 1,
+    "topic": "lesen",
+    "category": "lesen.saetze",
+    "unit": "k1.lesen.saetze",
+    "exercise": "lesen.satz-bild",
+    "params": {
+      "mode": "waehlen"
+    },
+    "title": "Satz lesen, Bild finden"
+  },
+  {
+    "id": "k1.lesen.satz-stimmt",
+    "grade": 1,
+    "topic": "lesen",
+    "category": "lesen.saetze",
+    "unit": "k1.lesen.saetze",
+    "exercise": "lesen.satz-bild",
+    "params": {
+      "mode": "stimmt"
+    },
+    "title": "Passt der Satz zum Bild?"
+  },
+  {
+    "id": "k1.lesen.texte",
+    "grade": 1,
+    "topic": "lesen",
+    "category": "lesen.saetze",
+    "unit": "k1.lesen.texte",
+    "exercise": "lesen.text-fragen",
+    "params": {
+      "kind": "lesen"
+    },
+    "title": "Kurze Texte lesen"
+  },
+  {
+    "id": "k1.lesen.bildergeschichten",
+    "grade": 1,
+    "topic": "lesen",
+    "category": "lesen.saetze",
+    "unit": "k1.lesen.geschichten",
+    "exercise": "lesen.reihenfolge",
+    "params": {},
+    "title": "Was passiert zuerst?"
   },
   {
     "id": "k1.lesen.anlaut",
     "grade": 1,
     "topic": "lesen",
+    "category": "lesen.woerter",
+    "unit": "k1.lesen.laute",
     "exercise": "lesen.anlaut",
-    "params": { "wordGrade": 1 },
+    "params": {
+      "wordGrade": 1
+    },
     "title": "Anlaut erkennen"
   },
   {
     "id": "k1.lesen.silben-klatschen",
     "grade": 1,
     "topic": "lesen",
+    "category": "lesen.hoeren",
+    "unit": "k1.lesen.silben",
     "exercise": "lesen.silben-klatschen",
-    "params": { "wordGrade": 1 },
+    "params": {
+      "wordGrade": 1
+    },
     "title": "Silben klatschen"
   },
   {
     "id": "k1.lesen.reimen",
     "grade": 1,
     "topic": "lesen",
+    "category": "lesen.hoeren",
+    "unit": "k1.lesen.laute",
     "exercise": "lesen.reimen",
-    "params": { "wordGrade": 1 },
+    "params": {
+      "wordGrade": 1
+    },
     "title": "Was reimt sich?"
   },
   {
     "id": "k1.lesen.anlaut-gleich",
     "grade": 1,
     "topic": "lesen",
+    "category": "lesen.hoeren",
+    "unit": "k1.lesen.laute",
     "exercise": "lesen.anlaut-gleich",
-    "params": { "wordGrade": 1 },
+    "params": {
+      "wordGrade": 1
+    },
     "title": "Gleicher Anfang"
   },
   {
     "id": "k1.lesen.anlaut-fremd",
     "grade": 1,
     "topic": "lesen",
+    "category": "lesen.hoeren",
+    "unit": "k1.lesen.laute",
     "exercise": "lesen.anlaut-fremd",
-    "params": { "wordGrade": 1 },
+    "params": {
+      "wordGrade": 1
+    },
     "title": "Welches fängt anders an?"
+  },
+  {
+    "id": "k1.lesen.lautposition",
+    "grade": 1,
+    "topic": "lesen",
+    "category": "lesen.hoeren",
+    "unit": "k1.lesen.laute",
+    "exercise": "lesen.lautposition",
+    "params": {
+      "wordGrade": 1
+    },
+    "title": "Wo hörst du den Laut?"
+  },
+  {
+    "id": "k1.lesen.zuhoeren",
+    "grade": 1,
+    "topic": "lesen",
+    "category": "lesen.hoeren",
+    "unit": "k1.lesen.zuhoeren",
+    "exercise": "lesen.text-fragen",
+    "params": {
+      "kind": "hoeren"
+    },
+    "title": "Geschichten hören"
   },
   {
     "id": "k1.schreiben.silben-legen",
     "grade": 1,
     "topic": "schreiben",
+    "category": "schreiben.woerter",
+    "unit": "k1.schreiben.woerter",
     "exercise": "schreiben.silben-legen",
-    "params": { "wordGrade": 1 },
+    "params": {
+      "wordGrade": 1
+    },
     "title": "Silben legen"
   },
   {
     "id": "k1.schreiben.luecke",
     "grade": 1,
     "topic": "schreiben",
+    "category": "schreiben.woerter",
+    "unit": "k1.schreiben.woerter",
     "exercise": "schreiben.luecke",
-    "params": { "wordGrade": 1 },
+    "params": {
+      "wordGrade": 1
+    },
     "title": "Lückenwort"
   },
   {
     "id": "k1.schreiben.buchstaben-legen",
     "grade": 1,
     "topic": "schreiben",
+    "category": "schreiben.woerter",
+    "unit": "k1.schreiben.woerter",
     "exercise": "schreiben.buchstaben-legen",
-    "params": { "wordGrade": 1 },
+    "params": {
+      "wordGrade": 1
+    },
     "title": "Buchstaben legen"
   },
   {
     "id": "k1.schreiben.abc-tastatur",
     "grade": 1,
     "topic": "schreiben",
+    "category": "schreiben.woerter",
+    "unit": "k1.schreiben.woerter",
     "exercise": "schreiben.abc-tastatur",
-    "params": { "wordGrade": 1 },
+    "params": {
+      "wordGrade": 1
+    },
     "title": "ABC-Tastatur"
   },
   {
     "id": "k1.schreiben.nachspuren",
     "grade": 1,
     "topic": "schreiben",
+    "category": "schreiben.buchstaben",
+    "unit": "k1.schreiben.buchstaben",
     "exercise": "schreiben.nachspuren",
     "params": {},
     "title": "Buchstaben nachspuren"
   },
   {
+    "id": "k1.schreiben.vokale",
+    "grade": 1,
+    "topic": "schreiben",
+    "category": "schreiben.buchstaben",
+    "unit": "k1.schreiben.vokale",
+    "exercise": "sprache.vokale",
+    "params": {},
+    "title": "Selbstlaute finden"
+  },
+  {
     "id": "k1.schreiben.kaestchen",
     "grade": 1,
     "topic": "schreiben",
+    "category": "schreiben.woerter",
+    "unit": "k1.schreiben.woerter",
     "exercise": "schreiben.kaestchen",
-    "params": { "wordGrade": 1 },
+    "params": {
+      "wordGrade": 1
+    },
     "title": "Wort in Kästchen schreiben (Experiment)"
+  },
+  {
+    "id": "k1.schreiben.abschreiben",
+    "grade": 1,
+    "topic": "schreiben",
+    "category": "schreiben.merkwoerter",
+    "unit": "k1.schreiben.merkwoerter",
+    "exercise": "schreiben.abschreiben",
+    "params": {
+      "wordGrade": 1
+    },
+    "title": "Schau – merk – schreib"
+  },
+  {
+    "id": "k1.schreiben.merkwort-diktat",
+    "grade": 1,
+    "topic": "schreiben",
+    "category": "schreiben.merkwoerter",
+    "unit": "k1.schreiben.merkwoerter",
+    "exercise": "schreiben.diktat",
+    "params": {
+      "source": "merkwoerter",
+      "wordGrade": 1
+    },
+    "title": "Merkwörter schreiben"
+  },
+  {
+    "id": "k1.schreiben.lernwoerter",
+    "grade": 1,
+    "topic": "schreiben",
+    "category": "schreiben.merkwoerter",
+    "unit": "k1.schreiben.merkwoerter",
+    "exercise": "schreiben.diktat",
+    "params": {
+      "source": "lernwoerter"
+    },
+    "title": "Lernwörter der Woche"
+  },
+  {
+    "id": "k1.schreiben.satzzeichen",
+    "grade": 1,
+    "topic": "schreiben",
+    "category": "schreiben.saetze",
+    "unit": "k1.schreiben.saetze",
+    "exercise": "sprache.satzzeichen",
+    "params": {},
+    "title": "Punkt oder Fragezeichen?"
+  },
+  {
+    "id": "k1.schreiben.gross-klein",
+    "grade": 1,
+    "topic": "schreiben",
+    "category": "schreiben.saetze",
+    "unit": "k1.schreiben.saetze",
+    "exercise": "sprache.gross-klein",
+    "params": {},
+    "title": "Groß oder klein?"
   },
   {
     "id": "k1.rechnen.mengen-10",
     "grade": 1,
     "topic": "rechnen",
+    "category": "rechnen.zahlen",
+    "unit": "k1.rechnen.zahlen-10",
     "exercise": "rechnen.mengen",
-    "params": { "max": 10 },
+    "params": {
+      "max": 10
+    },
     "title": "Mengen erkennen bis 10"
   },
   {
     "id": "k1.rechnen.menge-legen-10",
     "grade": 1,
     "topic": "rechnen",
+    "category": "rechnen.zahlen",
+    "unit": "k1.rechnen.zahlen-10",
     "exercise": "rechnen.menge-legen",
-    "params": { "max": 10 },
+    "params": {
+      "max": 10
+    },
     "title": "Menge legen bis 10"
   },
   {
     "id": "k1.rechnen.vergleichen-10",
     "grade": 1,
     "topic": "rechnen",
+    "category": "rechnen.zahlen",
+    "unit": "k1.rechnen.zahlen-10",
     "exercise": "rechnen.vergleichen",
-    "params": { "max": 10 },
+    "params": {
+      "max": 10
+    },
     "title": "Zahlen vergleichen bis 10"
+  },
+  {
+    "id": "k1.rechnen.ordnungszahl",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen",
+    "unit": "k1.rechnen.zahlen-10",
+    "exercise": "rechnen.ordnungszahl",
+    "params": {},
+    "title": "Der Wievielte?"
+  },
+  {
+    "id": "k1.rechnen.ziffern",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen",
+    "unit": "k1.rechnen.ziffern",
+    "exercise": "schreiben.nachspuren",
+    "params": {
+      "zeichen": "ziffern"
+    },
+    "title": "Ziffern nachspuren"
+  },
+  {
+    "id": "k1.rechnen.mengen-20",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen",
+    "unit": "k1.rechnen.zahlen-20",
+    "exercise": "rechnen.mengen",
+    "params": {
+      "max": 20,
+      "above": 10
+    },
+    "title": "Mengen erkennen bis 20"
+  },
+  {
+    "id": "k1.rechnen.vergleichen-20",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen",
+    "unit": "k1.rechnen.zahlen-20",
+    "exercise": "rechnen.vergleichen",
+    "params": {
+      "max": 20,
+      "above": 10
+    },
+    "title": "Zahlen vergleichen bis 20"
+  },
+  {
+    "id": "k1.rechnen.zehner-einer",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen",
+    "unit": "k1.rechnen.zahlen-20",
+    "exercise": "rechnen.stellenwert",
+    "params": {
+      "max": 20,
+      "mode": "bild"
+    },
+    "title": "Zehner und Einer"
+  },
+  {
+    "id": "k1.rechnen.zerlegen-20",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen",
+    "unit": "k1.rechnen.zahlen-20",
+    "exercise": "rechnen.stellenwert",
+    "params": {
+      "max": 20,
+      "mode": "zerlegen"
+    },
+    "title": "Zehner und Einer zerlegen"
+  },
+  {
+    "id": "k1.rechnen.zahlenstrahl",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen",
+    "unit": "k1.rechnen.zahlen-20",
+    "exercise": "rechnen.zahlenstrahl",
+    "params": {
+      "max": 20,
+      "mode": "ablesen"
+    },
+    "title": "Zahlenstrahl bis 20"
+  },
+  {
+    "id": "k1.rechnen.nachbarzahlen",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen",
+    "unit": "k1.rechnen.zahlen-20",
+    "exercise": "rechnen.zahlenstrahl",
+    "params": {
+      "max": 20,
+      "mode": "nachbarn"
+    },
+    "title": "Nachbarzahlen"
   },
   {
     "id": "k1.rechnen.zahlenhaus-10",
     "grade": 1,
     "topic": "rechnen",
+    "category": "rechnen.rechnen",
+    "unit": "k1.rechnen.rechnen",
     "exercise": "rechnen.zahlenhaus",
-    "params": { "max": 10 },
+    "params": {
+      "max": 10
+    },
     "title": "Zahlenhaus bis 10"
   },
   {
     "id": "k1.rechnen.plus-minus-10",
     "grade": 1,
     "topic": "rechnen",
+    "category": "rechnen.rechnen",
+    "unit": "k1.rechnen.rechnen",
     "exercise": "rechnen.plus-minus",
-    "params": { "max": 10 },
+    "params": {
+      "max": 10
+    },
     "title": "Plus und Minus bis 10"
   },
   {
     "id": "k1.rechnen.plus-minus-20",
     "grade": 1,
     "topic": "rechnen",
+    "category": "rechnen.rechnen",
+    "unit": "k1.rechnen.rechnen",
     "exercise": "rechnen.plus-minus",
-    "params": { "max": 20, "above": 10 },
+    "params": {
+      "max": 20,
+      "above": 10
+    },
     "title": "Plus und Minus bis 20"
+  },
+  {
+    "id": "k1.rechnen.paeckchen",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.rechnen",
+    "unit": "k1.rechnen.strategien",
+    "exercise": "rechnen.paeckchen",
+    "params": {
+      "max": 20,
+      "mode": "strategie"
+    },
+    "title": "Verdoppeln, Tausch- und Nachbaraufgaben"
+  },
+  {
+    "id": "k1.rechnen.pruefen",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.rechnen",
+    "unit": "k1.rechnen.strategien",
+    "exercise": "rechnen.paeckchen",
+    "params": {
+      "max": 20,
+      "mode": "pruefen"
+    },
+    "title": "Stimmt die Rechnung?"
+  },
+  {
+    "id": "k1.rechnen.rechengeschichten",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.rechnen",
+    "unit": "k1.rechnen.geschichten",
+    "exercise": "rechnen.sachaufgabe",
+    "params": {
+      "max": 20
+    },
+    "title": "Rechengeschichten"
   },
   {
     "id": "k1.rechnen.reihen",
     "grade": 1,
     "topic": "rechnen",
+    "category": "rechnen.formen",
+    "unit": "k1.rechnen.muster",
     "exercise": "rechnen.reihen",
     "params": {},
     "title": "Reihen erkennen"
   },
   {
+    "id": "k1.rechnen.lage-kreuz",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.formen",
+    "unit": "k1.rechnen.formen",
+    "exercise": "formen.lage",
+    "params": {
+      "mode": "kreuz"
+    },
+    "title": "Links, rechts, über, unter"
+  },
+  {
+    "id": "k1.rechnen.lage-reihe",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.formen",
+    "unit": "k1.rechnen.formen",
+    "exercise": "formen.lage",
+    "params": {
+      "mode": "reihe"
+    },
+    "title": "Neben und zwischen"
+  },
+  {
+    "id": "k1.rechnen.formen",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.formen",
+    "unit": "k1.rechnen.formen",
+    "exercise": "formen.erkennen",
+    "params": {
+      "mode": "name"
+    },
+    "title": "Formen erkennen"
+  },
+  {
+    "id": "k1.rechnen.ecken",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.formen",
+    "unit": "k1.rechnen.formen",
+    "exercise": "formen.erkennen",
+    "params": {
+      "mode": "ecken"
+    },
+    "title": "Ecken zählen"
+  },
+  {
+    "id": "k1.rechnen.geld-erkennen",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.groessen",
+    "unit": "k1.rechnen.geld",
+    "exercise": "messen.geld",
+    "params": {
+      "max": 20,
+      "mode": "erkennen"
+    },
+    "title": "Wie viel Geld ist das?"
+  },
+  {
+    "id": "k1.rechnen.geld-legen",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.groessen",
+    "unit": "k1.rechnen.geld",
+    "exercise": "messen.geld",
+    "params": {
+      "max": 20,
+      "mode": "legen"
+    },
+    "title": "Geld legen"
+  },
+  {
+    "id": "k1.rechnen.laengen",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.groessen",
+    "unit": "k1.rechnen.laengen",
+    "exercise": "messen.vergleichen",
+    "params": {},
+    "title": "Länger oder kürzer?"
+  },
+  {
     "id": "k1.uhr.lesen",
     "grade": 1,
     "topic": "uhr",
+    "category": "uhr.uhrzeit",
+    "unit": "k1.uhr.uhrzeit",
     "exercise": "uhr.lesen",
-    "params": { "maxLevel": 2 },
+    "params": {
+      "maxLevel": 2
+    },
     "title": "Uhr lesen"
   },
   {
     "id": "k1.uhr.stellen",
     "grade": 1,
     "topic": "uhr",
+    "category": "uhr.uhrzeit",
+    "unit": "k1.uhr.uhrzeit",
     "exercise": "uhr.stellen",
-    "params": { "maxLevel": 2 },
+    "params": {
+      "maxLevel": 2
+    },
     "title": "Uhr stellen"
+  },
+  {
+    "id": "k1.uhr.wochentage",
+    "grade": 1,
+    "topic": "uhr",
+    "category": "uhr.kalender",
+    "unit": "k1.uhr.kalender",
+    "exercise": "uhr.kalender",
+    "params": {
+      "mode": "wochentage"
+    },
+    "title": "Wochentage"
+  },
+  {
+    "id": "k1.uhr.monate",
+    "grade": 1,
+    "topic": "uhr",
+    "category": "uhr.kalender",
+    "unit": "k1.uhr.kalender",
+    "exercise": "uhr.kalender",
+    "params": {
+      "mode": "monate"
+    },
+    "title": "Monate"
+  },
+  {
+    "id": "k1.uhr.gestern-morgen",
+    "grade": 1,
+    "topic": "uhr",
+    "category": "uhr.kalender",
+    "unit": "k1.uhr.kalender",
+    "exercise": "uhr.kalender",
+    "params": {
+      "mode": "gestern"
+    },
+    "title": "Gestern, heute, morgen"
   },
   {
     "id": "k2.uhr.lesen",
     "grade": 2,
     "topic": "uhr",
+    "category": "uhr.uhrzeit",
+    "unit": "k2.uhr.uhrzeit",
     "exercise": "uhr.lesen",
-    "params": { "minLevel": 3 },
+    "params": {
+      "minLevel": 3
+    },
     "title": "Uhr lesen"
   },
   {
     "id": "k2.uhr.stellen",
     "grade": 2,
     "topic": "uhr",
+    "category": "uhr.uhrzeit",
+    "unit": "k2.uhr.uhrzeit",
     "exercise": "uhr.stellen",
-    "params": { "minLevel": 3 },
+    "params": {
+      "minLevel": 3
+    },
     "title": "Uhr stellen"
+  },
+  {
+    "id": "k1.sache.verkehr.erkennen",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.verkehr",
+    "unit": "k1.sache.verkehr",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "verkehr"
+    },
+    "title": "Sicher zu Fuß: Was ist das?"
+  },
+  {
+    "id": "k1.sache.verkehr.sortieren",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.verkehr",
+    "unit": "k1.sache.verkehr",
+    "exercise": "sache.sortieren",
+    "params": {
+      "thema": "verkehr"
+    },
+    "title": "Sicher zu Fuß: Sortieren"
+  },
+  {
+    "id": "k1.sache.verkehr.stimmt-das",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.verkehr",
+    "unit": "k1.sache.verkehr",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "verkehr"
+    },
+    "title": "Sicher zu Fuß: Stimmt das?"
+  },
+  {
+    "id": "k1.sache.verkehr.suchbild",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.verkehr",
+    "unit": "k1.sache.verkehr",
+    "exercise": "sache.suchbild",
+    "params": {
+      "thema": "verkehr"
+    },
+    "title": "Sicher zu Fuß: Suchbild"
+  },
+  {
+    "id": "k1.sache.obst-gemuese.erkennen",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.obst-gemuese",
+    "unit": "k1.sache.obst-gemuese",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "obst-gemuese"
+    },
+    "title": "Obst und Gemüse: Was ist das?"
+  },
+  {
+    "id": "k1.sache.obst-gemuese.sortieren",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.obst-gemuese",
+    "unit": "k1.sache.obst-gemuese",
+    "exercise": "sache.sortieren",
+    "params": {
+      "thema": "obst-gemuese"
+    },
+    "title": "Obst und Gemüse: Sortieren"
+  },
+  {
+    "id": "k1.sache.obst-gemuese.reihenfolge",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.obst-gemuese",
+    "unit": "k1.sache.obst-gemuese",
+    "exercise": "lesen.reihenfolge",
+    "params": {
+      "ids": ["apfel"]
+    },
+    "title": "Obst und Gemüse: Was kommt zuerst?",
+    "weight": 0.4
+  },
+  {
+    "id": "k1.sache.sinne.erkennen",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.sinne",
+    "unit": "k1.sache.sinne",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "sinne"
+    },
+    "title": "Meine Sinne: Was ist das?"
+  },
+  {
+    "id": "k1.sache.sinne.paare",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.sinne",
+    "unit": "k1.sache.sinne",
+    "exercise": "sache.paare",
+    "params": {
+      "thema": "sinne"
+    },
+    "title": "Meine Sinne: Was gehört zusammen?"
+  },
+  {
+    "id": "k1.sache.sichtbar.erkennen",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.sichtbar",
+    "unit": "k1.sache.sichtbar",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "sichtbar"
+    },
+    "title": "Gut sichtbar im Dunkeln: Was ist das?"
+  },
+  {
+    "id": "k1.sache.sichtbar.sortieren",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.sichtbar",
+    "unit": "k1.sache.sichtbar",
+    "exercise": "sache.sortieren",
+    "params": {
+      "thema": "sichtbar"
+    },
+    "title": "Gut sichtbar im Dunkeln: Sortieren"
+  },
+  {
+    "id": "k1.sache.sichtbar.stimmt-das",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.sichtbar",
+    "unit": "k1.sache.sichtbar",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "sichtbar"
+    },
+    "title": "Gut sichtbar im Dunkeln: Stimmt das?"
+  },
+  {
+    "id": "k1.sache.jahreszeiten.sortieren",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.jahreszeiten",
+    "unit": "k1.sache.jahreszeiten",
+    "exercise": "sache.sortieren",
+    "params": {
+      "thema": "jahreszeiten"
+    },
+    "title": "Zeit und Jahreszeiten: Sortieren"
+  },
+  {
+    "id": "k1.sache.jahreszeiten.jahreskreis",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.jahreszeiten",
+    "unit": "k1.sache.jahreszeiten",
+    "exercise": "sache.jahreskreis",
+    "params": {
+      "modes": ["nach", "vor", "monat-jahreszeit", "monat"]
+    },
+    "title": "Zeit und Jahreszeiten: Jahreskreis"
+  },
+  {
+    "id": "k1.sache.jahreszeiten.reihenfolge",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.jahreszeiten",
+    "unit": "k1.sache.jahreszeiten",
+    "exercise": "lesen.reihenfolge",
+    "params": {
+      "ids": ["tag", "morgen"]
+    },
+    "title": "Zeit und Jahreszeiten: Was kommt zuerst?",
+    "weight": 0.4
+  },
+  {
+    "id": "k1.sache.feste.erkennen",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.feste",
+    "unit": "k1.sache.feste",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "feste"
+    },
+    "title": "Feste im Jahr: Was ist das?"
+  },
+  {
+    "id": "k1.sache.feste.sortieren",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.feste",
+    "unit": "k1.sache.feste",
+    "exercise": "sache.sortieren",
+    "params": {
+      "thema": "feste"
+    },
+    "title": "Feste im Jahr: Sortieren"
+  },
+  {
+    "id": "k1.sache.feste.jahreskreis",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.feste",
+    "unit": "k1.sache.feste",
+    "exercise": "sache.jahreskreis",
+    "params": {
+      "modes": ["fest"]
+    },
+    "title": "Feste im Jahr: Jahreskreis"
+  },
+  {
+    "id": "k1.sache.wetter.erkennen",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.wetter",
+    "unit": "k1.sache.wetter",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "wetter"
+    },
+    "title": "Wetter: Was ist das?"
+  },
+  {
+    "id": "k1.sache.wetter.paare",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.wetter",
+    "unit": "k1.sache.wetter",
+    "exercise": "sache.paare",
+    "params": {
+      "thema": "wetter"
+    },
+    "title": "Wetter: Was gehört zusammen?"
+  },
+  {
+    "id": "k1.sache.wetter.reihenfolge",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.wetter",
+    "unit": "k1.sache.wetter",
+    "exercise": "lesen.reihenfolge",
+    "params": {
+      "ids": ["regen", "schneemann"]
+    },
+    "title": "Wetter: Was kommt zuerst?",
+    "weight": 0.4
+  },
+  {
+    "id": "k1.sache.gesund.erkennen",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.gesund",
+    "unit": "k1.sache.gesund",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "gesund"
+    },
+    "title": "Gesund essen, gesunde Zähne: Was ist das?"
+  },
+  {
+    "id": "k1.sache.gesund.paare",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.gesund",
+    "unit": "k1.sache.gesund",
+    "exercise": "sache.paare",
+    "params": {
+      "thema": "gesund"
+    },
+    "title": "Gesund essen, gesunde Zähne: Was gehört zusammen?"
+  },
+  {
+    "id": "k1.sache.gesund.sortieren",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.gesund",
+    "unit": "k1.sache.gesund",
+    "exercise": "sache.sortieren",
+    "params": {
+      "thema": "gesund"
+    },
+    "title": "Gesund essen, gesunde Zähne: Sortieren"
+  },
+  {
+    "id": "k1.sache.gesund.stimmt-das",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.gesund",
+    "unit": "k1.sache.gesund",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "gesund"
+    },
+    "title": "Gesund essen, gesunde Zähne: Stimmt das?"
+  },
+  {
+    "id": "k1.sache.gesund.reihenfolge",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.gesund",
+    "unit": "k1.sache.gesund",
+    "exercise": "lesen.reihenfolge",
+    "params": {
+      "ids": ["haende"]
+    },
+    "title": "Gesund essen, gesunde Zähne: Was kommt zuerst?",
+    "weight": 0.4
+  },
+  {
+    "id": "k1.sache.gefuehle.erkennen",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.gefuehle",
+    "unit": "k1.sache.gefuehle",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "gefuehle"
+    },
+    "title": "Gefühle erkennen: Was ist das?"
+  },
+  {
+    "id": "k1.sache.gefuehle.paare",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.gefuehle",
+    "unit": "k1.sache.gefuehle",
+    "exercise": "sache.paare",
+    "params": {
+      "thema": "gefuehle"
+    },
+    "title": "Gefühle erkennen: Was gehört zusammen?"
+  },
+  {
+    "id": "k1.sache.zuhause.erkennen",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.zuhause",
+    "unit": "k1.sache.zuhause",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "zuhause"
+    },
+    "title": "Sicher zu Hause: Was ist das?"
+  },
+  {
+    "id": "k1.sache.zuhause.stimmt-das",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.zuhause",
+    "unit": "k1.sache.zuhause",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "zuhause"
+    },
+    "title": "Sicher zu Hause: Stimmt das?"
+  },
+  {
+    "id": "k1.sache.zuhause.suchbild",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.zuhause",
+    "unit": "k1.sache.zuhause",
+    "exercise": "sache.suchbild",
+    "params": {
+      "thema": "zuhause"
+    },
+    "title": "Sicher zu Hause: Suchbild"
+  },
+  {
+    "id": "k1.sache.wiese.erkennen",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.wiese",
+    "unit": "k1.sache.wiese",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "wiese"
+    },
+    "title": "Auf der Wiese: Was ist das?"
+  },
+  {
+    "id": "k1.sache.wiese.sortieren",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.wiese",
+    "unit": "k1.sache.wiese",
+    "exercise": "sache.sortieren",
+    "params": {
+      "thema": "wiese"
+    },
+    "title": "Auf der Wiese: Sortieren"
+  },
+  {
+    "id": "k1.sache.wiese.reihenfolge",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.wiese",
+    "unit": "k1.sache.wiese",
+    "exercise": "lesen.reihenfolge",
+    "params": {
+      "ids": ["schmetterling-kurz", "blume"]
+    },
+    "title": "Auf der Wiese: Was kommt zuerst?",
+    "weight": 0.4
+  },
+  {
+    "id": "k1.sache.muell.sortieren",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.muell",
+    "unit": "k1.sache.muell",
+    "exercise": "sache.sortieren",
+    "params": {
+      "thema": "muell"
+    },
+    "title": "Müll trennen: Sortieren"
+  },
+  {
+    "id": "k1.sache.muell.stimmt-das",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.muell",
+    "unit": "k1.sache.muell",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "muell"
+    },
+    "title": "Müll trennen: Stimmt das?"
+  },
+  {
+    "id": "k1.sache.tiere.erkennen",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.tiere",
+    "unit": "k1.sache.tiere",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "tiere"
+    },
+    "title": "Haustiere und Nutztiere: Was ist das?"
+  },
+  {
+    "id": "k1.sache.tiere.paare",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.tiere",
+    "unit": "k1.sache.tiere",
+    "exercise": "sache.paare",
+    "params": {
+      "thema": "tiere"
+    },
+    "title": "Haustiere und Nutztiere: Was gehört zusammen?"
+  },
+  {
+    "id": "k1.sache.tiere.sortieren",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.tiere",
+    "unit": "k1.sache.tiere",
+    "exercise": "sache.sortieren",
+    "params": {
+      "thema": "tiere"
+    },
+    "title": "Haustiere und Nutztiere: Sortieren"
+  },
+  {
+    "id": "k1.sache.tiere.reihenfolge",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.tiere",
+    "unit": "k1.sache.tiere",
+    "exercise": "lesen.reihenfolge",
+    "params": {
+      "ids": ["huhn"]
+    },
+    "title": "Haustiere und Nutztiere: Was kommt zuerst?",
+    "weight": 0.4
+  },
+  {
+    "id": "k1.sache.hecke.erkennen",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.hecke",
+    "unit": "k1.sache.hecke",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "hecke"
+    },
+    "title": "In der Hecke: Wer frisst wen?: Was ist das?"
+  },
+  {
+    "id": "k1.sache.hecke.paare",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.hecke",
+    "unit": "k1.sache.hecke",
+    "exercise": "sache.paare",
+    "params": {
+      "thema": "hecke"
+    },
+    "title": "In der Hecke: Wer frisst wen?: Was gehört zusammen?"
+  },
+  {
+    "id": "k1.sache.hecke.reihenfolge",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.hecke",
+    "unit": "k1.sache.hecke",
+    "exercise": "lesen.reihenfolge",
+    "params": {
+      "ids": ["kette-amsel", "kette-eule"]
+    },
+    "title": "In der Hecke: Wer frisst wen?: Was kommt zuerst?",
+    "weight": 0.4
+  },
+  {
+    "id": "k1.sache.raum.paare",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.raum",
+    "unit": "k1.sache.raum",
+    "exercise": "sache.paare",
+    "params": {
+      "thema": "raum"
+    },
+    "title": "Von oben gesehen: Was gehört zusammen?"
+  },
+  {
+    "id": "k1.sache.raum.suchbild",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.raum",
+    "unit": "k1.sache.raum",
+    "exercise": "sache.suchbild",
+    "params": {
+      "thema": "raum"
+    },
+    "title": "Von oben gesehen: Suchbild"
+  },
+  {
+    "id": "k1.sache.bauen.erkennen",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.bauen",
+    "unit": "k1.sache.bauen",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "bauen"
+    },
+    "title": "Bauen: Was steht sicher?: Was ist das?"
+  },
+  {
+    "id": "k1.sache.bauen.stimmt-das",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.bauen",
+    "unit": "k1.sache.bauen",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "bauen"
+    },
+    "title": "Bauen: Was steht sicher?: Stimmt das?"
+  },
+  {
+    "id": "k1.sache.bauen.turm",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.bauen",
+    "unit": "k1.sache.bauen",
+    "exercise": "sache.turm",
+    "params": {},
+    "title": "Bauen: Was steht sicher?: Welcher Turm steht sicherer?"
+  },
+  {
+    "id": "k1.sache.berufe.erkennen",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.berufe",
+    "unit": "k1.sache.berufe",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "berufe"
+    },
+    "title": "Berufe und Werkzeuge: Was ist das?"
+  },
+  {
+    "id": "k1.sache.berufe.paare",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.berufe",
+    "unit": "k1.sache.berufe",
+    "exercise": "sache.paare",
+    "params": {
+      "thema": "berufe"
+    },
+    "title": "Berufe und Werkzeuge: Was gehört zusammen?"
+  },
+  {
+    "id": "k1.sache.wirklich.erkennen",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.wirklich",
+    "unit": "k1.sache.wirklich",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "wirklich"
+    },
+    "title": "Gibt es das wirklich?: Was ist das?"
+  },
+  {
+    "id": "k1.sache.wirklich.sortieren",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.wirklich",
+    "unit": "k1.sache.wirklich",
+    "exercise": "sache.sortieren",
+    "params": {
+      "thema": "wirklich"
+    },
+    "title": "Gibt es das wirklich?: Sortieren"
+  },
+  {
+    "id": "k1.sache.wirklich.stimmt-das",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.wirklich",
+    "unit": "k1.sache.wirklich",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "wirklich"
+    },
+    "title": "Gibt es das wirklich?: Stimmt das?"
+  },
+  {
+    "id": "k1.sache.frueher.paare",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.frueher",
+    "unit": "k1.sache.frueher",
+    "exercise": "sache.paare",
+    "params": {
+      "thema": "frueher"
+    },
+    "title": "Früher und heute: Was gehört zusammen?"
+  },
+  {
+    "id": "k1.sache.frueher.stimmt-das",
+    "grade": 1,
+    "topic": "sache",
+    "category": "sache.frueher",
+    "unit": "k1.sache.frueher",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "frueher"
+    },
+    "title": "Früher und heute: Stimmt das?"
+  },
+  {
+    "id": "k1.schreiben.wortbildung",
+    "grade": 1,
+    "topic": "schreiben",
+    "category": "schreiben.woerter",
+    "unit": "k1.schreiben.wortbildung",
+    "exercise": "sprache.wortbildung",
+    "params": {},
+    "title": "Wörter zusammensetzen"
+  },
+  {
+    "id": "k1.rechnen.pfeilweg",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.formen",
+    "unit": "k1.rechnen.pfeilwege",
+    "exercise": "formen.pfeilweg",
+    "params": {},
+    "title": "Wege nach Pfeilen"
+  },
+  {
+    "id": "k1.rechnen.symmetrie",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.formen",
+    "unit": "k1.rechnen.symmetrie",
+    "exercise": "formen.symmetrie",
+    "params": {},
+    "title": "Symmetrisch oder nicht?"
+  },
+  {
+    "id": "k1.rechnen.daten-zaehlen",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.groessen",
+    "unit": "k1.rechnen.daten",
+    "exercise": "rechnen.daten",
+    "params": {
+      "mode": "zaehlen"
+    },
+    "title": "Strichliste zählen"
+  },
+  {
+    "id": "k1.rechnen.daten-meiste",
+    "grade": 1,
+    "topic": "rechnen",
+    "category": "rechnen.groessen",
+    "unit": "k1.rechnen.daten",
+    "exercise": "rechnen.daten",
+    "params": {
+      "mode": "meiste"
+    },
+    "title": "Wovon am meisten?"
+  },
+  {
+    "id": "k2.rechnen.stellenwert.bild",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen100",
+    "unit": "k2.rechnen.stellenwert",
+    "exercise": "rechnen.stellenwert",
+    "params": {
+      "max": 100,
+      "mode": "bild"
+    },
+    "title": "Zehner und Einer"
+  },
+  {
+    "id": "k2.rechnen.stellenwert.zerlegen",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen100",
+    "unit": "k2.rechnen.stellenwert",
+    "exercise": "rechnen.stellenwert",
+    "params": {
+      "max": 100,
+      "mode": "zerlegen"
+    },
+    "title": "In Zehner und Einer zerlegen"
+  },
+  {
+    "id": "k2.rechnen.orientierung.ablesen",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen100",
+    "unit": "k2.rechnen.orientierung",
+    "exercise": "rechnen.zahlenstrahl",
+    "params": {
+      "max": 100,
+      "mode": "ablesen"
+    },
+    "title": "Zahlenstrahl bis 100"
+  },
+  {
+    "id": "k2.rechnen.orientierung.nachbarn",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen100",
+    "unit": "k2.rechnen.orientierung",
+    "exercise": "rechnen.zahlenstrahl",
+    "params": {
+      "max": 100,
+      "mode": "nachbarn"
+    },
+    "title": "Nachbarzahlen bis 100"
+  },
+  {
+    "id": "k2.rechnen.orientierung.hunderter",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen100",
+    "unit": "k2.rechnen.orientierung",
+    "exercise": "rechnen.hunderter",
+    "params": {},
+    "title": "Hundertertafel, gerade und ungerade"
+  },
+  {
+    "id": "k2.rechnen.vergleichen.vergleichen",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen100",
+    "unit": "k2.rechnen.vergleichen",
+    "exercise": "rechnen.vergleichen",
+    "params": {
+      "max": 100
+    },
+    "title": "Größer, kleiner oder gleich?"
+  },
+  {
+    "id": "k2.rechnen.zerlegen.zahlenhaus",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen100",
+    "unit": "k2.rechnen.zerlegen",
+    "exercise": "rechnen.zahlenhaus",
+    "params": {
+      "max": 100,
+      "zehner": true
+    },
+    "title": "Zahlenhaus mit Zehnern"
+  },
+  {
+    "id": "k2.rechnen.einspluseins.plus-minus",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.plusminus",
+    "unit": "k2.rechnen.einspluseins",
+    "exercise": "rechnen.plus-minus",
+    "params": {
+      "max": 20,
+      "above": 10
+    },
+    "title": "Plus und Minus bis 20"
+  },
+  {
+    "id": "k2.rechnen.plusminus.zz",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.plusminus",
+    "unit": "k2.rechnen.plusminus",
+    "exercise": "rechnen.plus-minus",
+    "params": {
+      "max": 100,
+      "forms": ["ZZ"]
+    },
+    "title": "Zehner plus Zehner"
+  },
+  {
+    "id": "k2.rechnen.plusminus.ze-e",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.plusminus",
+    "unit": "k2.rechnen.plusminus",
+    "exercise": "rechnen.plus-minus",
+    "params": {
+      "max": 100,
+      "forms": ["ZE+E"]
+    },
+    "title": "Zahl plus Einer"
+  },
+  {
+    "id": "k2.rechnen.plusminus.ze-z",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.plusminus",
+    "unit": "k2.rechnen.plusminus",
+    "exercise": "rechnen.plus-minus",
+    "params": {
+      "max": 100,
+      "forms": ["ZE+Z"]
+    },
+    "title": "Zahl plus Zehner"
+  },
+  {
+    "id": "k2.rechnen.plusminus.ze-ze",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.plusminus",
+    "unit": "k2.rechnen.plusminus",
+    "exercise": "rechnen.plus-minus",
+    "params": {
+      "max": 100,
+      "forms": ["ZE+ZE"]
+    },
+    "title": "Zahl plus Zahl"
+  },
+  {
+    "id": "k2.rechnen.strategien.strategie",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.plusminus",
+    "unit": "k2.rechnen.strategien",
+    "exercise": "rechnen.paeckchen",
+    "params": {
+      "max": 100,
+      "mode": "strategie"
+    },
+    "title": "Geschickt rechnen"
+  },
+  {
+    "id": "k2.rechnen.strategien.pruefen",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.plusminus",
+    "unit": "k2.rechnen.strategien",
+    "exercise": "rechnen.paeckchen",
+    "params": {
+      "max": 100,
+      "mode": "pruefen"
+    },
+    "title": "Stimmt die Rechnung?"
+  },
+  {
+    "id": "k2.rechnen.muster.reihen",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.plusminus",
+    "unit": "k2.rechnen.muster",
+    "exercise": "rechnen.reihen",
+    "params": {
+      "levels": [6]
+    },
+    "title": "Zahlenreihen bis 100"
+  },
+  {
+    "id": "k2.rechnen.malnehmen.bild",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.einmaleins",
+    "unit": "k2.rechnen.malnehmen",
+    "exercise": "rechnen.einmaleins",
+    "params": {
+      "mode": "bild"
+    },
+    "title": "Punktefeld und Malaufgabe"
+  },
+  {
+    "id": "k2.rechnen.kernaufgaben.einmaleins",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.einmaleins",
+    "unit": "k2.rechnen.kernaufgaben",
+    "exercise": "rechnen.einmaleins",
+    "params": {
+      "mode": "rechnen",
+      "reihen": [1, 2, 5, 10],
+      "quadrat": true,
+      "geteilt": true
+    },
+    "title": "Kernaufgaben mit 1, 2, 5 und 10"
+  },
+  {
+    "id": "k2.rechnen.einmaleins.einmaleins",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.einmaleins",
+    "unit": "k2.rechnen.einmaleins",
+    "exercise": "rechnen.einmaleins",
+    "params": {
+      "mode": "rechnen",
+      "reihen": [3, 4, 6, 7, 8, 9],
+      "geteilt": true
+    },
+    "title": "Einmaleins ableiten"
+  },
+  {
+    "id": "k2.rechnen.teilen.rest",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.einmaleins",
+    "unit": "k2.rechnen.teilen",
+    "exercise": "rechnen.einmaleins",
+    "params": {
+      "mode": "rest"
+    },
+    "title": "Verteilen mit Rest"
+  },
+  {
+    "id": "k2.schreiben.endungen.schreibung",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.hinhoeren",
+    "unit": "k2.schreiben.endungen",
+    "exercise": "schreiben.schreibung",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["er", "el", "en"]
+    },
+    "title": "Wie schreibt man das?"
+  },
+  {
+    "id": "k2.schreiben.endungen.tastatur",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.hinhoeren",
+    "unit": "k2.schreiben.endungen",
+    "exercise": "schreiben.abc-tastatur",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["er", "el", "en"]
+    },
+    "title": "Wort schreiben"
+  },
+  {
+    "id": "k2.schreiben.endungen.legen",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.hinhoeren",
+    "unit": "k2.schreiben.endungen",
+    "exercise": "schreiben.buchstaben-legen",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["er", "el", "en"]
+    },
+    "title": "Buchstaben legen"
+  },
+  {
+    "id": "k2.schreiben.gruppen.schreibung",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.hinhoeren",
+    "unit": "k2.schreiben.gruppen",
+    "exercise": "schreiben.schreibung",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["ei", "eu", "sp", "st", "ch", "sch", "pf", "qu", "ng", "nk"]
+    },
+    "title": "Wie schreibt man das?"
+  },
+  {
+    "id": "k2.schreiben.gruppen.tastatur",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.hinhoeren",
+    "unit": "k2.schreiben.gruppen",
+    "exercise": "schreiben.abc-tastatur",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["ei", "eu", "sp", "st", "ch", "sch", "pf", "qu", "ng", "nk"]
+    },
+    "title": "Wort schreiben"
+  },
+  {
+    "id": "k2.schreiben.r.schreibung",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.hinhoeren",
+    "unit": "k2.schreiben.r",
+    "exercise": "schreiben.schreibung",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["r"]
+    },
+    "title": "Wie schreibt man das?"
+  },
+  {
+    "id": "k2.schreiben.r.tastatur",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.hinhoeren",
+    "unit": "k2.schreiben.r",
+    "exercise": "schreiben.abc-tastatur",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["r"]
+    },
+    "title": "Wort schreiben"
+  },
+  {
+    "id": "k2.schreiben.ie.schreibung",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.hinhoeren",
+    "unit": "k2.schreiben.ie",
+    "exercise": "schreiben.schreibung",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["ie"]
+    },
+    "title": "Wie schreibt man das?"
+  },
+  {
+    "id": "k2.schreiben.ie.tastatur",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.hinhoeren",
+    "unit": "k2.schreiben.ie",
+    "exercise": "schreiben.abc-tastatur",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["ie"]
+    },
+    "title": "Wort schreiben"
+  },
+  {
+    "id": "k2.schreiben.doppel.schreibung",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.hinhoeren",
+    "unit": "k2.schreiben.doppel",
+    "exercise": "schreiben.schreibung",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["doppel"]
+    },
+    "title": "Wie schreibt man das?"
+  },
+  {
+    "id": "k2.schreiben.doppel.tastatur",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.hinhoeren",
+    "unit": "k2.schreiben.doppel",
+    "exercise": "schreiben.abc-tastatur",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["doppel"]
+    },
+    "title": "Wort schreiben"
+  },
+  {
+    "id": "k2.schreiben.doppel.silben",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.hinhoeren",
+    "unit": "k2.schreiben.doppel",
+    "exercise": "schreiben.silben-legen",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["doppel"]
+    },
+    "title": "Silben legen"
+  },
+  {
+    "id": "k2.schreiben.umlaut.ableiten",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.ableiten",
+    "unit": "k2.schreiben.umlaut",
+    "exercise": "schreiben.ableiten",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["umlaut"]
+    },
+    "title": "Ableiten: ä oder e?"
+  },
+  {
+    "id": "k2.schreiben.verlaengern.ableiten",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.ableiten",
+    "unit": "k2.schreiben.verlaengern",
+    "exercise": "schreiben.ableiten",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["verhaertung"]
+    },
+    "title": "Verlängern"
+  },
+  {
+    "id": "k2.schreiben.verlaengern.schreibung",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.ableiten",
+    "unit": "k2.schreiben.verlaengern",
+    "exercise": "schreiben.schreibung",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["verhaertung"]
+    },
+    "title": "Wie schreibt man das?"
+  },
+  {
+    "id": "k2.schreiben.besonderheiten.schreibung",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.merken",
+    "unit": "k2.schreiben.besonderheiten",
+    "exercise": "schreiben.schreibung",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["ss", "tz", "ck", "c", "v", "y", "x", "h", "ae", "ai"]
+    },
+    "title": "Wie schreibt man das?"
+  },
+  {
+    "id": "k2.schreiben.besonderheiten.tastatur",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.merken",
+    "unit": "k2.schreiben.besonderheiten",
+    "exercise": "schreiben.abc-tastatur",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["ss", "tz", "ck", "c", "v", "y", "x", "h", "ae", "ai"]
+    },
+    "title": "Wort schreiben"
+  },
+  {
+    "id": "k2.schreiben.haeufig.diktat",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.merken",
+    "unit": "k2.schreiben.haeufig",
+    "exercise": "schreiben.diktat",
+    "params": {
+      "source": "haeufig",
+      "wordGrade": 2
+    },
+    "title": "Diktat: häufige Wörter"
+  },
+  {
+    "id": "k2.schreiben.lernwoerter.diktat",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.merken",
+    "unit": "k2.schreiben.lernwoerter",
+    "exercise": "schreiben.diktat",
+    "params": {
+      "source": "lernwoerter"
+    },
+    "title": "Diktat: Lernwörter"
+  },
+  {
+    "id": "k2.schreiben.abc.nach",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.abc",
+    "unit": "k2.schreiben.abc",
+    "exercise": "schreiben.abc",
+    "params": {
+      "mode": "nach"
+    },
+    "title": "Welcher Buchstabe kommt danach?"
+  },
+  {
+    "id": "k2.schreiben.abc.vor",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.abc",
+    "unit": "k2.schreiben.abc",
+    "exercise": "schreiben.abc",
+    "params": {
+      "mode": "vor"
+    },
+    "title": "Welcher Buchstabe kommt davor?"
+  },
+  {
+    "id": "k2.schreiben.abc.zuerst",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.abc",
+    "unit": "k2.schreiben.abc",
+    "exercise": "schreiben.abc",
+    "params": {
+      "mode": "zuerst",
+      "wordGrade": 2
+    },
+    "title": "Welches Wort steht zuerst?"
+  },
+  {
+    "id": "k2.lesen.woerter.wort-bild",
+    "grade": 2,
+    "topic": "lesen",
+    "category": "lesen.woerter",
+    "unit": "k2.lesen.woerter",
+    "exercise": "lesen.wort-bild",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["ie", "doppel", "sp", "st", "ng", "nk", "ei", "eu", "sch", "ch", "pf", "qu"]
+    },
+    "title": "Wort lesen, Bild finden"
+  },
+  {
+    "id": "k2.lesen.woerter.bild-wort",
+    "grade": 2,
+    "topic": "lesen",
+    "category": "lesen.woerter",
+    "unit": "k2.lesen.woerter",
+    "exercise": "lesen.bild-wort",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["ie", "doppel", "sp", "st", "ng", "nk", "ei", "eu", "sch", "ch", "pf", "qu"]
+    },
+    "title": "Bild ansehen, Wort finden"
+  },
+  {
+    "id": "k2.lesen.blitz.blitzlesen",
+    "grade": 2,
+    "topic": "lesen",
+    "category": "lesen.woerter",
+    "unit": "k2.lesen.blitz",
+    "exercise": "lesen.blitzlesen",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["haeufig"]
+    },
+    "title": "Blitzlesen"
+  },
+  {
+    "id": "k2.lesen.endungen.wort-bild",
+    "grade": 2,
+    "topic": "lesen",
+    "category": "lesen.woerter",
+    "unit": "k2.lesen.endungen",
+    "exercise": "lesen.wort-bild",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["er", "el", "en"]
+    },
+    "title": "Wort lesen, Bild finden"
+  },
+  {
+    "id": "k2.lesen.endungen.bild-wort",
+    "grade": 2,
+    "topic": "lesen",
+    "category": "lesen.woerter",
+    "unit": "k2.lesen.endungen",
+    "exercise": "lesen.bild-wort",
+    "params": {
+      "wordGrade": 2,
+      "phenomena": ["er", "el", "en"]
+    },
+    "title": "Bild ansehen, Wort finden"
+  },
+  {
+    "id": "k2.lesen.satz-bild.waehlen",
+    "grade": 2,
+    "topic": "lesen",
+    "category": "lesen.saetze2",
+    "unit": "k2.lesen.satz-bild",
+    "exercise": "lesen.satz-bild",
+    "params": {
+      "mode": "waehlen"
+    },
+    "title": "Welches Bild passt zum Satz?"
+  },
+  {
+    "id": "k2.lesen.satz-bild.stimmt",
+    "grade": 2,
+    "topic": "lesen",
+    "category": "lesen.saetze2",
+    "unit": "k2.lesen.satz-bild",
+    "exercise": "lesen.satz-bild",
+    "params": {
+      "mode": "stimmt"
+    },
+    "title": "Stimmt der Satz?"
+  },
+  {
+    "id": "k2.lesen.satz-luecke.luecke",
+    "grade": 2,
+    "topic": "lesen",
+    "category": "lesen.saetze2",
+    "unit": "k2.lesen.satz-luecke",
+    "exercise": "lesen.satz-luecke",
+    "params": {},
+    "title": "Welches Wort passt?"
+  },
+  {
+    "id": "k2.lesen.texte.lesen",
+    "grade": 2,
+    "topic": "lesen",
+    "category": "lesen.texte",
+    "unit": "k2.lesen.texte",
+    "exercise": "lesen.text-fragen",
+    "params": {
+      "kind": "lesen"
+    },
+    "title": "Text lesen und Fragen beantworten"
+  },
+  {
+    "id": "k2.lesen.texte.hoeren",
+    "grade": 2,
+    "topic": "lesen",
+    "category": "lesen.texte",
+    "unit": "k2.lesen.texte",
+    "exercise": "lesen.text-fragen",
+    "params": {
+      "kind": "hoeren"
+    },
+    "title": "Geschichte hören"
+  },
+  {
+    "id": "k2.lesen.reihenfolge.saetze",
+    "grade": 2,
+    "topic": "lesen",
+    "category": "lesen.texte",
+    "unit": "k2.lesen.reihenfolge",
+    "exercise": "lesen.reihenfolge",
+    "params": {
+      "saetze": true
+    },
+    "title": "Sätze ordnen"
+  },
+  {
+    "id": "k2.uhr.digital.tageszeit",
+    "grade": 2,
+    "topic": "uhr",
+    "category": "uhr.uhrzeit",
+    "unit": "k2.uhr.digital",
+    "exercise": "uhr.digital",
+    "params": {
+      "mode": "tageszeit"
+    },
+    "title": "7:30 oder 19:30?"
+  },
+  {
+    "id": "k2.uhr.digital.analog",
+    "grade": 2,
+    "topic": "uhr",
+    "category": "uhr.uhrzeit",
+    "unit": "k2.uhr.digital",
+    "exercise": "uhr.digital",
+    "params": {
+      "mode": "analog"
+    },
+    "title": "Digitaluhr und Zeigeruhr"
+  },
+  {
+    "id": "k2.uhr.zeitspanne.spaeter",
+    "grade": 2,
+    "topic": "uhr",
+    "category": "uhr.zeit",
+    "unit": "k2.uhr.zeitspanne",
+    "exercise": "uhr.zeitspanne",
+    "params": {
+      "mode": "spaeter"
+    },
+    "title": "Wie spät ist es später?"
+  },
+  {
+    "id": "k2.uhr.zeitspanne.frueher",
+    "grade": 2,
+    "topic": "uhr",
+    "category": "uhr.zeit",
+    "unit": "k2.uhr.zeitspanne",
+    "exercise": "uhr.zeitspanne",
+    "params": {
+      "mode": "frueher"
+    },
+    "title": "Wie spät war es vorher?"
+  },
+  {
+    "id": "k2.uhr.zeitspanne.dauer",
+    "grade": 2,
+    "topic": "uhr",
+    "category": "uhr.zeit",
+    "unit": "k2.uhr.zeitspanne",
+    "exercise": "uhr.zeitspanne",
+    "params": {
+      "mode": "dauer"
+    },
+    "title": "Wie lange dauert es?"
+  },
+  {
+    "id": "k2.uhr.kalender.wochentage",
+    "grade": 2,
+    "topic": "uhr",
+    "category": "uhr.zeit",
+    "unit": "k2.uhr.kalender",
+    "exercise": "uhr.kalender",
+    "params": {
+      "mode": "wochentage"
+    },
+    "title": "Wochentage"
+  },
+  {
+    "id": "k2.uhr.kalender.monate",
+    "grade": 2,
+    "topic": "uhr",
+    "category": "uhr.zeit",
+    "unit": "k2.uhr.kalender",
+    "exercise": "uhr.kalender",
+    "params": {
+      "mode": "monate"
+    },
+    "title": "Monate"
+  },
+  {
+    "id": "k2.uhr.kalender.gestern",
+    "grade": 2,
+    "topic": "uhr",
+    "category": "uhr.zeit",
+    "unit": "k2.uhr.kalender",
+    "exercise": "uhr.kalender",
+    "params": {
+      "mode": "gestern"
+    },
+    "title": "Gestern, heute, morgen"
+  },
+  {
+    "id": "k2.sprache.laute.vokale",
+    "grade": 2,
+    "topic": "sprache",
+    "category": "sprache.wortarten",
+    "unit": "k2.sprache.laute",
+    "exercise": "sprache.vokale",
+    "params": {},
+    "title": "Selbstlaute finden"
+  },
+  {
+    "id": "k2.sprache.nomen.nomen",
+    "grade": 2,
+    "topic": "sprache",
+    "category": "sprache.wortarten",
+    "unit": "k2.sprache.nomen",
+    "exercise": "sprache.wortart",
+    "params": {
+      "mode": "nomen"
+    },
+    "title": "Welches Wort ist ein Nomen?"
+  },
+  {
+    "id": "k2.sprache.nomen.artikel",
+    "grade": 2,
+    "topic": "sprache",
+    "category": "sprache.wortarten",
+    "unit": "k2.sprache.nomen",
+    "exercise": "sprache.artikel",
+    "params": {},
+    "title": "Der, die oder das?"
+  },
+  {
+    "id": "k2.sprache.mehrzahl.mehrzahl",
+    "grade": 2,
+    "topic": "sprache",
+    "category": "sprache.wortarten",
+    "unit": "k2.sprache.mehrzahl",
+    "exercise": "sprache.formen",
+    "params": {
+      "mode": "mehrzahl"
+    },
+    "title": "Wie heißt die Mehrzahl?"
+  },
+  {
+    "id": "k2.sprache.verben.person",
+    "grade": 2,
+    "topic": "sprache",
+    "category": "sprache.wortarten",
+    "unit": "k2.sprache.verben",
+    "exercise": "sprache.formen",
+    "params": {
+      "mode": "person"
+    },
+    "title": "Welche Form passt?"
+  },
+  {
+    "id": "k2.sprache.adjektive.wortart",
+    "grade": 2,
+    "topic": "sprache",
+    "category": "sprache.wortarten",
+    "unit": "k2.sprache.adjektive",
+    "exercise": "sprache.wortart",
+    "params": {
+      "mode": "wortart"
+    },
+    "title": "Welche Wortart?"
+  },
+  {
+    "id": "k2.sprache.gross.gross-klein",
+    "grade": 2,
+    "topic": "sprache",
+    "category": "sprache.saetze",
+    "unit": "k2.sprache.gross",
+    "exercise": "sprache.gross-klein",
+    "params": {},
+    "title": "Groß oder klein?"
+  },
+  {
+    "id": "k2.sprache.satzzeichen.satzzeichen",
+    "grade": 2,
+    "topic": "sprache",
+    "category": "sprache.saetze",
+    "unit": "k2.sprache.satzzeichen",
+    "exercise": "sprache.satzzeichen",
+    "params": {},
+    "title": "Welches Zeichen gehört ans Ende?"
+  },
+  {
+    "id": "k2.sprache.wortfamilie.wortfamilie",
+    "grade": 2,
+    "topic": "sprache",
+    "category": "sprache.bilden",
+    "unit": "k2.sprache.wortfamilie",
+    "exercise": "sprache.wortfamilie",
+    "params": {},
+    "title": "Welches Wort gehört zur Familie?"
+  },
+  {
+    "id": "k2.sprache.zusammensetzen.zusammensetzen",
+    "grade": 2,
+    "topic": "sprache",
+    "category": "sprache.bilden",
+    "unit": "k2.sprache.zusammensetzen",
+    "exercise": "sprache.zusammensetzen",
+    "params": {},
+    "title": "Wie schreibt man das neue Wort?"
+  },
+  {
+    "id": "k2.sprache.wortfeld.wortfeld",
+    "grade": 2,
+    "topic": "sprache",
+    "category": "sprache.bilden",
+    "unit": "k2.sprache.wortfeld",
+    "exercise": "sprache.wortfeld",
+    "params": {},
+    "title": "Welches Wort passt dazu?"
+  },
+  {
+    "id": "k2.messen.geld.erkennen",
+    "grade": 2,
+    "topic": "messen",
+    "category": "messen.geld",
+    "unit": "k2.messen.geld",
+    "exercise": "messen.geld",
+    "params": {
+      "max": 100,
+      "mode": "erkennen"
+    },
+    "title": "Wie viel Geld ist das?"
+  },
+  {
+    "id": "k2.messen.geld.cent",
+    "grade": 2,
+    "topic": "messen",
+    "category": "messen.geld",
+    "unit": "k2.messen.geld",
+    "exercise": "messen.geld",
+    "params": {
+      "max": 100,
+      "mode": "erkennen",
+      "cent": true
+    },
+    "title": "Wie viele Cent sind das?"
+  },
+  {
+    "id": "k2.messen.legen.legen",
+    "grade": 2,
+    "topic": "messen",
+    "category": "messen.geld",
+    "unit": "k2.messen.legen",
+    "exercise": "messen.geld",
+    "params": {
+      "max": 100,
+      "mode": "legen"
+    },
+    "title": "Geld legen"
+  },
+  {
+    "id": "k2.messen.legen.wechseln",
+    "grade": 2,
+    "topic": "messen",
+    "category": "messen.geld",
+    "unit": "k2.messen.legen",
+    "exercise": "messen.geld",
+    "params": {
+      "max": 100,
+      "mode": "wechseln"
+    },
+    "title": "Geld wechseln"
+  },
+  {
+    "id": "k2.messen.einkaufen.einkaufen",
+    "grade": 2,
+    "topic": "messen",
+    "category": "messen.geld",
+    "unit": "k2.messen.einkaufen",
+    "exercise": "messen.geld",
+    "params": {
+      "max": 50,
+      "mode": "einkaufen"
+    },
+    "title": "Wie viel bekommst du zurück?"
+  },
+  {
+    "id": "k2.messen.lineal.lineal",
+    "grade": 2,
+    "topic": "messen",
+    "category": "messen.laengen",
+    "unit": "k2.messen.lineal",
+    "exercise": "messen.lineal",
+    "params": {},
+    "title": "Am Lineal ablesen"
+  },
+  {
+    "id": "k2.messen.lineal.versetzt",
+    "grade": 2,
+    "topic": "messen",
+    "category": "messen.laengen",
+    "unit": "k2.messen.lineal",
+    "exercise": "messen.lineal",
+    "params": {
+      "versetzt": true
+    },
+    "title": "Nicht bei null angelegt"
+  },
+  {
+    "id": "k2.messen.lineal.umrechnen",
+    "grade": 2,
+    "topic": "messen",
+    "category": "messen.laengen",
+    "unit": "k2.messen.lineal",
+    "exercise": "messen.umrechnen",
+    "params": {},
+    "title": "Meter und Zentimeter"
+  },
+  {
+    "id": "k2.messen.schaetzen.schaetzen",
+    "grade": 2,
+    "topic": "messen",
+    "category": "messen.laengen",
+    "unit": "k2.messen.schaetzen",
+    "exercise": "messen.schaetzen",
+    "params": {},
+    "title": "Schätzen"
+  },
+  {
+    "id": "k2.rechnen.sachaufgaben.rechnen",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.sachaufgaben",
+    "unit": "k2.rechnen.sachaufgaben",
+    "exercise": "rechnen.sachaufgaben",
+    "params": {
+      "mode": "rechnen"
+    },
+    "title": "Sachaufgaben lösen"
+  },
+  {
+    "id": "k2.rechnen.sachaufgaben.pruefen",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.sachaufgaben",
+    "unit": "k2.rechnen.sachaufgaben",
+    "exercise": "rechnen.sachaufgaben",
+    "params": {
+      "mode": "pruefen"
+    },
+    "title": "Kann das stimmen?"
+  },
+  {
+    "id": "k2.rechnen.kombinatorik.kombinatorik",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.sachaufgaben",
+    "unit": "k2.rechnen.kombinatorik",
+    "exercise": "rechnen.kombinatorik",
+    "params": {},
+    "title": "Wie viele Möglichkeiten?"
+  },
+  {
+    "id": "k2.rechnen.daten.striche",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.sachaufgaben",
+    "unit": "k2.rechnen.daten",
+    "exercise": "rechnen.daten",
+    "params": {
+      "mode": "zaehlen",
+      "display": "striche"
+    },
+    "title": "Strichliste"
+  },
+  {
+    "id": "k2.rechnen.daten.tabelle",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.sachaufgaben",
+    "unit": "k2.rechnen.daten",
+    "exercise": "rechnen.daten",
+    "params": {
+      "mode": "unterschied",
+      "display": "tabelle"
+    },
+    "title": "Tabelle: Wie viele mehr?"
+  },
+  {
+    "id": "k2.rechnen.daten.balken",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.sachaufgaben",
+    "unit": "k2.rechnen.daten",
+    "exercise": "rechnen.daten",
+    "params": {
+      "mode": "zaehlen",
+      "display": "balken"
+    },
+    "title": "Schaubild lesen"
+  },
+  {
+    "id": "k2.rechnen.daten.balken-meiste",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.sachaufgaben",
+    "unit": "k2.rechnen.daten",
+    "exercise": "rechnen.daten",
+    "params": {
+      "mode": "meiste",
+      "display": "balken"
+    },
+    "title": "Schaubild: Wovon am meisten?"
+  },
+  {
+    "id": "k2.rechnen.zufall.sicher",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.sachaufgaben",
+    "unit": "k2.rechnen.zufall",
+    "exercise": "rechnen.zufall",
+    "params": {
+      "mode": "sicher"
+    },
+    "title": "Sicher, möglich oder unmöglich?"
+  },
+  {
+    "id": "k2.rechnen.zufall.chance",
+    "grade": 2,
+    "topic": "rechnen",
+    "category": "rechnen.sachaufgaben",
+    "unit": "k2.rechnen.zufall",
+    "exercise": "rechnen.zufall",
+    "params": {
+      "mode": "chance"
+    },
+    "title": "Wo ist die Chance größer?"
+  },
+  {
+    "id": "k2.formen.lage.kreuz",
+    "grade": 2,
+    "topic": "formen",
+    "category": "formen.lage",
+    "unit": "k2.formen.lage",
+    "exercise": "formen.lage",
+    "params": {
+      "mode": "kreuz"
+    },
+    "title": "Links, rechts, oben, unten"
+  },
+  {
+    "id": "k2.formen.lage.reihe",
+    "grade": 2,
+    "topic": "formen",
+    "category": "formen.lage",
+    "unit": "k2.formen.lage",
+    "exercise": "formen.lage",
+    "params": {
+      "mode": "reihe"
+    },
+    "title": "Neben, zwischen"
+  },
+  {
+    "id": "k2.formen.lage.pfeilweg",
+    "grade": 2,
+    "topic": "formen",
+    "category": "formen.lage",
+    "unit": "k2.formen.lage",
+    "exercise": "formen.pfeilweg",
+    "params": {},
+    "title": "Wege nach Pfeilen"
+  },
+  {
+    "id": "k2.formen.flaechenformen.name",
+    "grade": 2,
+    "topic": "formen",
+    "category": "formen.koerper",
+    "unit": "k2.formen.flaechenformen",
+    "exercise": "formen.erkennen",
+    "params": {
+      "mode": "name"
+    },
+    "title": "Welche Form ist das?"
+  },
+  {
+    "id": "k2.formen.flaechenformen.ecken",
+    "grade": 2,
+    "topic": "formen",
+    "category": "formen.koerper",
+    "unit": "k2.formen.flaechenformen",
+    "exercise": "formen.erkennen",
+    "params": {
+      "mode": "ecken"
+    },
+    "title": "Wie viele Ecken?"
+  },
+  {
+    "id": "k2.formen.koerper.name",
+    "grade": 2,
+    "topic": "formen",
+    "category": "formen.koerper",
+    "unit": "k2.formen.koerper",
+    "exercise": "formen.koerper",
+    "params": {
+      "mode": "name"
+    },
+    "title": "Welcher Körper ist das?"
+  },
+  {
+    "id": "k2.formen.koerper.ding",
+    "grade": 2,
+    "topic": "formen",
+    "category": "formen.koerper",
+    "unit": "k2.formen.koerper",
+    "exercise": "formen.koerper",
+    "params": {
+      "mode": "ding"
+    },
+    "title": "Welche Form hat das?"
+  },
+  {
+    "id": "k2.formen.koerper.rollt",
+    "grade": 2,
+    "topic": "formen",
+    "category": "formen.koerper",
+    "unit": "k2.formen.koerper",
+    "exercise": "formen.koerper",
+    "params": {
+      "mode": "rollt"
+    },
+    "title": "Rollt oder kippt?"
+  },
+  {
+    "id": "k2.formen.koerper.ecken",
+    "grade": 2,
+    "topic": "formen",
+    "category": "formen.koerper",
+    "unit": "k2.formen.koerper",
+    "exercise": "formen.koerper",
+    "params": {
+      "mode": "ecken"
+    },
+    "title": "Wie viele Ecken?"
+  },
+  {
+    "id": "k2.formen.symmetrie.erkennen",
+    "grade": 2,
+    "topic": "formen",
+    "category": "formen.symmetrie",
+    "unit": "k2.formen.symmetrie",
+    "exercise": "formen.symmetrie",
+    "params": {},
+    "title": "Symmetrisch oder nicht?"
+  },
+  {
+    "id": "k2.formen.symmetrie.ergaenzen",
+    "grade": 2,
+    "topic": "formen",
+    "category": "formen.symmetrie",
+    "unit": "k2.formen.symmetrie",
+    "exercise": "formen.symmetrie",
+    "params": {
+      "mode": "ergaenzen"
+    },
+    "title": "Hälfte ergänzen"
+  },
+  {
+    "id": "k2.formen.muster.reihen",
+    "grade": 2,
+    "topic": "formen",
+    "category": "formen.symmetrie",
+    "unit": "k2.formen.muster",
+    "exercise": "rechnen.reihen",
+    "params": {
+      "levels": [2, 3]
+    },
+    "title": "Muster fortsetzen"
+  },
+  {
+    "id": "k2.formen.flaeche.zaehlen",
+    "grade": 2,
+    "topic": "formen",
+    "category": "formen.lage",
+    "unit": "k2.formen.flaeche",
+    "exercise": "formen.flaeche",
+    "params": {
+      "mode": "zaehlen"
+    },
+    "title": "Wie viele Kästchen?"
+  },
+  {
+    "id": "k2.formen.flaeche.vergleichen",
+    "grade": 2,
+    "topic": "formen",
+    "category": "formen.lage",
+    "unit": "k2.formen.flaeche",
+    "exercise": "formen.flaeche",
+    "params": {
+      "mode": "vergleichen"
+    },
+    "title": "Welche Fläche ist größer?"
+  },
+  {
+    "id": "k2.lesen.endungen.vorsilben",
+    "grade": 2,
+    "topic": "lesen",
+    "category": "lesen.woerter",
+    "unit": "k2.lesen.endungen",
+    "exercise": "lesen.bausteine",
+    "params": {
+      "mode": "erkennen"
+    },
+    "title": "Welcher Baustein steht vorne?"
+  },
+  {
+    "id": "k2.lesen.endungen.mit-v",
+    "grade": 2,
+    "topic": "lesen",
+    "category": "lesen.woerter",
+    "unit": "k2.lesen.endungen",
+    "exercise": "lesen.bausteine",
+    "params": {
+      "mode": "schreiben"
+    },
+    "title": "ver- und vor- mit v"
+  },
+  {
+    "id": "k2.formen.flaeche.umfang",
+    "grade": 2,
+    "topic": "formen",
+    "category": "formen.lage",
+    "unit": "k2.formen.flaeche",
+    "exercise": "formen.flaeche",
+    "params": {
+      "mode": "umfang"
+    },
+    "title": "Wie lang ist der Rand?"
+  },
+  {
+    "id": "k2.sache.stoffe.erkennen",
+    "grade": 2,
+    "topic": "sache",
+    "category": "sache.stoffe",
+    "unit": "k2.sache.stoffe",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "stoffe"
+    },
+    "title": "Stoffe und ihre Eigenschaften: Was ist das?"
+  },
+  {
+    "id": "k2.sache.stoffe.sortieren",
+    "grade": 2,
+    "topic": "sache",
+    "category": "sache.stoffe",
+    "unit": "k2.sache.stoffe",
+    "exercise": "sache.sortieren",
+    "params": {
+      "thema": "stoffe"
+    },
+    "title": "Stoffe und ihre Eigenschaften: Sortieren"
+  },
+  {
+    "id": "k2.sache.stoffe.stimmt-das",
+    "grade": 2,
+    "topic": "sache",
+    "category": "sache.stoffe",
+    "unit": "k2.sache.stoffe",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "stoffe"
+    },
+    "title": "Stoffe und ihre Eigenschaften: Stimmt das?"
+  },
+  {
+    "id": "k2.sache.arbeitsfelder.erkennen",
+    "grade": 2,
+    "topic": "sache",
+    "category": "sache.arbeitsfelder",
+    "unit": "k2.sache.arbeitsfelder",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "arbeitsfelder"
+    },
+    "title": "Berufe nach Arbeitsfeldern: Was ist das?"
+  },
+  {
+    "id": "k2.sache.arbeitsfelder.sortieren",
+    "grade": 2,
+    "topic": "sache",
+    "category": "sache.arbeitsfelder",
+    "unit": "k2.sache.arbeitsfelder",
+    "exercise": "sache.sortieren",
+    "params": {
+      "thema": "arbeitsfelder"
+    },
+    "title": "Berufe nach Arbeitsfeldern: Sortieren"
+  },
+  {
+    "id": "k2.sache.arbeitsfelder.stimmt-das",
+    "grade": 2,
+    "topic": "sache",
+    "category": "sache.arbeitsfelder",
+    "unit": "k2.sache.arbeitsfelder",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "arbeitsfelder"
+    },
+    "title": "Berufe nach Arbeitsfeldern: Stimmt das?"
+  },
+  {
+    "id": "k3.rechnen.stellenwert.bild",
+    "grade": 3,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen1000",
+    "unit": "k3.rechnen.stellenwert",
+    "exercise": "rechnen.stellenwert",
+    "params": {
+      "max": 1000,
+      "mode": "bild"
+    },
+    "title": "Hunderter, Zehner und Einer"
+  },
+  {
+    "id": "k3.rechnen.stellenwert.zerlegen",
+    "grade": 3,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen1000",
+    "unit": "k3.rechnen.stellenwert",
+    "exercise": "rechnen.stellenwert",
+    "params": {
+      "max": 1000,
+      "mode": "zerlegen"
+    },
+    "title": "Zahlen zerlegen"
+  },
+  {
+    "id": "k3.rechnen.orientierung.ablesen",
+    "grade": 3,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen1000",
+    "unit": "k3.rechnen.orientierung",
+    "exercise": "rechnen.zahlenstrahl",
+    "params": {
+      "max": 1000,
+      "mode": "ablesen"
+    },
+    "title": "Zahlenstrahl bis 1000"
+  },
+  {
+    "id": "k3.rechnen.orientierung.nachbarn",
+    "grade": 3,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen1000",
+    "unit": "k3.rechnen.orientierung",
+    "exercise": "rechnen.zahlenstrahl",
+    "params": {
+      "max": 1000,
+      "mode": "nachbarn"
+    },
+    "title": "Nachbarzehner"
+  },
+  {
+    "id": "k3.rechnen.orientierung.reihen",
+    "grade": 3,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen1000",
+    "unit": "k3.rechnen.orientierung",
+    "exercise": "rechnen.reihen",
+    "params": {
+      "levels": [7]
+    },
+    "title": "Zahlenfolgen bis 1000"
+  },
+  {
+    "id": "k3.rechnen.vergleichen.vergleichen",
+    "grade": 3,
+    "topic": "rechnen",
+    "category": "rechnen.zahlen1000",
+    "unit": "k3.rechnen.vergleichen",
+    "exercise": "rechnen.vergleichen",
+    "params": {
+      "max": 1000
+    },
+    "title": "Größer, kleiner oder gleich?"
+  },
+  {
+    "id": "k3.rechnen.kopfrechnen.analog",
+    "grade": 3,
+    "topic": "rechnen",
+    "category": "rechnen.kopf",
+    "unit": "k3.rechnen.kopfrechnen",
+    "exercise": "rechnen.paeckchen",
+    "params": {
+      "max": 1000,
+      "mode": "strategie"
+    },
+    "title": "Analoge Aufgaben"
+  },
+  {
+    "id": "k3.rechnen.kopfrechnen.plus-minus",
+    "grade": 3,
+    "topic": "rechnen",
+    "category": "rechnen.kopf",
+    "unit": "k3.rechnen.kopfrechnen",
+    "exercise": "rechnen.plus-minus",
+    "params": {
+      "max": 100,
+      "forms": ["ZE+ZE"]
+    },
+    "title": "Plus und Minus bis 100"
+  },
+  {
+    "id": "k3.rechnen.einmaleins.einmaleins",
+    "grade": 3,
+    "topic": "rechnen",
+    "category": "rechnen.kopf",
+    "unit": "k3.rechnen.einmaleins",
+    "exercise": "rechnen.einmaleins",
+    "params": {
+      "mode": "rechnen",
+      "reihen": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "geteilt": true
+    },
+    "title": "Einmaleins und Umkehraufgaben"
+  },
+  {
+    "id": "k3.rechnen.einmaleins.rest",
+    "grade": 3,
+    "topic": "rechnen",
+    "category": "rechnen.kopf",
+    "unit": "k3.rechnen.einmaleins",
+    "exercise": "rechnen.einmaleins",
+    "params": {
+      "mode": "rest"
+    },
+    "title": "Teilen mit Rest"
+  },
+  {
+    "id": "k3.rechnen.halbschriftlich-plus.plus-minus",
+    "grade": 3,
+    "topic": "rechnen",
+    "category": "rechnen.schriftlich",
+    "unit": "k3.rechnen.halbschriftlich-plus",
+    "exercise": "rechnen.halbschriftlich",
+    "params": {
+      "ops": ["+", "-"]
+    },
+    "title": "In Schritten rechnen"
+  },
+  {
+    "id": "k3.rechnen.halbschriftlich-mal.mal-geteilt",
+    "grade": 3,
+    "topic": "rechnen",
+    "category": "rechnen.schriftlich",
+    "unit": "k3.rechnen.halbschriftlich-mal",
+    "exercise": "rechnen.halbschriftlich",
+    "params": {
+      "ops": ["·", ":"]
+    },
+    "title": "Mal und geteilt in Schritten"
+  },
+  {
+    "id": "k3.rechnen.schriftlich-plus.plus",
+    "grade": 3,
+    "topic": "rechnen",
+    "category": "rechnen.schriftlich",
+    "unit": "k3.rechnen.schriftlich-plus",
+    "exercise": "rechnen.schriftlich",
+    "params": {
+      "op": "+"
+    },
+    "title": "Schriftlich addieren"
+  },
+  {
+    "id": "k3.rechnen.schriftlich-minus.minus",
+    "grade": 3,
+    "topic": "rechnen",
+    "category": "rechnen.schriftlich",
+    "unit": "k3.rechnen.schriftlich-minus",
+    "exercise": "rechnen.schriftlich",
+    "params": {
+      "op": "-",
+      "verfahren": "abziehen-entbuendeln"
+    },
+    "title": "Schriftlich subtrahieren"
+  },
+  {
+    "id": "k3.rechnen.ueberschlag.ungefaehr",
+    "grade": 3,
+    "topic": "rechnen",
+    "category": "rechnen.schriftlich",
+    "unit": "k3.rechnen.ueberschlag",
+    "exercise": "rechnen.ueberschlag",
+    "params": {
+      "mode": "ungefaehr"
+    },
+    "title": "Ungefähr wie viel?"
+  },
+  {
+    "id": "k3.rechnen.ueberschlag.pruefen",
+    "grade": 3,
+    "topic": "rechnen",
+    "category": "rechnen.schriftlich",
+    "unit": "k3.rechnen.ueberschlag",
+    "exercise": "rechnen.ueberschlag",
+    "params": {
+      "mode": "pruefen"
+    },
+    "title": "Kann das stimmen?"
+  },
+  {
+    "id": "k3.schreiben.trennen.trennen",
+    "grade": 3,
+    "topic": "schreiben",
+    "category": "schreiben.trennen",
+    "unit": "k3.schreiben.trennen",
+    "exercise": "schreiben.trennen",
+    "params": {
+      "wordGrade": 3
+    },
+    "title": "Wie trennt man das Wort?"
+  },
+  {
+    "id": "k3.schreiben.r.schreibung",
+    "grade": 3,
+    "topic": "schreiben",
+    "category": "schreiben.trennen",
+    "unit": "k3.schreiben.r",
+    "exercise": "schreiben.schreibung",
+    "params": {
+      "wordGrade": 3,
+      "phenomena": ["r"]
+    },
+    "title": "Wie schreibt man das?"
+  },
+  {
+    "id": "k3.schreiben.r.tastatur",
+    "grade": 3,
+    "topic": "schreiben",
+    "category": "schreiben.trennen",
+    "unit": "k3.schreiben.r",
+    "exercise": "schreiben.abc-tastatur",
+    "params": {
+      "wordGrade": 3,
+      "phenomena": ["r"]
+    },
+    "title": "Wort schreiben"
+  },
+  {
+    "id": "k3.schreiben.ie.schreibung",
+    "grade": 3,
+    "topic": "schreiben",
+    "category": "schreiben.trennen",
+    "unit": "k3.schreiben.ie",
+    "exercise": "schreiben.schreibung",
+    "params": {
+      "wordGrade": 3,
+      "phenomena": ["ie"]
+    },
+    "title": "Wie schreibt man das?"
+  },
+  {
+    "id": "k3.schreiben.ie.tastatur",
+    "grade": 3,
+    "topic": "schreiben",
+    "category": "schreiben.trennen",
+    "unit": "k3.schreiben.ie",
+    "exercise": "schreiben.abc-tastatur",
+    "params": {
+      "wordGrade": 3,
+      "phenomena": ["ie"]
+    },
+    "title": "Wort schreiben"
+  },
+  {
+    "id": "k3.schreiben.doppel.schreibung",
+    "grade": 3,
+    "topic": "schreiben",
+    "category": "schreiben.trennen",
+    "unit": "k3.schreiben.doppel",
+    "exercise": "schreiben.schreibung",
+    "params": {
+      "wordGrade": 3,
+      "phenomena": ["doppel", "tz", "ck"]
+    },
+    "title": "Wie schreibt man das?"
+  },
+  {
+    "id": "k3.schreiben.doppel.tastatur",
+    "grade": 3,
+    "topic": "schreiben",
+    "category": "schreiben.trennen",
+    "unit": "k3.schreiben.doppel",
+    "exercise": "schreiben.abc-tastatur",
+    "params": {
+      "wordGrade": 3,
+      "phenomena": ["doppel", "tz", "ck"]
+    },
+    "title": "Wort schreiben"
+  },
+  {
+    "id": "k3.schreiben.doppel.trennen",
+    "grade": 3,
+    "topic": "schreiben",
+    "category": "schreiben.trennen",
+    "unit": "k3.schreiben.doppel",
+    "exercise": "schreiben.trennen",
+    "params": {
+      "wordGrade": 3,
+      "phenomena": ["doppel", "tz", "ck"]
+    },
+    "title": "Trennen am Silbengelenk"
+  },
+  {
+    "id": "k3.schreiben.h.ableiten",
+    "grade": 3,
+    "topic": "schreiben",
+    "category": "schreiben.ableiten",
+    "unit": "k3.schreiben.h",
+    "exercise": "schreiben.ableiten",
+    "params": {
+      "wordGrade": 3,
+      "phenomena": ["h"]
+    },
+    "title": "Verlängern: h oder nicht?"
+  },
+  {
+    "id": "k3.schreiben.h.schreibung",
+    "grade": 3,
+    "topic": "schreiben",
+    "category": "schreiben.ableiten",
+    "unit": "k3.schreiben.h",
+    "exercise": "schreiben.schreibung",
+    "params": {
+      "wordGrade": 3,
+      "phenomena": ["h"]
+    },
+    "title": "Wie schreibt man das?"
+  },
+  {
+    "id": "k3.schreiben.ableiten.ableiten",
+    "grade": 3,
+    "topic": "schreiben",
+    "category": "schreiben.ableiten",
+    "unit": "k3.schreiben.ableiten",
+    "exercise": "schreiben.ableiten",
+    "params": {
+      "wordGrade": 3,
+      "phenomena": ["verhaertung", "umlaut", "kombi"]
+    },
+    "title": "Verlängern und ableiten"
+  },
+  {
+    "id": "k3.schreiben.ableiten.schreibung",
+    "grade": 3,
+    "topic": "schreiben",
+    "category": "schreiben.ableiten",
+    "unit": "k3.schreiben.ableiten",
+    "exercise": "schreiben.schreibung",
+    "params": {
+      "wordGrade": 3,
+      "phenomena": ["verhaertung", "umlaut", "kombi"]
+    },
+    "title": "Wie schreibt man das?"
+  },
+  {
+    "id": "k3.schreiben.nachschlagen.zweiter",
+    "grade": 3,
+    "topic": "schreiben",
+    "category": "schreiben.nachschlagen",
+    "unit": "k3.schreiben.nachschlagen",
+    "exercise": "schreiben.abc",
+    "params": {
+      "mode": "zweiter",
+      "wordGrade": 3
+    },
+    "title": "Nach dem zweiten Buchstaben ordnen"
+  },
+  {
+    "id": "k3.schreiben.nachschlagen.grundform",
+    "grade": 3,
+    "topic": "schreiben",
+    "category": "schreiben.nachschlagen",
+    "unit": "k3.schreiben.nachschlagen",
+    "exercise": "schreiben.abc",
+    "params": {
+      "mode": "grundform",
+      "wordGrade": 3
+    },
+    "title": "Wo steht das Wort?"
+  },
+  {
+    "id": "k3.schreiben.diktat.saetze",
+    "grade": 3,
+    "topic": "schreiben",
+    "category": "schreiben.nachschlagen",
+    "unit": "k3.schreiben.diktat",
+    "exercise": "schreiben.diktat",
+    "params": {
+      "source": "saetze"
+    },
+    "title": "Satz-Diktat"
+  },
+  {
+    "id": "k3.schreiben.diktat.haeufig",
+    "grade": 3,
+    "topic": "schreiben",
+    "category": "schreiben.nachschlagen",
+    "unit": "k3.schreiben.diktat",
+    "exercise": "schreiben.diktat",
+    "params": {
+      "source": "haeufig",
+      "wordGrade": 3
+    },
+    "title": "Häufige Wörter"
+  },
+  {
+    "id": "k3.schreiben.diktat.lernwoerter",
+    "grade": 3,
+    "topic": "schreiben",
+    "category": "schreiben.nachschlagen",
+    "unit": "k3.schreiben.diktat",
+    "exercise": "schreiben.diktat",
+    "params": {
+      "source": "lernwoerter"
+    },
+    "title": "Lernwörter"
+  },
+  {
+    "id": "k3.lesen.blitz.blitzlesen",
+    "grade": 3,
+    "topic": "lesen",
+    "category": "lesen.geschichten",
+    "unit": "k3.lesen.blitz",
+    "exercise": "lesen.blitzlesen",
+    "params": {
+      "wordGrade": 3,
+      "minLetters": 8
+    },
+    "title": "Blitzlesen: lange Wörter"
+  },
+  {
+    "id": "k3.lesen.geschichten.fragen",
+    "grade": 3,
+    "topic": "lesen",
+    "category": "lesen.geschichten",
+    "unit": "k3.lesen.geschichten",
+    "exercise": "lesen.text-fragen",
+    "params": {
+      "kind": "lesen",
+      "textarten": ["Geschichte", "Märchen", "Fabel", "Gedicht"],
+      "fragen": "inhalt"
+    },
+    "title": "Fragen zur Geschichte"
+  },
+  {
+    "id": "k3.lesen.sachtexte.fragen",
+    "grade": 3,
+    "topic": "lesen",
+    "category": "lesen.sachtexte",
+    "unit": "k3.lesen.sachtexte",
+    "exercise": "lesen.text-fragen",
+    "params": {
+      "kind": "lesen",
+      "textarten": ["Sachtext"],
+      "fragen": "inhalt"
+    },
+    "title": "Fragen zum Sachtext"
+  },
+  {
+    "id": "k3.lesen.belegen.textstelle",
+    "grade": 3,
+    "topic": "lesen",
+    "category": "lesen.sachtexte",
+    "unit": "k3.lesen.belegen",
+    "exercise": "lesen.textstelle",
+    "params": {},
+    "title": "Wo steht das?"
+  },
+  {
+    "id": "k3.lesen.anleitungen.fragen",
+    "grade": 3,
+    "topic": "lesen",
+    "category": "lesen.sachtexte",
+    "unit": "k3.lesen.anleitungen",
+    "exercise": "lesen.text-fragen",
+    "params": {
+      "kind": "lesen",
+      "textarten": ["Anleitung"],
+      "fragen": "inhalt"
+    },
+    "title": "Fragen zur Anleitung"
+  },
+  {
+    "id": "k3.lesen.anleitungen.reihenfolge",
+    "grade": 3,
+    "topic": "lesen",
+    "category": "lesen.sachtexte",
+    "unit": "k3.lesen.anleitungen",
+    "exercise": "lesen.reihenfolge",
+    "params": {
+      "saetze": true
+    },
+    "title": "Schritte ordnen"
+  },
+  {
+    "id": "k3.lesen.textarten.textart",
+    "grade": 3,
+    "topic": "lesen",
+    "category": "lesen.geschichten",
+    "unit": "k3.lesen.textarten",
+    "exercise": "lesen.text-fragen",
+    "params": {
+      "kind": "lesen",
+      "fragen": "textart"
+    },
+    "title": "Was für ein Text ist das?"
+  },
+  {
+    "id": "k3.sprache.wortarten.wortart",
+    "grade": 3,
+    "topic": "sprache",
+    "category": "sprache.zeitformen",
+    "unit": "k3.sprache.wortarten",
+    "exercise": "sprache.wortart",
+    "params": {
+      "mode": "wortart4"
+    },
+    "title": "Welche Wortart?"
+  },
+  {
+    "id": "k3.sprache.steigerung.steigerung",
+    "grade": 3,
+    "topic": "sprache",
+    "category": "sprache.zeitformen",
+    "unit": "k3.sprache.steigerung",
+    "exercise": "sprache.wortformen",
+    "params": {
+      "mode": "steigerung"
+    },
+    "title": "groß, größer, am größten"
+  },
+  {
+    "id": "k3.sprache.zeitformen.praeteritum",
+    "grade": 3,
+    "topic": "sprache",
+    "category": "sprache.zeitformen",
+    "unit": "k3.sprache.zeitformen",
+    "exercise": "sprache.wortformen",
+    "params": {
+      "mode": "praeteritum"
+    },
+    "title": "Präteritum"
+  },
+  {
+    "id": "k3.sprache.zeitformen.perfekt",
+    "grade": 3,
+    "topic": "sprache",
+    "category": "sprache.zeitformen",
+    "unit": "k3.sprache.zeitformen",
+    "exercise": "sprache.wortformen",
+    "params": {
+      "mode": "perfekt"
+    },
+    "title": "Perfekt"
+  },
+  {
+    "id": "k3.sprache.nachsilben.nachsilben",
+    "grade": 3,
+    "topic": "sprache",
+    "category": "sprache.bilden",
+    "unit": "k3.sprache.nachsilben",
+    "exercise": "sprache.nachsilben",
+    "params": {},
+    "title": "Welches Wort entsteht?"
+  },
+  {
+    "id": "k3.sprache.wortfamilie.wortfamilie",
+    "grade": 3,
+    "topic": "sprache",
+    "category": "sprache.bilden",
+    "unit": "k3.sprache.wortfamilie",
+    "exercise": "sprache.wortfamilie",
+    "params": {},
+    "title": "Welches Wort gehört zur Familie?"
+  },
+  {
+    "id": "k3.sprache.zusammensetzungen.artikel",
+    "grade": 3,
+    "topic": "sprache",
+    "category": "sprache.bilden",
+    "unit": "k3.sprache.zusammensetzungen",
+    "exercise": "sprache.artikel-zusammen",
+    "params": {},
+    "title": "Der, die oder das?"
+  },
+  {
+    "id": "k3.sprache.satzarten.satzart",
+    "grade": 3,
+    "topic": "sprache",
+    "category": "sprache.saetze",
+    "unit": "k3.sprache.satzarten",
+    "exercise": "sprache.satzart",
+    "params": {},
+    "title": "Was für ein Satz?"
+  },
+  {
+    "id": "k3.sprache.satzarten.satzzeichen",
+    "grade": 3,
+    "topic": "sprache",
+    "category": "sprache.saetze",
+    "unit": "k3.sprache.satzarten",
+    "exercise": "sprache.satzzeichen",
+    "params": {},
+    "title": "Welches Zeichen gehört ans Ende?"
+  },
+  {
+    "id": "k3.sprache.satzglieder.subjekt",
+    "grade": 3,
+    "topic": "sprache",
+    "category": "sprache.saetze",
+    "unit": "k3.sprache.satzglieder",
+    "exercise": "sprache.satzglieder",
+    "params": {
+      "mode": "subjekt"
+    },
+    "title": "Subjekt finden"
+  },
+  {
+    "id": "k3.sprache.satzglieder.praedikat",
+    "grade": 3,
+    "topic": "sprache",
+    "category": "sprache.saetze",
+    "unit": "k3.sprache.satzglieder",
+    "exercise": "sprache.satzglieder",
+    "params": {
+      "mode": "praedikat"
+    },
+    "title": "Prädikat finden"
+  },
+  {
+    "id": "k3.sprache.satzglieder.umstellen",
+    "grade": 3,
+    "topic": "sprache",
+    "category": "sprache.saetze",
+    "unit": "k3.sprache.satzglieder",
+    "exercise": "sprache.satzglieder",
+    "params": {
+      "mode": "umstellen"
+    },
+    "title": "Satz umstellen"
+  },
+  {
+    "id": "k3.sprache.verknuepfen.bindewoerter",
+    "grade": 3,
+    "topic": "sprache",
+    "category": "sprache.saetze",
+    "unit": "k3.sprache.verknuepfen",
+    "exercise": "lesen.satz-luecke",
+    "params": {},
+    "title": "Welches Bindewort passt?"
+  },
+  {
+    "id": "k3.sprache.verknuepfen.wortfeld",
+    "grade": 3,
+    "topic": "sprache",
+    "category": "sprache.saetze",
+    "unit": "k3.sprache.verknuepfen",
+    "exercise": "sprache.wortfeld",
+    "params": {},
+    "title": "Wortfelder"
+  },
+  {
+    "id": "k3.englisch.hello.dialog",
+    "grade": 3,
+    "topic": "englisch",
+    "category": "englisch.familie",
+    "unit": "k3.englisch.hello",
+    "exercise": "englisch.dialog",
+    "params": {},
+    "title": "Was antwortest du?"
+  },
+  {
+    "id": "k3.englisch.classroom.hoeren",
+    "grade": 3,
+    "topic": "englisch",
+    "category": "englisch.schule",
+    "unit": "k3.englisch.classroom",
+    "exercise": "englisch.hoeren",
+    "params": {
+      "themen": ["classroom"]
+    },
+    "title": "Stand up! Hören"
+  },
+  {
+    "id": "k3.englisch.farben-zahlen.farben",
+    "grade": 3,
+    "topic": "englisch",
+    "category": "englisch.schule",
+    "unit": "k3.englisch.farben-zahlen",
+    "exercise": "englisch.hoeren",
+    "params": {
+      "themen": ["farben"]
+    },
+    "title": "Colours hören"
+  },
+  {
+    "id": "k3.englisch.farben-zahlen.zahlen",
+    "grade": 3,
+    "topic": "englisch",
+    "category": "englisch.schule",
+    "unit": "k3.englisch.farben-zahlen",
+    "exercise": "englisch.hoeren",
+    "params": {
+      "themen": ["zahlen"]
+    },
+    "title": "Numbers hören"
+  },
+  {
+    "id": "k3.englisch.farben-zahlen.farben-lesen",
+    "grade": 3,
+    "topic": "englisch",
+    "category": "englisch.schule",
+    "unit": "k3.englisch.farben-zahlen",
+    "exercise": "englisch.lesen",
+    "params": {
+      "themen": ["farben"],
+      "richtung": "wort-bild"
+    },
+    "title": "Colours lesen",
+    "weight": 0.5
+  },
+  {
+    "id": "k3.englisch.familie.familie",
+    "grade": 3,
+    "topic": "englisch",
+    "category": "englisch.familie",
+    "unit": "k3.englisch.familie",
+    "exercise": "englisch.hoeren",
+    "params": {
+      "themen": ["familie"]
+    },
+    "title": "Family hören"
+  },
+  {
+    "id": "k3.englisch.familie.tiere",
+    "grade": 3,
+    "topic": "englisch",
+    "category": "englisch.familie",
+    "unit": "k3.englisch.familie",
+    "exercise": "englisch.hoeren",
+    "params": {
+      "themen": ["tiere"]
+    },
+    "title": "Animals hören"
+  },
+  {
+    "id": "k3.englisch.familie.tiere-lesen",
+    "grade": 3,
+    "topic": "englisch",
+    "category": "englisch.familie",
+    "unit": "k3.englisch.familie",
+    "exercise": "englisch.lesen",
+    "params": {
+      "themen": ["familie", "tiere"],
+      "richtung": "wort-bild"
+    },
+    "title": "Family and animals lesen",
+    "weight": 0.5
+  },
+  {
+    "id": "k3.englisch.schulsachen.sachen",
+    "grade": 3,
+    "topic": "englisch",
+    "category": "englisch.schule",
+    "unit": "k3.englisch.schulsachen",
+    "exercise": "englisch.hoeren",
+    "params": {
+      "themen": ["schule"]
+    },
+    "title": "School things hören"
+  },
+  {
+    "id": "k3.englisch.schulsachen.faecher",
+    "grade": 3,
+    "topic": "englisch",
+    "category": "englisch.schule",
+    "unit": "k3.englisch.schulsachen",
+    "exercise": "englisch.hoeren",
+    "params": {
+      "themen": ["faecher"]
+    },
+    "title": "Subjects hören"
+  },
+  {
+    "id": "k3.englisch.lesen.wort-bild",
+    "grade": 3,
+    "topic": "englisch",
+    "category": "englisch.schule",
+    "unit": "k3.englisch.lesen",
+    "exercise": "englisch.lesen",
+    "params": {
+      "themen": ["farben", "schule", "faecher", "tiere", "familie"],
+      "richtung": "wort-bild"
+    },
+    "title": "Wort → Bild"
+  },
+  {
+    "id": "k3.englisch.lesen.bild-wort",
+    "grade": 3,
+    "topic": "englisch",
+    "category": "englisch.schule",
+    "unit": "k3.englisch.lesen",
+    "exercise": "englisch.lesen",
+    "params": {
+      "themen": ["farben", "zahlen", "schule", "tiere", "familie"],
+      "richtung": "bild-wort"
+    },
+    "title": "Bild → Wort"
+  },
+  {
+    "id": "k3.messen.geld.komma",
+    "grade": 3,
+    "topic": "messen",
+    "category": "messen.geld",
+    "unit": "k3.messen.geld",
+    "exercise": "messen.umrechnen",
+    "params": {
+      "art": "geld"
+    },
+    "title": "3,50 € = 350 ct"
+  },
+  {
+    "id": "k3.messen.laengen.lineal",
+    "grade": 3,
+    "topic": "messen",
+    "category": "messen.laengen",
+    "unit": "k3.messen.laengen",
+    "exercise": "messen.ablesen",
+    "params": {
+      "instrument": "lineal"
+    },
+    "title": "Lineal mit Millimetern"
+  },
+  {
+    "id": "k3.messen.laengen.umrechnen",
+    "grade": 3,
+    "topic": "messen",
+    "category": "messen.laengen",
+    "unit": "k3.messen.laengen",
+    "exercise": "messen.umrechnen",
+    "params": {
+      "art": "laenge"
+    },
+    "title": "Längen umrechnen"
+  },
+  {
+    "id": "k3.messen.gewichte.waage",
+    "grade": 3,
+    "topic": "messen",
+    "category": "messen.gewichte",
+    "unit": "k3.messen.gewichte",
+    "exercise": "messen.ablesen",
+    "params": {
+      "instrument": "waage"
+    },
+    "title": "Waage ablesen"
+  },
+  {
+    "id": "k3.messen.gewichte.umrechnen",
+    "grade": 3,
+    "topic": "messen",
+    "category": "messen.gewichte",
+    "unit": "k3.messen.gewichte",
+    "exercise": "messen.umrechnen",
+    "params": {
+      "art": "gewicht"
+    },
+    "title": "g und kg umrechnen"
+  },
+  {
+    "id": "k3.messen.hohlmasse.becher",
+    "grade": 3,
+    "topic": "messen",
+    "category": "messen.gewichte",
+    "unit": "k3.messen.hohlmasse",
+    "exercise": "messen.ablesen",
+    "params": {
+      "instrument": "messbecher"
+    },
+    "title": "Messbecher ablesen"
+  },
+  {
+    "id": "k3.messen.hohlmasse.umrechnen",
+    "grade": 3,
+    "topic": "messen",
+    "category": "messen.gewichte",
+    "unit": "k3.messen.hohlmasse",
+    "exercise": "messen.umrechnen",
+    "params": {
+      "art": "hohlmass"
+    },
+    "title": "ml und l umrechnen"
+  },
+  {
+    "id": "k3.messen.brueche.brueche",
+    "grade": 3,
+    "topic": "messen",
+    "category": "messen.gewichte",
+    "unit": "k3.messen.brueche",
+    "exercise": "messen.umrechnen",
+    "params": {
+      "art": "brueche"
+    },
+    "title": "½ l = 500 ml"
+  },
+  {
+    "id": "k3.messen.schaetzen.gewicht",
+    "grade": 3,
+    "topic": "messen",
+    "category": "messen.gewichte",
+    "unit": "k3.messen.schaetzen",
+    "exercise": "messen.schaetzen",
+    "params": {
+      "art": "gewicht"
+    },
+    "title": "Gewichte schätzen"
+  },
+  {
+    "id": "k3.messen.schaetzen.hohlmass",
+    "grade": 3,
+    "topic": "messen",
+    "category": "messen.gewichte",
+    "unit": "k3.messen.schaetzen",
+    "exercise": "messen.schaetzen",
+    "params": {
+      "art": "hohlmass"
+    },
+    "title": "Hohlmaße schätzen"
+  },
+  {
+    "id": "k3.messen.schaetzen.strecke",
+    "grade": 3,
+    "topic": "messen",
+    "category": "messen.gewichte",
+    "unit": "k3.messen.schaetzen",
+    "exercise": "messen.schaetzen",
+    "params": {
+      "art": "strecke"
+    },
+    "title": "Strecken schätzen"
+  },
+  {
+    "id": "k3.messen.zeit.umrechnen",
+    "grade": 3,
+    "topic": "messen",
+    "category": "messen.zeit",
+    "unit": "k3.messen.zeit",
+    "exercise": "messen.umrechnen",
+    "params": {
+      "art": "zeit"
+    },
+    "title": "1 h 25 min = 85 min"
+  },
+  {
+    "id": "k3.formen.winkel.winkel",
+    "grade": 3,
+    "topic": "formen",
+    "category": "formen.lage",
+    "unit": "k3.formen.winkel",
+    "exercise": "formen.winkel",
+    "params": {
+      "mode": "winkel"
+    },
+    "title": "Wo ist der rechte Winkel?"
+  },
+  {
+    "id": "k3.formen.winkel.figur",
+    "grade": 3,
+    "topic": "formen",
+    "category": "formen.lage",
+    "unit": "k3.formen.winkel",
+    "exercise": "formen.winkel",
+    "params": {
+      "mode": "figur"
+    },
+    "title": "Nur rechte Winkel"
+  },
+  {
+    "id": "k3.formen.wuerfel-quader.ecken",
+    "grade": 3,
+    "topic": "formen",
+    "category": "formen.koerper",
+    "unit": "k3.formen.wuerfel-quader",
+    "exercise": "formen.koerper",
+    "params": {
+      "mode": "ecken",
+      "koerper": ["wuerfel", "quader", "pyramide"]
+    },
+    "title": "Ecken zählen"
+  },
+  {
+    "id": "k3.formen.wuerfel-quader.kanten",
+    "grade": 3,
+    "topic": "formen",
+    "category": "formen.koerper",
+    "unit": "k3.formen.wuerfel-quader",
+    "exercise": "formen.koerper",
+    "params": {
+      "mode": "kanten",
+      "koerper": ["wuerfel", "quader", "pyramide"]
+    },
+    "title": "Kanten zählen"
+  },
+  {
+    "id": "k3.formen.wuerfel-quader.flaechen",
+    "grade": 3,
+    "topic": "formen",
+    "category": "formen.koerper",
+    "unit": "k3.formen.wuerfel-quader",
+    "exercise": "formen.koerper",
+    "params": {
+      "mode": "flaechen",
+      "koerper": ["wuerfel", "quader", "pyramide"]
+    },
+    "title": "Flächen zählen"
+  },
+  {
+    "id": "k3.formen.wuerfel-quader.vergleich",
+    "grade": 3,
+    "topic": "formen",
+    "category": "formen.koerper",
+    "unit": "k3.formen.wuerfel-quader",
+    "exercise": "formen.koerper",
+    "params": {
+      "mode": "wuerfel-quader"
+    },
+    "title": "Würfel oder Quader?"
+  },
+  {
+    "id": "k3.formen.netze.ist-netz",
+    "grade": 3,
+    "topic": "formen",
+    "category": "formen.koerper",
+    "unit": "k3.formen.netze",
+    "exercise": "formen.netz",
+    "params": {
+      "mode": "ist-netz"
+    },
+    "title": "Ist das ein Würfelnetz?"
+  },
+  {
+    "id": "k3.formen.netze.gegenueber",
+    "grade": 3,
+    "topic": "formen",
+    "category": "formen.koerper",
+    "unit": "k3.formen.netze",
+    "exercise": "formen.netz",
+    "params": {
+      "mode": "gegenueber"
+    },
+    "title": "Was liegt gegenüber?"
+  },
+  {
+    "id": "k3.formen.gebaeude.zaehlen",
+    "grade": 3,
+    "topic": "formen",
+    "category": "formen.koerper",
+    "unit": "k3.formen.gebaeude",
+    "exercise": "formen.gebaeude",
+    "params": {
+      "mode": "zaehlen"
+    },
+    "title": "Würfel zählen"
+  },
+  {
+    "id": "k3.formen.gebaeude.bauplan",
+    "grade": 3,
+    "topic": "formen",
+    "category": "formen.koerper",
+    "unit": "k3.formen.gebaeude",
+    "exercise": "formen.gebaeude",
+    "params": {
+      "mode": "bauplan"
+    },
+    "title": "Welcher Bauplan passt?"
+  },
+  {
+    "id": "k3.formen.symmetrie.erkennen",
+    "grade": 3,
+    "topic": "formen",
+    "category": "formen.symmetrie",
+    "unit": "k3.formen.symmetrie",
+    "exercise": "formen.symmetrie",
+    "params": {},
+    "title": "Ist die Figur symmetrisch?"
+  },
+  {
+    "id": "k3.formen.symmetrie.ergaenzen",
+    "grade": 3,
+    "topic": "formen",
+    "category": "formen.symmetrie",
+    "unit": "k3.formen.symmetrie",
+    "exercise": "formen.symmetrie",
+    "params": {
+      "mode": "ergaenzen"
+    },
+    "title": "Spiegelbild ergänzen"
+  },
+  {
+    "id": "k3.uhr.zeitspannen.spaeter",
+    "grade": 3,
+    "topic": "uhr",
+    "category": "uhr.zeit",
+    "unit": "k3.uhr.zeitspannen",
+    "exercise": "uhr.zeitspanne",
+    "params": {
+      "mode": "spaeter",
+      "minuten": true
+    },
+    "title": "Wie spät ist es dann?"
+  },
+  {
+    "id": "k3.uhr.zeitspannen.frueher",
+    "grade": 3,
+    "topic": "uhr",
+    "category": "uhr.zeit",
+    "unit": "k3.uhr.zeitspannen",
+    "exercise": "uhr.zeitspanne",
+    "params": {
+      "mode": "frueher",
+      "minuten": true
+    },
+    "title": "Wie spät war es?"
+  },
+  {
+    "id": "k3.uhr.zeitspannen.dauer",
+    "grade": 3,
+    "topic": "uhr",
+    "category": "uhr.zeit",
+    "unit": "k3.uhr.zeitspannen",
+    "exercise": "uhr.zeitspanne",
+    "params": {
+      "mode": "dauer",
+      "minuten": true
+    },
+    "title": "Wie lange dauert es?"
+  },
+  {
+    "id": "k3.rechnen.sachaufgaben.zweischritt",
+    "grade": 3,
+    "topic": "rechnen",
+    "category": "rechnen.sachaufgaben",
+    "unit": "k3.rechnen.sachaufgaben",
+    "exercise": "rechnen.sachaufgaben",
+    "params": {
+      "mode": "zweischritt"
+    },
+    "title": "Zwei Rechenschritte"
+  },
+  {
+    "id": "k3.rechnen.daten.balken",
+    "grade": 3,
+    "topic": "rechnen",
+    "category": "rechnen.sachaufgaben",
+    "unit": "k3.rechnen.daten",
+    "exercise": "rechnen.daten",
+    "params": {
+      "mode": "zaehlen",
+      "display": "balken",
+      "faktor": 10
+    },
+    "title": "Diagramm ablesen"
+  },
+  {
+    "id": "k3.rechnen.daten.unterschied",
+    "grade": 3,
+    "topic": "rechnen",
+    "category": "rechnen.sachaufgaben",
+    "unit": "k3.rechnen.daten",
+    "exercise": "rechnen.daten",
+    "params": {
+      "mode": "unterschied",
+      "display": "balken",
+      "faktor": 10
+    },
+    "title": "Wie viel mehr?"
+  },
+  {
+    "id": "k3.rechnen.daten.tabelle",
+    "grade": 3,
+    "topic": "rechnen",
+    "category": "rechnen.sachaufgaben",
+    "unit": "k3.rechnen.daten",
+    "exercise": "rechnen.daten",
+    "params": {
+      "mode": "unterschied",
+      "display": "tabelle",
+      "faktor": 10
+    },
+    "title": "Tabelle lesen"
+  },
+  {
+    "id": "k3.sache.wald.erkennen",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.wald",
+    "unit": "k3.sache.wald",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "wald"
+    },
+    "title": "Lebensraum Wald: Was ist das?"
+  },
+  {
+    "id": "k3.sache.wald.sortieren",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.wald",
+    "unit": "k3.sache.wald",
+    "exercise": "sache.sortieren",
+    "params": {
+      "thema": "wald"
+    },
+    "title": "Lebensraum Wald: Sortieren"
+  },
+  {
+    "id": "k3.sache.wald.stimmt-das",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.wald",
+    "unit": "k3.sache.wald",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "wald"
+    },
+    "title": "Lebensraum Wald: Stimmt das?"
+  },
+  {
+    "id": "k3.sache.wald.reihenfolge",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.wald",
+    "unit": "k3.sache.wald",
+    "exercise": "lesen.reihenfolge",
+    "params": {
+      "ids": ["kette-wald", "laubbaum-jahr"]
+    },
+    "title": "Lebensraum Wald: Was kommt zuerst?",
+    "weight": 0.5
+  },
+  {
+    "id": "k3.sache.entwicklung.paare",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.entwicklung",
+    "unit": "k3.sache.entwicklung",
+    "exercise": "sache.paare",
+    "params": {
+      "thema": "entwicklung"
+    },
+    "title": "Wie Tiere groß werden: Was passt?"
+  },
+  {
+    "id": "k3.sache.entwicklung.stimmt-das",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.entwicklung",
+    "unit": "k3.sache.entwicklung",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "entwicklung"
+    },
+    "title": "Wie Tiere groß werden: Stimmt das?"
+  },
+  {
+    "id": "k3.sache.entwicklung.reihenfolge",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.entwicklung",
+    "unit": "k3.sache.entwicklung",
+    "exercise": "lesen.reihenfolge",
+    "params": {
+      "ids": ["frosch", "marienkaefer", "schmetterling-kurz"]
+    },
+    "title": "Wie Tiere groß werden: Was kommt zuerst?",
+    "weight": 0.5
+  },
+  {
+    "id": "k3.sache.wolf-hund.sortieren",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.wolf-hund",
+    "unit": "k3.sache.wolf-hund",
+    "exercise": "sache.sortieren",
+    "params": {
+      "thema": "wolf-hund"
+    },
+    "title": "Wolf und Hund: Sortieren"
+  },
+  {
+    "id": "k3.sache.wolf-hund.stimmt-das",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.wolf-hund",
+    "unit": "k3.sache.wolf-hund",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "wolf-hund"
+    },
+    "title": "Wolf und Hund: Stimmt das?"
+  },
+  {
+    "id": "k3.sache.essen.sortieren",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.essen",
+    "unit": "k3.sache.essen",
+    "exercise": "sache.sortieren",
+    "params": {
+      "thema": "essen"
+    },
+    "title": "Woher kommt unser Essen?: Sortieren"
+  },
+  {
+    "id": "k3.sache.essen.paare",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.essen",
+    "unit": "k3.sache.essen",
+    "exercise": "sache.paare",
+    "params": {
+      "thema": "essen"
+    },
+    "title": "Woher kommt unser Essen?: Was passt?"
+  },
+  {
+    "id": "k3.sache.essen.stimmt-das",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.essen",
+    "unit": "k3.sache.essen",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "essen"
+    },
+    "title": "Woher kommt unser Essen?: Stimmt das?"
+  },
+  {
+    "id": "k3.sache.wasser.erkennen",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.wasser",
+    "unit": "k3.sache.wasser",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "wasser"
+    },
+    "title": "Wasser: Was ist das?"
+  },
+  {
+    "id": "k3.sache.wasser.sortieren",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.wasser",
+    "unit": "k3.sache.wasser",
+    "exercise": "sache.sortieren",
+    "params": {
+      "thema": "wasser"
+    },
+    "title": "Wasser: Sortieren"
+  },
+  {
+    "id": "k3.sache.wasser.stimmt-das",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.wasser",
+    "unit": "k3.sache.wasser",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "wasser"
+    },
+    "title": "Wasser: Stimmt das?"
+  },
+  {
+    "id": "k3.sache.wasser.reihenfolge",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.wasser",
+    "unit": "k3.sache.wasser",
+    "exercise": "lesen.reihenfolge",
+    "params": {
+      "ids": ["wasserkreislauf", "schmelzen"]
+    },
+    "title": "Wasser: Was kommt zuerst?",
+    "weight": 0.5
+  },
+  {
+    "id": "k3.sache.feuer.erkennen",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.feuer",
+    "unit": "k3.sache.feuer",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "feuer"
+    },
+    "title": "Feuer: Was ist das?"
+  },
+  {
+    "id": "k3.sache.feuer.stimmt-das",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.feuer",
+    "unit": "k3.sache.feuer",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "feuer"
+    },
+    "title": "Feuer: Stimmt das?"
+  },
+  {
+    "id": "k3.sache.feuer.reihenfolge",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.feuer",
+    "unit": "k3.sache.feuer",
+    "exercise": "lesen.reihenfolge",
+    "params": {
+      "ids": ["notruf"]
+    },
+    "title": "Feuer: Was kommt zuerst?",
+    "weight": 0.5
+  },
+  {
+    "id": "k3.sache.auge.stimmt-das",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.auge",
+    "unit": "k3.sache.auge",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "auge"
+    },
+    "title": "Das Auge: Stimmt das?"
+  },
+  {
+    "id": "k3.sache.zeit.stimmt-das",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.zeit",
+    "unit": "k3.sache.zeit",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "zeit"
+    },
+    "title": "Zeit und Zeitleiste: Stimmt das?"
+  },
+  {
+    "id": "k3.sache.zeit.reihenfolge",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.zeit",
+    "unit": "k3.sache.zeit",
+    "exercise": "lesen.reihenfolge",
+    "params": {
+      "ids": ["zeitleiste"]
+    },
+    "title": "Zeit und Zeitleiste: Was kommt zuerst?",
+    "weight": 0.5
+  },
+  {
+    "id": "k3.formen.ornamente.einfach",
+    "grade": 3,
+    "topic": "formen",
+    "category": "formen.symmetrie",
+    "unit": "k3.formen.ornamente",
+    "exercise": "formen.ornament",
+    "params": {
+      "regeln": ["schieben", "spiegeln", "drehen"]
+    },
+    "title": "Verschieben, spiegeln, drehen"
+  },
+  {
+    "id": "k3.formen.ornamente.schwer",
+    "grade": 3,
+    "topic": "formen",
+    "category": "formen.symmetrie",
+    "unit": "k3.formen.ornamente",
+    "exercise": "formen.ornament",
+    "params": {
+      "regeln": ["kippen", "vier"]
+    },
+    "title": "Geklappt und vier Lagen",
+    "weight": 0.5
+  },
+  {
+    "id": "k3.sache.auge.teile",
+    "grade": 3,
+    "topic": "sache",
+    "category": "sache.auge",
+    "unit": "k3.sache.auge",
+    "exercise": "sache.suchbild",
+    "params": {
+      "thema": "auge"
+    },
+    "title": "Das Auge: Teile finden"
+  },
+  {
+    "id": "k4.rechnen.million.tafel",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.million",
+    "unit": "k4.rechnen.million",
+    "exercise": "rechnen.million",
+    "params": {
+      "mode": "tafel"
+    },
+    "title": "Stellenwerttafel lesen"
+  },
+  {
+    "id": "k4.rechnen.million.hoeren",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.million",
+    "unit": "k4.rechnen.million",
+    "exercise": "rechnen.million",
+    "params": {
+      "mode": "hoeren"
+    },
+    "title": "Zahlen hören"
+  },
+  {
+    "id": "k4.rechnen.million.stelle",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.million",
+    "unit": "k4.rechnen.million",
+    "exercise": "rechnen.million",
+    "params": {
+      "mode": "stelle"
+    },
+    "title": "Welche Ziffer steht wo?"
+  },
+  {
+    "id": "k4.rechnen.strahl.strahl",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.million",
+    "unit": "k4.rechnen.strahl",
+    "exercise": "rechnen.million",
+    "params": {
+      "mode": "strahl"
+    },
+    "title": "Zahlenstrahl"
+  },
+  {
+    "id": "k4.rechnen.strahl.runden",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.million",
+    "unit": "k4.rechnen.strahl",
+    "exercise": "rechnen.million",
+    "params": {
+      "mode": "runden"
+    },
+    "title": "Runden"
+  },
+  {
+    "id": "k4.rechnen.ordnen.ordnen",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.million",
+    "unit": "k4.rechnen.ordnen",
+    "exercise": "rechnen.million",
+    "params": {
+      "mode": "ordnen"
+    },
+    "title": "Welche Zahl ist am größten?"
+  },
+  {
+    "id": "k4.rechnen.kopfrechnen.analog",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.kopf",
+    "unit": "k4.rechnen.kopfrechnen",
+    "exercise": "rechnen.paeckchen",
+    "params": {
+      "max": 1000000,
+      "mode": "strategie"
+    },
+    "title": "3 + 4 → 3000 + 4000"
+  },
+  {
+    "id": "k4.rechnen.kopfrechnen.einmaleins",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.kopf",
+    "unit": "k4.rechnen.kopfrechnen",
+    "exercise": "rechnen.einmaleins",
+    "params": {
+      "mode": "rechnen",
+      "reihen": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "geteilt": true
+    },
+    "title": "Einmaleins wiederholen",
+    "weight": 0.5
+  },
+  {
+    "id": "k4.rechnen.ueberschlag.ungefaehr",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.kopf",
+    "unit": "k4.rechnen.ueberschlag",
+    "exercise": "rechnen.ueberschlag",
+    "params": {
+      "mode": "ungefaehr",
+      "tausend": true
+    },
+    "title": "Ungefähr wie viel?"
+  },
+  {
+    "id": "k4.rechnen.ueberschlag.pruefen",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.kopf",
+    "unit": "k4.rechnen.ueberschlag",
+    "exercise": "rechnen.ueberschlag",
+    "params": {
+      "mode": "pruefen",
+      "tausend": true
+    },
+    "title": "Kann das stimmen?"
+  },
+  {
+    "id": "k4.rechnen.schriftlich-plusminus.plus",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.schriftlich",
+    "unit": "k4.rechnen.schriftlich-plusminus",
+    "exercise": "rechnen.schriftlich",
+    "params": {
+      "op": "+",
+      "gross": true
+    },
+    "title": "Schriftlich plus"
+  },
+  {
+    "id": "k4.rechnen.schriftlich-plusminus.minus",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.schriftlich",
+    "unit": "k4.rechnen.schriftlich-plusminus",
+    "exercise": "rechnen.schriftlich",
+    "params": {
+      "op": "-",
+      "verfahren": "abziehen-entbuendeln",
+      "gross": true
+    },
+    "title": "Schriftlich minus"
+  },
+  {
+    "id": "k4.rechnen.rechenart.wahl",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.kopf",
+    "unit": "k4.rechnen.rechenart",
+    "exercise": "rechnen.rechenart",
+    "params": {},
+    "title": "Im Kopf oder schriftlich?"
+  },
+  {
+    "id": "k4.rechnen.mal1.mal1",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.schriftlich",
+    "unit": "k4.rechnen.mal1",
+    "exercise": "rechnen.schriftlich-malgeteilt",
+    "params": {
+      "art": "mal1"
+    },
+    "title": "3487 · 6"
+  },
+  {
+    "id": "k4.rechnen.mal2.mal2",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.schriftlich",
+    "unit": "k4.rechnen.mal2",
+    "exercise": "rechnen.schriftlich-malgeteilt",
+    "params": {
+      "art": "mal2"
+    },
+    "title": "256 · 37"
+  },
+  {
+    "id": "k4.rechnen.geteilt.geteilt",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.schriftlich",
+    "unit": "k4.rechnen.geteilt",
+    "exercise": "rechnen.schriftlich-malgeteilt",
+    "params": {
+      "art": "geteilt"
+    },
+    "title": "9156 : 7"
+  },
+  {
+    "id": "k4.schreiben.flexion.fall",
+    "grade": 4,
+    "topic": "schreiben",
+    "category": "schreiben.satz",
+    "unit": "k4.schreiben.flexion",
+    "exercise": "sprache.luecken",
+    "params": {
+      "art": "fall"
+    },
+    "title": "dem oder den?"
+  },
+  {
+    "id": "k4.schreiben.flexion.diktat",
+    "grade": 4,
+    "topic": "schreiben",
+    "category": "schreiben.satz",
+    "unit": "k4.schreiben.flexion",
+    "exercise": "schreiben.diktat",
+    "params": {
+      "source": "saetze"
+    },
+    "title": "Satz-Diktat",
+    "weight": 0.5
+  },
+  {
+    "id": "k4.schreiben.praeteritum.formen",
+    "grade": 4,
+    "topic": "schreiben",
+    "category": "schreiben.satz",
+    "unit": "k4.schreiben.praeteritum",
+    "exercise": "sprache.wortformen",
+    "params": {
+      "mode": "praeteritum"
+    },
+    "title": "Wie heißt es in der Vergangenheit?"
+  },
+  {
+    "id": "k4.schreiben.praeteritum.schreibung",
+    "grade": 4,
+    "topic": "schreiben",
+    "category": "schreiben.satz",
+    "unit": "k4.schreiben.praeteritum",
+    "exercise": "schreiben.schreibung",
+    "params": {
+      "wordGrade": 4,
+      "phenomena": ["praeteritum"]
+    },
+    "title": "Wie schreibt man das?"
+  },
+  {
+    "id": "k4.schreiben.ableiten.ableiten",
+    "grade": 4,
+    "topic": "schreiben",
+    "category": "schreiben.stamm",
+    "unit": "k4.schreiben.ableiten",
+    "exercise": "schreiben.ableiten",
+    "params": {
+      "wordGrade": 4,
+      "phenomena": ["kombi", "umlaut", "verhaertung"]
+    },
+    "title": "Ableiten"
+  },
+  {
+    "id": "k4.schreiben.ableiten.schreibung",
+    "grade": 4,
+    "topic": "schreiben",
+    "category": "schreiben.stamm",
+    "unit": "k4.schreiben.ableiten",
+    "exercise": "schreiben.schreibung",
+    "params": {
+      "wordGrade": 4,
+      "phenomena": ["kombi", "umlaut", "verhaertung"]
+    },
+    "title": "Wie schreibt man das?"
+  },
+  {
+    "id": "k4.schreiben.wortstamm.wortfamilie",
+    "grade": 4,
+    "topic": "schreiben",
+    "category": "schreiben.stamm",
+    "unit": "k4.schreiben.wortstamm",
+    "exercise": "sprache.wortfamilie",
+    "params": {},
+    "title": "Was gehört zur Wortfamilie?"
+  },
+  {
+    "id": "k4.schreiben.wortstamm.zusammen",
+    "grade": 4,
+    "topic": "schreiben",
+    "category": "schreiben.stamm",
+    "unit": "k4.schreiben.wortstamm",
+    "exercise": "sprache.artikel-zusammen",
+    "params": {},
+    "title": "Zusammengesetzte Wörter",
+    "weight": 0.5
+  },
+  {
+    "id": "k4.schreiben.gross.gross",
+    "grade": 4,
+    "topic": "schreiben",
+    "category": "schreiben.stamm",
+    "unit": "k4.schreiben.gross",
+    "exercise": "sprache.luecken",
+    "params": {
+      "art": "gross"
+    },
+    "title": "Groß oder klein?"
+  },
+  {
+    "id": "k4.schreiben.gross.nachsilben",
+    "grade": 4,
+    "topic": "schreiben",
+    "category": "schreiben.stamm",
+    "unit": "k4.schreiben.gross",
+    "exercise": "sprache.nachsilben",
+    "params": {},
+    "title": "-ung, -heit, -keit, -ig, -lich",
+    "weight": 0.5
+  },
+  {
+    "id": "k4.schreiben.merkwoerter.schreibung",
+    "grade": 4,
+    "topic": "schreiben",
+    "category": "schreiben.merk",
+    "unit": "k4.schreiben.merkwoerter",
+    "exercise": "schreiben.schreibung",
+    "params": {
+      "wordGrade": 4,
+      "phenomena": ["ss", "v", "ks", "dt", "h", "doppelvokal", "ae", "istattie", "zz"]
+    },
+    "title": "Wie schreibt man das?"
+  },
+  {
+    "id": "k4.schreiben.merkwoerter.tastatur",
+    "grade": 4,
+    "topic": "schreiben",
+    "category": "schreiben.merk",
+    "unit": "k4.schreiben.merkwoerter",
+    "exercise": "schreiben.abc-tastatur",
+    "params": {
+      "wordGrade": 4,
+      "phenomena": ["ss", "v", "ks", "dt", "doppelvokal", "istattie"]
+    },
+    "title": "Schreib das Wort"
+  },
+  {
+    "id": "k4.schreiben.diktat.saetze",
+    "grade": 4,
+    "topic": "schreiben",
+    "category": "schreiben.merk",
+    "unit": "k4.schreiben.diktat",
+    "exercise": "schreiben.diktat",
+    "params": {
+      "source": "saetze"
+    },
+    "title": "Satz-Diktat"
+  },
+  {
+    "id": "k4.schreiben.diktat.haeufig",
+    "grade": 4,
+    "topic": "schreiben",
+    "category": "schreiben.merk",
+    "unit": "k4.schreiben.diktat",
+    "exercise": "schreiben.diktat",
+    "params": {
+      "source": "haeufig",
+      "wordGrade": 4
+    },
+    "title": "Häufige Wörter"
+  },
+  {
+    "id": "k4.schreiben.diktat.lernwoerter",
+    "grade": 4,
+    "topic": "schreiben",
+    "category": "schreiben.merk",
+    "unit": "k4.schreiben.diktat",
+    "exercise": "schreiben.diktat",
+    "params": {
+      "source": "lernwoerter"
+    },
+    "title": "Lernwörter"
+  },
+  {
+    "id": "k4.sprache.pronomen.pronomen",
+    "grade": 4,
+    "topic": "sprache",
+    "category": "sprache.woerter4",
+    "unit": "k4.sprache.pronomen",
+    "exercise": "sprache.luecken",
+    "params": {
+      "art": "pronomen"
+    },
+    "title": "Welches Fürwort passt?"
+  },
+  {
+    "id": "k4.sprache.pronomen.wortart",
+    "grade": 4,
+    "topic": "sprache",
+    "category": "sprache.woerter4",
+    "unit": "k4.sprache.pronomen",
+    "exercise": "sprache.wortart",
+    "params": {
+      "mode": "wortart4"
+    },
+    "title": "Wortarten wiederholen",
+    "weight": 0.5
+  },
+  {
+    "id": "k4.sprache.zeitformen.erkennen",
+    "grade": 4,
+    "topic": "sprache",
+    "category": "sprache.woerter4",
+    "unit": "k4.sprache.zeitformen",
+    "exercise": "sprache.luecken",
+    "params": {
+      "art": "zeit-erkennen"
+    },
+    "title": "Welche Zeitform?"
+  },
+  {
+    "id": "k4.sprache.zeitformen.einsetzen",
+    "grade": 4,
+    "topic": "sprache",
+    "category": "sprache.woerter4",
+    "unit": "k4.sprache.zeitformen",
+    "exercise": "sprache.luecken",
+    "params": {
+      "art": "zeitform"
+    },
+    "title": "Welche Form passt?"
+  },
+  {
+    "id": "k4.sprache.zeitformen.perfekt",
+    "grade": 4,
+    "topic": "sprache",
+    "category": "sprache.woerter4",
+    "unit": "k4.sprache.zeitformen",
+    "exercise": "sprache.wortformen",
+    "params": {
+      "mode": "perfekt"
+    },
+    "title": "Perfekt bilden",
+    "weight": 0.5
+  },
+  {
+    "id": "k4.sprache.satzglieder.frage",
+    "grade": 4,
+    "topic": "sprache",
+    "category": "sprache.satz4",
+    "unit": "k4.sprache.satzglieder",
+    "exercise": "sprache.satzglieder",
+    "params": {
+      "mode": "frage"
+    },
+    "title": "Wer? Wen? Wem? Wo? Wann?"
+  },
+  {
+    "id": "k4.sprache.satzglieder.umstellen",
+    "grade": 4,
+    "topic": "sprache",
+    "category": "sprache.satz4",
+    "unit": "k4.sprache.satzglieder",
+    "exercise": "sprache.satzglieder",
+    "params": {
+      "mode": "umstellen",
+      "klasse4": true
+    },
+    "title": "Umstellprobe"
+  },
+  {
+    "id": "k4.sprache.faelle.fall",
+    "grade": 4,
+    "topic": "sprache",
+    "category": "sprache.satz4",
+    "unit": "k4.sprache.faelle",
+    "exercise": "sprache.luecken",
+    "params": {
+      "art": "fall"
+    },
+    "title": "Welche Form passt?"
+  },
+  {
+    "id": "k4.sprache.rede.rede",
+    "grade": 4,
+    "topic": "sprache",
+    "category": "sprache.texte4",
+    "unit": "k4.sprache.rede",
+    "exercise": "sprache.luecken",
+    "params": {
+      "art": "rede"
+    },
+    "title": "Welcher Satz ist richtig?"
+  },
+  {
+    "id": "k4.sprache.bausteine.bausteine",
+    "grade": 4,
+    "topic": "sprache",
+    "category": "sprache.woerter4",
+    "unit": "k4.sprache.bausteine",
+    "exercise": "sprache.luecken",
+    "params": {
+      "art": "bausteine"
+    },
+    "title": "Welches Wort entsteht?"
+  },
+  {
+    "id": "k4.sprache.textarten.textart",
+    "grade": 4,
+    "topic": "sprache",
+    "category": "sprache.texte4",
+    "unit": "k4.sprache.textarten",
+    "exercise": "sprache.luecken",
+    "params": {
+      "art": "textart"
+    },
+    "title": "Welche Textart?"
+  },
+  {
+    "id": "k4.lesen.geschichten.fragen",
+    "grade": 4,
+    "topic": "lesen",
+    "category": "lesen.geschichten4",
+    "unit": "k4.lesen.geschichten",
+    "exercise": "lesen.text-fragen",
+    "params": {
+      "kind": "lesen",
+      "textarten": ["Geschichte", "Märchen", "Fabel", "Gedicht"],
+      "fragen": "inhalt"
+    },
+    "title": "Fragen zur Geschichte"
+  },
+  {
+    "id": "k4.lesen.geschichten.textart",
+    "grade": 4,
+    "topic": "lesen",
+    "category": "lesen.geschichten4",
+    "unit": "k4.lesen.geschichten",
+    "exercise": "lesen.text-fragen",
+    "params": {
+      "kind": "lesen",
+      "fragen": "textart"
+    },
+    "title": "Was für ein Text ist das?",
+    "weight": 0.4
+  },
+  {
+    "id": "k4.lesen.sachtexte.fragen",
+    "grade": 4,
+    "topic": "lesen",
+    "category": "lesen.sachtexte4",
+    "unit": "k4.lesen.sachtexte",
+    "exercise": "lesen.text-fragen",
+    "params": {
+      "kind": "lesen",
+      "textarten": ["Sachtext", "Anleitung"],
+      "fragen": "inhalt"
+    },
+    "title": "Fragen zum Sachtext"
+  },
+  {
+    "id": "k4.lesen.sachtexte.belegen",
+    "grade": 4,
+    "topic": "lesen",
+    "category": "lesen.sachtexte4",
+    "unit": "k4.lesen.sachtexte",
+    "exercise": "lesen.textstelle",
+    "params": {},
+    "title": "Wo steht das?",
+    "weight": 0.6
+  },
+  {
+    "id": "k4.lesen.tabellen.fragen",
+    "grade": 4,
+    "topic": "lesen",
+    "category": "lesen.sachtexte4",
+    "unit": "k4.lesen.tabellen",
+    "exercise": "lesen.text-fragen",
+    "params": {
+      "kind": "lesen",
+      "textarten": ["Fahrplan", "Preisliste"],
+      "fragen": "inhalt"
+    },
+    "title": "Fahrplan und Preisliste lesen"
+  },
+  {
+    "id": "k4.lesen.redewendungen.redewendung",
+    "grade": 4,
+    "topic": "lesen",
+    "category": "lesen.geschichten4",
+    "unit": "k4.lesen.redewendungen",
+    "exercise": "lesen.redewendung",
+    "params": {
+      "art": "redewendung"
+    },
+    "title": "Was bedeutet das?"
+  },
+  {
+    "id": "k4.lesen.redewendungen.sprichwort",
+    "grade": 4,
+    "topic": "lesen",
+    "category": "lesen.geschichten4",
+    "unit": "k4.lesen.redewendungen",
+    "exercise": "lesen.redewendung",
+    "params": {
+      "art": "sprichwort"
+    },
+    "title": "Sprichwörter"
+  },
+  {
+    "id": "k4.lesen.nachschlagen.zweiter",
+    "grade": 4,
+    "topic": "lesen",
+    "category": "lesen.sachtexte4",
+    "unit": "k4.lesen.nachschlagen",
+    "exercise": "schreiben.abc",
+    "params": {
+      "mode": "zweiter",
+      "wordGrade": 4
+    },
+    "title": "Was steht weiter vorn?"
+  },
+  {
+    "id": "k4.lesen.nachschlagen.grundform",
+    "grade": 4,
+    "topic": "lesen",
+    "category": "lesen.sachtexte4",
+    "unit": "k4.lesen.nachschlagen",
+    "exercise": "schreiben.abc",
+    "params": {
+      "mode": "grundform",
+      "wordGrade": 4
+    },
+    "title": "Grundform suchen"
+  },
+  {
+    "id": "k4.lesen.meldungen.meldung",
+    "grade": 4,
+    "topic": "lesen",
+    "category": "lesen.sachtexte4",
+    "unit": "k4.lesen.meldungen",
+    "exercise": "lesen.text-fragen",
+    "params": {
+      "kind": "lesen",
+      "textarten": ["Meldung"],
+      "fragen": "inhalt"
+    },
+    "title": "Kindernachrichten"
+  },
+  {
+    "id": "k4.rechnen.teiler.teiler",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.million",
+    "unit": "k4.rechnen.teiler",
+    "exercise": "rechnen.teiler",
+    "params": {
+      "mode": "teiler"
+    },
+    "title": "Teiler finden"
+  },
+  {
+    "id": "k4.rechnen.teiler.vielfache",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.million",
+    "unit": "k4.rechnen.teiler",
+    "exercise": "rechnen.teiler",
+    "params": {
+      "mode": "vielfache"
+    },
+    "title": "Vielfache"
+  },
+  {
+    "id": "k4.rechnen.teiler.folge",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.million",
+    "unit": "k4.rechnen.teiler",
+    "exercise": "rechnen.teiler",
+    "params": {
+      "mode": "folge"
+    },
+    "title": "Zahlenfolgen"
+  },
+  {
+    "id": "k4.rechnen.teiler.anna",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.million",
+    "unit": "k4.rechnen.teiler",
+    "exercise": "rechnen.teiler",
+    "params": {
+      "mode": "anna"
+    },
+    "title": "ANNA-Zahlen",
+    "weight": 0.4
+  },
+  {
+    "id": "k4.rechnen.sachaufgaben.mehrschritt",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.sachaufgaben",
+    "unit": "k4.rechnen.sachaufgaben",
+    "exercise": "rechnen.sachaufgaben",
+    "params": {
+      "mode": "mehrschritt"
+    },
+    "title": "Welche Rechnung passt?"
+  },
+  {
+    "id": "k4.rechnen.daten.balken",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.sachaufgaben",
+    "unit": "k4.rechnen.daten",
+    "exercise": "rechnen.daten",
+    "params": {
+      "mode": "zaehlen",
+      "display": "balken",
+      "faktor": 100
+    },
+    "title": "Diagramm ablesen"
+  },
+  {
+    "id": "k4.rechnen.daten.unterschied",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.sachaufgaben",
+    "unit": "k4.rechnen.daten",
+    "exercise": "rechnen.daten",
+    "params": {
+      "mode": "unterschied",
+      "display": "tabelle",
+      "faktor": 100
+    },
+    "title": "Wie viel mehr?"
+  },
+  {
+    "id": "k4.rechnen.daten.zufall",
+    "grade": 4,
+    "topic": "rechnen",
+    "category": "rechnen.sachaufgaben",
+    "unit": "k4.rechnen.daten",
+    "exercise": "rechnen.zufall",
+    "params": {
+      "mode": "chance"
+    },
+    "title": "Wahrscheinlich oder unmöglich?",
+    "weight": 0.5
+  },
+  {
+    "id": "k4.messen.umwandeln.gemischt",
+    "grade": 4,
+    "topic": "messen",
+    "category": "messen.umwandeln",
+    "unit": "k4.messen.umwandeln",
+    "exercise": "messen.umrechnen",
+    "params": {
+      "art": "gemischt"
+    },
+    "title": "Umwandeln"
+  },
+  {
+    "id": "k4.messen.umwandeln.wiederholen",
+    "grade": 4,
+    "topic": "messen",
+    "category": "messen.umwandeln",
+    "unit": "k4.messen.umwandeln",
+    "exercise": "messen.umrechnen",
+    "params": {
+      "art": "laenge"
+    },
+    "title": "Längen wiederholen",
+    "weight": 0.4
+  },
+  {
+    "id": "k4.messen.vergleichen.vergleich",
+    "grade": 4,
+    "topic": "messen",
+    "category": "messen.umwandeln",
+    "unit": "k4.messen.vergleichen",
+    "exercise": "messen.umrechnen",
+    "params": {
+      "art": "vergleich"
+    },
+    "title": "Was ist mehr?"
+  },
+  {
+    "id": "k4.messen.vergleichen.schaetzen",
+    "grade": 4,
+    "topic": "messen",
+    "category": "messen.umwandeln",
+    "unit": "k4.messen.vergleichen",
+    "exercise": "messen.schaetzen",
+    "params": {
+      "art": "gewicht"
+    },
+    "title": "Schätzen",
+    "weight": 0.4
+  },
+  {
+    "id": "k4.messen.preis.preis",
+    "grade": 4,
+    "topic": "messen",
+    "category": "messen.sachrechnen",
+    "unit": "k4.messen.preis",
+    "exercise": "messen.umrechnen",
+    "params": {
+      "art": "preis"
+    },
+    "title": "Doppelte Menge, doppelter Preis"
+  },
+  {
+    "id": "k4.messen.genau.genau",
+    "grade": 4,
+    "topic": "messen",
+    "category": "messen.sachrechnen",
+    "unit": "k4.messen.genau",
+    "exercise": "messen.umrechnen",
+    "params": {
+      "art": "genau"
+    },
+    "title": "Reicht das Geld?"
+  },
+  {
+    "id": "k4.uhr.zeitspannen.zeit4",
+    "grade": 4,
+    "topic": "uhr",
+    "category": "uhr.zeit",
+    "unit": "k4.uhr.zeitspannen",
+    "exercise": "messen.umrechnen",
+    "params": {
+      "art": "zeit4"
+    },
+    "title": "Wie lange dauert es?"
+  },
+  {
+    "id": "k4.uhr.zeitspannen.minuten",
+    "grade": 4,
+    "topic": "uhr",
+    "category": "uhr.zeit",
+    "unit": "k4.uhr.zeitspannen",
+    "exercise": "uhr.zeitspanne",
+    "params": {
+      "mode": "dauer",
+      "minuten": true
+    },
+    "title": "Zeitspannen wiederholen",
+    "weight": 0.5
+  },
+  {
+    "id": "k4.uhr.fahrplan.fahrplan",
+    "grade": 4,
+    "topic": "uhr",
+    "category": "uhr.zeit",
+    "unit": "k4.uhr.fahrplan",
+    "exercise": "lesen.text-fragen",
+    "params": {
+      "kind": "lesen",
+      "textarten": ["Fahrplan"],
+      "fragen": "inhalt"
+    },
+    "title": "Fahrplan lesen"
+  },
+  {
+    "id": "k4.uhr.fahrplan.spaeter",
+    "grade": 4,
+    "topic": "uhr",
+    "category": "uhr.zeit",
+    "unit": "k4.uhr.fahrplan",
+    "exercise": "uhr.zeitspanne",
+    "params": {
+      "mode": "spaeter",
+      "minuten": true
+    },
+    "title": "Wann kommt der Bus an?"
+  },
+  {
+    "id": "k4.formen.massstab.gross",
+    "grade": 4,
+    "topic": "formen",
+    "category": "formen.plaene",
+    "unit": "k4.formen.massstab",
+    "exercise": "formen.massstab",
+    "params": {
+      "mode": "vergroessern"
+    },
+    "title": "Doppelt so groß (2 : 1)"
+  },
+  {
+    "id": "k4.formen.massstab.klein",
+    "grade": 4,
+    "topic": "formen",
+    "category": "formen.plaene",
+    "unit": "k4.formen.massstab",
+    "exercise": "formen.massstab",
+    "params": {
+      "mode": "verkleinern"
+    },
+    "title": "Halb so groß (1 : 2)"
+  },
+  {
+    "id": "k4.formen.plaene.plan",
+    "grade": 4,
+    "topic": "formen",
+    "category": "formen.plaene",
+    "unit": "k4.formen.plaene",
+    "exercise": "formen.massstab",
+    "params": {
+      "mode": "plan"
+    },
+    "title": "Wie weit ist es wirklich?"
+  },
+  {
+    "id": "k4.formen.plaene.lage",
+    "grade": 4,
+    "topic": "formen",
+    "category": "formen.plaene",
+    "unit": "k4.formen.plaene",
+    "exercise": "formen.pfeilweg",
+    "params": {},
+    "title": "Wege beschreiben",
+    "weight": 0.4
+  },
+  {
+    "id": "k4.formen.kippen.einmal",
+    "grade": 4,
+    "topic": "formen",
+    "category": "formen.kippen",
+    "unit": "k4.formen.kippen",
+    "exercise": "formen.kippen",
+    "params": {},
+    "title": "Einmal kippen"
+  },
+  {
+    "id": "k4.formen.kippen.zweimal",
+    "grade": 4,
+    "topic": "formen",
+    "category": "formen.kippen",
+    "unit": "k4.formen.kippen",
+    "exercise": "formen.kippen",
+    "params": {
+      "zwei": true
+    },
+    "title": "Zweimal kippen"
+  },
+  {
+    "id": "k4.formen.kippen.gegenueber",
+    "grade": 4,
+    "topic": "formen",
+    "category": "formen.kippen",
+    "unit": "k4.formen.kippen",
+    "exercise": "formen.netz",
+    "params": {
+      "mode": "gegenueber"
+    },
+    "title": "Würfelnetze wiederholen",
+    "weight": 0.4
+  },
+  {
+    "id": "k4.formen.parkett.parkett",
+    "grade": 4,
+    "topic": "formen",
+    "category": "formen.kippen",
+    "unit": "k4.formen.parkett",
+    "exercise": "formen.parkett",
+    "params": {},
+    "title": "Ohne Lücken auslegen"
+  },
+  {
+    "id": "k4.formen.parkett.ornament",
+    "grade": 4,
+    "topic": "formen",
+    "category": "formen.kippen",
+    "unit": "k4.formen.parkett",
+    "exercise": "formen.ornament",
+    "params": {
+      "regeln": ["kippen", "vier"]
+    },
+    "title": "Bandornamente",
+    "weight": 0.5
+  },
+  {
+    "id": "k4.englisch.hobbies.hoeren",
+    "grade": 4,
+    "topic": "englisch",
+    "category": "englisch.freizeit",
+    "unit": "k4.englisch.hobbies",
+    "exercise": "englisch.hoeren",
+    "params": {
+      "themen": ["freizeit"]
+    },
+    "title": "Hobbies hören"
+  },
+  {
+    "id": "k4.englisch.hobbies.dialog",
+    "grade": 4,
+    "topic": "englisch",
+    "category": "englisch.freizeit",
+    "unit": "k4.englisch.hobbies",
+    "exercise": "englisch.dialog",
+    "params": {
+      "dialoge": ["d40", "d41", "d45"]
+    },
+    "title": "What do you like doing?"
+  },
+  {
+    "id": "k4.englisch.feste.hoeren",
+    "grade": 4,
+    "topic": "englisch",
+    "category": "englisch.freizeit",
+    "unit": "k4.englisch.feste",
+    "exercise": "englisch.hoeren",
+    "params": {
+      "themen": ["feste"]
+    },
+    "title": "Festivals hören"
+  },
+  {
+    "id": "k4.englisch.feste.lesen",
+    "grade": 4,
+    "topic": "englisch",
+    "category": "englisch.freizeit",
+    "unit": "k4.englisch.feste",
+    "exercise": "englisch.lesen",
+    "params": {
+      "themen": ["feste"],
+      "richtung": "wort-bild"
+    },
+    "title": "Festivals lesen"
+  },
+  {
+    "id": "k4.englisch.feste.dialog",
+    "grade": 4,
+    "topic": "englisch",
+    "category": "englisch.freizeit",
+    "unit": "k4.englisch.feste",
+    "exercise": "englisch.dialog",
+    "params": {
+      "dialoge": ["d46", "d47", "d51"]
+    },
+    "title": "Happy birthday!",
+    "weight": 0.5
+  },
+  {
+    "id": "k4.englisch.uhrzeit.uhr",
+    "grade": 4,
+    "topic": "englisch",
+    "category": "englisch.schule",
+    "unit": "k4.englisch.uhrzeit",
+    "exercise": "englisch.uhr",
+    "params": {},
+    "title": "What's the time?"
+  },
+  {
+    "id": "k4.englisch.uhrzeit.dialog",
+    "grade": 4,
+    "topic": "englisch",
+    "category": "englisch.schule",
+    "unit": "k4.englisch.uhrzeit",
+    "exercise": "englisch.dialog",
+    "params": {
+      "dialoge": ["d50"]
+    },
+    "title": "Nach der Uhrzeit fragen",
+    "weight": 0.3
+  },
+  {
+    "id": "k4.englisch.shopping.essen",
+    "grade": 4,
+    "topic": "englisch",
+    "category": "englisch.einkaufen",
+    "unit": "k4.englisch.shopping",
+    "exercise": "englisch.hoeren",
+    "params": {
+      "themen": ["essen"]
+    },
+    "title": "Food hören"
+  },
+  {
+    "id": "k4.englisch.shopping.kleidung",
+    "grade": 4,
+    "topic": "englisch",
+    "category": "englisch.einkaufen",
+    "unit": "k4.englisch.shopping",
+    "exercise": "englisch.hoeren",
+    "params": {
+      "themen": ["kleidung"]
+    },
+    "title": "Clothes hören"
+  },
+  {
+    "id": "k4.englisch.shopping.preis",
+    "grade": 4,
+    "topic": "englisch",
+    "category": "englisch.einkaufen",
+    "unit": "k4.englisch.shopping",
+    "exercise": "englisch.preis",
+    "params": {},
+    "title": "How much is it?"
+  },
+  {
+    "id": "k4.englisch.shopping.dialog",
+    "grade": 4,
+    "topic": "englisch",
+    "category": "englisch.einkaufen",
+    "unit": "k4.englisch.shopping",
+    "exercise": "englisch.dialog",
+    "params": {
+      "dialoge": ["d42", "d43", "d44", "d48", "d49"]
+    },
+    "title": "Im Laden"
+  },
+  {
+    "id": "k4.englisch.texte.text",
+    "grade": 4,
+    "topic": "englisch",
+    "category": "englisch.freizeit",
+    "unit": "k4.englisch.texte",
+    "exercise": "englisch.text",
+    "params": {},
+    "title": "Einladung, Steckbrief, Poster"
+  },
+  {
+    "id": "k4.englisch.texte.lesen",
+    "grade": 4,
+    "topic": "englisch",
+    "category": "englisch.freizeit",
+    "unit": "k4.englisch.texte",
+    "exercise": "englisch.lesen",
+    "params": {
+      "themen": ["freizeit", "feste", "essen", "kleidung"],
+      "richtung": "bild-wort"
+    },
+    "title": "Bild → Wort",
+    "weight": 0.5
+  },
+  {
+    "id": "k4.englisch.abschreiben.abschreiben",
+    "grade": 4,
+    "topic": "englisch",
+    "category": "englisch.einkaufen",
+    "unit": "k4.englisch.abschreiben",
+    "exercise": "englisch.abschreiben",
+    "params": {
+      "themen": ["essen", "kleidung", "feste", "farben", "tiere"]
+    },
+    "title": "Look – cover – write"
+  },
+  {
+    "id": "k4.sache.gewaesser.erkennen",
+    "grade": 4,
+    "topic": "sache",
+    "category": "sache.gewaesser",
+    "unit": "k4.sache.gewaesser",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "gewaesser"
+    },
+    "title": "Lebensraum Gewässer: Was ist das?"
+  },
+  {
+    "id": "k4.sache.gewaesser.stimmt-das",
+    "grade": 4,
+    "topic": "sache",
+    "category": "sache.gewaesser",
+    "unit": "k4.sache.gewaesser",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "gewaesser"
+    },
+    "title": "Lebensraum Gewässer: Stimmt das?"
+  },
+  {
+    "id": "k4.sache.gewaesser.reihenfolge",
+    "grade": 4,
+    "topic": "sache",
+    "category": "sache.gewaesser",
+    "unit": "k4.sache.gewaesser",
+    "exercise": "lesen.reihenfolge",
+    "params": {
+      "ids": ["kette-teich"]
+    },
+    "title": "Lebensraum Gewässer: Was kommt zuerst?",
+    "weight": 0.5
+  },
+  {
+    "id": "k4.sache.strom.sortieren",
+    "grade": 4,
+    "topic": "sache",
+    "category": "sache.strom",
+    "unit": "k4.sache.strom",
+    "exercise": "sache.sortieren",
+    "params": {
+      "thema": "strom"
+    },
+    "title": "Strom: Sortieren"
+  },
+  {
+    "id": "k4.sache.strom.stimmt-das",
+    "grade": 4,
+    "topic": "sache",
+    "category": "sache.strom",
+    "unit": "k4.sache.strom",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "strom"
+    },
+    "title": "Strom: Stimmt das?"
+  },
+  {
+    "id": "k4.sache.orientierung.erkennen",
+    "grade": 4,
+    "topic": "sache",
+    "category": "sache.orientierung",
+    "unit": "k4.sache.orientierung",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "orientierung"
+    },
+    "title": "Orientierung und Karten: Was ist das?"
+  },
+  {
+    "id": "k4.sache.orientierung.stimmt-das",
+    "grade": 4,
+    "topic": "sache",
+    "category": "sache.orientierung",
+    "unit": "k4.sache.orientierung",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "orientierung"
+    },
+    "title": "Orientierung und Karten: Stimmt das?"
+  },
+  {
+    "id": "k4.sache.bayern.sortieren",
+    "grade": 4,
+    "topic": "sache",
+    "category": "sache.bayern",
+    "unit": "k4.sache.bayern",
+    "exercise": "sache.sortieren",
+    "params": {
+      "thema": "bayern"
+    },
+    "title": "Bayern, Deutschland, Europa: Sortieren"
+  },
+  {
+    "id": "k4.sache.bayern.stimmt-das",
+    "grade": 4,
+    "topic": "sache",
+    "category": "sache.bayern",
+    "unit": "k4.sache.bayern",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "bayern"
+    },
+    "title": "Bayern, Deutschland, Europa: Stimmt das?"
+  },
+  {
+    "id": "k4.sache.bayern.reihenfolge",
+    "grade": 4,
+    "topic": "sache",
+    "category": "sache.bayern",
+    "unit": "k4.sache.bayern",
+    "exercise": "lesen.reihenfolge",
+    "params": {
+      "ids": ["gemeinde-gross"]
+    },
+    "title": "Bayern, Deutschland, Europa: Was kommt zuerst?",
+    "weight": 0.5
+  },
+  {
+    "id": "k4.sache.radfahren.erkennen",
+    "grade": 4,
+    "topic": "sache",
+    "category": "sache.radfahren",
+    "unit": "k4.sache.radfahren",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "radfahren"
+    },
+    "title": "Radfahren: Was ist das?"
+  },
+  {
+    "id": "k4.sache.radfahren.sortieren",
+    "grade": 4,
+    "topic": "sache",
+    "category": "sache.radfahren",
+    "unit": "k4.sache.radfahren",
+    "exercise": "sache.sortieren",
+    "params": {
+      "thema": "radfahren"
+    },
+    "title": "Radfahren: Sortieren"
+  },
+  {
+    "id": "k4.sache.radfahren.stimmt-das",
+    "grade": 4,
+    "topic": "sache",
+    "category": "sache.radfahren",
+    "unit": "k4.sache.radfahren",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "radfahren"
+    },
+    "title": "Radfahren: Stimmt das?"
+  },
+  {
+    "id": "k4.sache.gemeinde.stimmt-das",
+    "grade": 4,
+    "topic": "sache",
+    "category": "sache.gemeinde",
+    "unit": "k4.sache.gemeinde",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "gemeinde"
+    },
+    "title": "Gemeinde und Demokratie: Stimmt das?"
+  },
+  {
+    "id": "k4.sache.gemeinde.reihenfolge",
+    "grade": 4,
+    "topic": "sache",
+    "category": "sache.gemeinde",
+    "unit": "k4.sache.gemeinde",
+    "exercise": "lesen.reihenfolge",
+    "params": {
+      "ids": ["abstimmen"]
+    },
+    "title": "Gemeinde und Demokratie: Was kommt zuerst?",
+    "weight": 0.5
+  },
+  {
+    "id": "k4.sache.erste-hilfe.stimmt-das",
+    "grade": 4,
+    "topic": "sache",
+    "category": "sache.erste-hilfe",
+    "unit": "k4.sache.erste-hilfe",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "erste-hilfe"
+    },
+    "title": "Erste Hilfe und Notruf: Stimmt das?"
+  },
+  {
+    "id": "k4.sache.erste-hilfe.reihenfolge",
+    "grade": 4,
+    "topic": "sache",
+    "category": "sache.erste-hilfe",
+    "unit": "k4.sache.erste-hilfe",
+    "exercise": "lesen.reihenfolge",
+    "params": {
+      "ids": ["erste-hilfe", "notruf"]
+    },
+    "title": "Erste Hilfe und Notruf: Was kommt zuerst?",
+    "weight": 0.5
+  },
+  {
+    "id": "k4.sache.technik.erkennen",
+    "grade": 4,
+    "topic": "sache",
+    "category": "sache.technik",
+    "unit": "k4.sache.technik",
+    "exercise": "sache.hoeren-bild",
+    "params": {
+      "thema": "technik"
+    },
+    "title": "Technik: Hebel, Zahnrad, Brücke: Was ist das?"
+  },
+  {
+    "id": "k4.sache.technik.stimmt-das",
+    "grade": 4,
+    "topic": "sache",
+    "category": "sache.technik",
+    "unit": "k4.sache.technik",
+    "exercise": "sache.stimmt-das",
+    "params": {
+      "thema": "technik"
+    },
+    "title": "Technik: Hebel, Zahnrad, Brücke: Stimmt das?"
+  },
+  {
+    "id": "k4.sache.technik.reihenfolge",
+    "grade": 4,
+    "topic": "sache",
+    "category": "sache.technik",
+    "unit": "k4.sache.technik",
+    "exercise": "lesen.reihenfolge",
+    "params": {
+      "ids": ["werkzeug-maschine"]
+    },
+    "title": "Technik: Hebel, Zahnrad, Brücke: Was kommt zuerst?",
+    "weight": 0.5
+  },
+  {
+    "id": "k2.schreiben.schreibschrift.klein",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.abc",
+    "unit": "k2.schreiben.schreibschrift",
+    "exercise": "schreiben.nachspuren",
+    "params": {
+      "verbunden": "klein"
+    },
+    "title": "Kleine Buchstaben in Schreibschrift"
+  },
+  {
+    "id": "k2.schreiben.schreibschrift.gross",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.abc",
+    "unit": "k2.schreiben.schreibschrift",
+    "exercise": "schreiben.nachspuren",
+    "params": {
+      "verbunden": "gross"
+    },
+    "title": "Große Buchstaben",
+    "weight": 0.5
+  },
+  {
+    "id": "k2.schreiben.schreibschrift.verbindungen",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.abc",
+    "unit": "k2.schreiben.schreibschrift",
+    "exercise": "schreiben.nachspuren",
+    "params": {
+      "verbunden": "verbindungen"
+    },
+    "title": "Verbindungen: ei, ie, sch …"
+  },
+  {
+    "id": "k2.schreiben.schreibschrift.woerter",
+    "grade": 2,
+    "topic": "schreiben",
+    "category": "schreiben.abc",
+    "unit": "k2.schreiben.schreibschrift",
+    "exercise": "schreiben.nachspuren",
+    "params": {
+      "verbunden": "woerter"
+    },
+    "title": "Wörter in einem Zug"
+  },
+  {
+    "id": "k3.schreiben.schreibschrift.woerter",
+    "grade": 3,
+    "topic": "schreiben",
+    "category": "schreiben.schrift3",
+    "unit": "k3.schreiben.schreibschrift",
+    "exercise": "schreiben.nachspuren",
+    "params": {
+      "verbunden": "woerter"
+    },
+    "title": "Wörter in einem Zug"
+  },
+  {
+    "id": "k3.schreiben.schreibschrift.verbindungen",
+    "grade": 3,
+    "topic": "schreiben",
+    "category": "schreiben.schrift3",
+    "unit": "k3.schreiben.schreibschrift",
+    "exercise": "schreiben.nachspuren",
+    "params": {
+      "verbunden": "verbindungen"
+    },
+    "title": "Verbindungen",
+    "weight": 0.5
   }
 ]

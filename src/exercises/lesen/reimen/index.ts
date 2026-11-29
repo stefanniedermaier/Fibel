@@ -6,7 +6,6 @@
 import { groupBy } from '@/core/hoeren'
 import { shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import ListenPictureTask from '../hoeren/ListenPictureTask.vue'
 import {
   listenPool,
   mightRhyme,
@@ -18,6 +17,9 @@ import {
   type ListenPictureData,
 } from '../hoeren/shared'
 import { itemId, type LesenParams } from '../shared'
+import { lazy } from '../../lazy'
+
+const ListenPictureTask = lazy(() => import('../hoeren/ListenPictureTask.vue'))
 
 export const CHOICES = 3
 

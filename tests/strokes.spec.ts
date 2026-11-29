@@ -130,3 +130,18 @@ describe('Nachspuren', () => {
     expect(tracer.end()).toBe(true)
   })
 })
+
+describe('Schrift-Vorlagen beim Laden prüfen', () => {
+  it('lehnt fehlerhafte Buchstaben ab', async () => {
+    const { parseScript } = await import('@/core/strokes')
+    const glyph = { w: 50, strokes: [[{ l: [0, 0, 0, 100] }]] }
+    expect(parseScript({ id: 'x', name: 'X', glyphs: { a: glyph } }).glyphs.a).toEqual(glyph)
+    expect(() =>
+      parseScript({ id: 'x', name: 'X', glyphs: { a: { w: 50, strokes: [[{ l: [0, 0] }]] } } }),
+    ).toThrow('„a“')
+    expect(() =>
+      parseScript({ id: 'x', name: 'X', glyphs: { b: { w: 50, strokes: [[{ q: [0, 0] }]] } } }),
+    ).toThrow('„b“')
+    expect(() => parseScript({ id: 'x', glyphs: {} })).toThrow('fehlt')
+  })
+})

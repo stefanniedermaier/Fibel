@@ -83,6 +83,25 @@ function thirdPartyLicenses(): Plugin {
 
 export default defineConfig({
   base,
+  build: {
+    rolldownOptions: {
+      output: {
+        // Libraries and the content (word lists, catalog, texts per grade) in chunks of
+        // their own: they change less often than the code. Exercise components load lazily.
+        codeSplitting: {
+          groups: [
+            { name: 'vendor', test: /node_modules/ },
+            {
+              name: (id) => {
+                const data = /src[\\/]data[\\/](?:basis[\\/](klasse-\d)|([\w-]+))/.exec(id)
+                return data ? `inhalte-${data[1] ?? data[2]}` : null
+              },
+            },
+          ],
+        },
+      },
+    },
+  },
   define: {
     __APP_VERSION__: JSON.stringify(pkg.version),
     __BUILD_TIME__: JSON.stringify(buildTime),
@@ -136,7 +155,7 @@ export default defineConfig({
       reporter: ['text-summary', 'html', 'lcov'],
       // Ratchet: just below the current values. Raise them as tests are added –
       // never lower them to get a change through.
-      thresholds: { statements: 47, branches: 32, functions: 46, lines: 48 },
+      thresholds: { statements: 64, branches: 53, functions: 60, lines: 65 },
     },
     alias: {
       'virtual:pwa-register': fileURLToPath(

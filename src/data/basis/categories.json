@@ -1,0 +1,584 @@
+[
+  {
+    "id": "lesen.hoeren",
+    "topic": "lesen",
+    "title": "Hören",
+    "icon": "👂"
+  },
+  {
+    "id": "lesen.woerter",
+    "topic": "lesen",
+    "title": "Wörter lesen",
+    "icon": "🔤"
+  },
+  {
+    "id": "lesen.saetze",
+    "topic": "lesen",
+    "title": "Sätze und Texte",
+    "icon": "📄"
+  },
+  {
+    "id": "schreiben.buchstaben",
+    "topic": "schreiben",
+    "title": "Buchstaben",
+    "icon": "✍️"
+  },
+  {
+    "id": "schreiben.woerter",
+    "topic": "schreiben",
+    "title": "Wörter bauen",
+    "icon": "🧩"
+  },
+  {
+    "id": "schreiben.merkwoerter",
+    "topic": "schreiben",
+    "title": "Merkwörter",
+    "icon": "⭐"
+  },
+  {
+    "id": "schreiben.saetze",
+    "topic": "schreiben",
+    "title": "Sätze schreiben",
+    "icon": "✒️"
+  },
+  {
+    "id": "rechnen.zahlen",
+    "topic": "rechnen",
+    "title": "Zahlen",
+    "icon": "🔢"
+  },
+  {
+    "id": "rechnen.rechnen",
+    "topic": "rechnen",
+    "title": "Rechnen",
+    "icon": "➕"
+  },
+  {
+    "id": "rechnen.formen",
+    "topic": "rechnen",
+    "title": "Formen und Muster",
+    "icon": "🔷"
+  },
+  {
+    "id": "rechnen.groessen",
+    "topic": "rechnen",
+    "title": "Größen und Daten",
+    "icon": "💶"
+  },
+  {
+    "id": "uhr.uhrzeit",
+    "topic": "uhr",
+    "title": "Uhr lesen und stellen",
+    "icon": "🕒"
+  },
+  {
+    "id": "uhr.kalender",
+    "topic": "uhr",
+    "title": "Kalender",
+    "icon": "📅"
+  },
+  {
+    "id": "sache.verkehr",
+    "topic": "sache",
+    "title": "Sicher zu Fuß",
+    "icon": "🚦"
+  },
+  {
+    "id": "sache.obst-gemuese",
+    "topic": "sache",
+    "title": "Obst und Gemüse",
+    "icon": "🍎"
+  },
+  {
+    "id": "sache.sinne",
+    "topic": "sache",
+    "title": "Meine Sinne",
+    "icon": "👂"
+  },
+  {
+    "id": "sache.sichtbar",
+    "topic": "sache",
+    "title": "Gut sichtbar im Dunkeln",
+    "icon": "🔦"
+  },
+  {
+    "id": "sache.jahreszeiten",
+    "topic": "sache",
+    "title": "Zeit und Jahreszeiten",
+    "icon": "🍂"
+  },
+  {
+    "id": "sache.feste",
+    "topic": "sache",
+    "title": "Feste im Jahr",
+    "icon": "🎄"
+  },
+  {
+    "id": "sache.wetter",
+    "topic": "sache",
+    "title": "Wetter",
+    "icon": "🌦️"
+  },
+  {
+    "id": "sache.gesund",
+    "topic": "sache",
+    "title": "Gesund essen, gesunde Zähne",
+    "icon": "🦷"
+  },
+  {
+    "id": "sache.gefuehle",
+    "topic": "sache",
+    "title": "Gefühle erkennen",
+    "icon": "😀"
+  },
+  {
+    "id": "sache.zuhause",
+    "topic": "sache",
+    "title": "Sicher zu Hause",
+    "icon": "🔥"
+  },
+  {
+    "id": "sache.wiese",
+    "topic": "sache",
+    "title": "Auf der Wiese",
+    "icon": "🐞"
+  },
+  {
+    "id": "sache.muell",
+    "topic": "sache",
+    "title": "Müll trennen",
+    "icon": "♻️"
+  },
+  {
+    "id": "sache.tiere",
+    "topic": "sache",
+    "title": "Haustiere und Nutztiere",
+    "icon": "🐄"
+  },
+  {
+    "id": "sache.hecke",
+    "topic": "sache",
+    "title": "In der Hecke: Wer frisst wen?",
+    "icon": "🦔"
+  },
+  {
+    "id": "sache.raum",
+    "topic": "sache",
+    "title": "Von oben gesehen",
+    "icon": "🗺️"
+  },
+  {
+    "id": "sache.bauen",
+    "topic": "sache",
+    "title": "Bauen: Was steht sicher?",
+    "icon": "🧱"
+  },
+  {
+    "id": "sache.berufe",
+    "topic": "sache",
+    "title": "Berufe und Werkzeuge",
+    "icon": "🔨"
+  },
+  {
+    "id": "sache.wirklich",
+    "topic": "sache",
+    "title": "Gibt es das wirklich?",
+    "icon": "🦄"
+  },
+  {
+    "id": "sache.frueher",
+    "topic": "sache",
+    "title": "Früher und heute",
+    "icon": "🕯️"
+  },
+  {
+    "id": "rechnen.zahlen100",
+    "topic": "rechnen",
+    "title": "Zahlen bis 100",
+    "icon": "🔢"
+  },
+  {
+    "id": "rechnen.plusminus",
+    "topic": "rechnen",
+    "title": "Plus und Minus",
+    "icon": "➕"
+  },
+  {
+    "id": "rechnen.einmaleins",
+    "topic": "rechnen",
+    "title": "Einmaleins und Teilen",
+    "icon": "✖️"
+  },
+  {
+    "id": "schreiben.hinhoeren",
+    "topic": "schreiben",
+    "title": "Genau hinhören",
+    "icon": "👂"
+  },
+  {
+    "id": "schreiben.ableiten",
+    "topic": "schreiben",
+    "title": "Verlängern und ableiten",
+    "icon": "🔁"
+  },
+  {
+    "id": "schreiben.merken",
+    "topic": "schreiben",
+    "title": "Merkwörter und Lernwörter",
+    "icon": "⭐"
+  },
+  {
+    "id": "schreiben.abc",
+    "topic": "schreiben",
+    "title": "ABC und Schrift",
+    "icon": "🔤"
+  },
+  {
+    "id": "lesen.saetze2",
+    "topic": "lesen",
+    "title": "Sätze",
+    "icon": "📄"
+  },
+  {
+    "id": "lesen.texte",
+    "topic": "lesen",
+    "title": "Texte und Geschichten",
+    "icon": "📖"
+  },
+  {
+    "id": "uhr.zeit",
+    "topic": "uhr",
+    "title": "Zeitspanne und Kalender",
+    "icon": "📅"
+  },
+  {
+    "id": "sprache.wortarten",
+    "topic": "sprache",
+    "title": "Wortarten",
+    "icon": "🏷️"
+  },
+  {
+    "id": "sprache.saetze",
+    "topic": "sprache",
+    "title": "Sätze",
+    "icon": "📝"
+  },
+  {
+    "id": "sprache.bilden",
+    "topic": "sprache",
+    "title": "Wörter bilden",
+    "icon": "🧩"
+  },
+  {
+    "id": "messen.geld",
+    "topic": "messen",
+    "title": "Geld",
+    "icon": "💶"
+  },
+  {
+    "id": "messen.laengen",
+    "topic": "messen",
+    "title": "Längen",
+    "icon": "📏"
+  },
+  {
+    "id": "rechnen.sachaufgaben",
+    "topic": "rechnen",
+    "title": "Sachaufgaben und Daten",
+    "icon": "💬"
+  },
+  {
+    "id": "formen.lage",
+    "topic": "formen",
+    "title": "Lage und Flächen",
+    "icon": "🧭"
+  },
+  {
+    "id": "formen.koerper",
+    "topic": "formen",
+    "title": "Formen und Körper",
+    "icon": "🔷"
+  },
+  {
+    "id": "formen.symmetrie",
+    "topic": "formen",
+    "title": "Symmetrie und Muster",
+    "icon": "🪞"
+  },
+  {
+    "id": "sache.stoffe",
+    "topic": "sache",
+    "title": "Stoffe und ihre Eigenschaften",
+    "icon": "🧲"
+  },
+  {
+    "id": "sache.arbeitsfelder",
+    "topic": "sache",
+    "title": "Berufe nach Arbeitsfeldern",
+    "icon": "👩‍🔧"
+  },
+  {
+    "id": "rechnen.zahlen1000",
+    "topic": "rechnen",
+    "title": "Zahlen bis 1000",
+    "icon": "🔢"
+  },
+  {
+    "id": "rechnen.kopf",
+    "topic": "rechnen",
+    "title": "Kopfrechnen und Einmaleins",
+    "icon": "🧠"
+  },
+  {
+    "id": "rechnen.schriftlich",
+    "topic": "rechnen",
+    "title": "Halbschriftlich und schriftlich",
+    "icon": "✍️"
+  },
+  {
+    "id": "schreiben.trennen",
+    "topic": "schreiben",
+    "title": "Hinhören und trennen",
+    "icon": "👂"
+  },
+  {
+    "id": "schreiben.nachschlagen",
+    "topic": "schreiben",
+    "title": "Nachschlagen und Diktat",
+    "icon": "📚"
+  },
+  {
+    "id": "lesen.geschichten",
+    "topic": "lesen",
+    "title": "Geschichten und Textarten",
+    "icon": "📖"
+  },
+  {
+    "id": "lesen.sachtexte",
+    "topic": "lesen",
+    "title": "Sachtexte, Tabellen, Anleitungen",
+    "icon": "🔎"
+  },
+  {
+    "id": "sprache.zeitformen",
+    "topic": "sprache",
+    "title": "Wortarten und Zeitformen",
+    "icon": "🏷️"
+  },
+  {
+    "id": "englisch.schule",
+    "topic": "englisch",
+    "title": "Schule",
+    "icon": "🏫"
+  },
+  {
+    "id": "englisch.familie",
+    "topic": "englisch",
+    "title": "Freunde und Familie",
+    "icon": "👪"
+  },
+  {
+    "id": "messen.gewichte",
+    "topic": "messen",
+    "title": "Gewichte und Hohlmaße",
+    "icon": "⚖️"
+  },
+  {
+    "id": "messen.zeit",
+    "topic": "messen",
+    "title": "Zeit umrechnen",
+    "icon": "⏱️"
+  },
+  {
+    "id": "sache.wald",
+    "topic": "sache",
+    "title": "Lebensraum Wald",
+    "icon": "🌲"
+  },
+  {
+    "id": "sache.entwicklung",
+    "topic": "sache",
+    "title": "Wie Tiere groß werden",
+    "icon": "🐸"
+  },
+  {
+    "id": "sache.wolf-hund",
+    "topic": "sache",
+    "title": "Wolf und Hund",
+    "icon": "🐺"
+  },
+  {
+    "id": "sache.essen",
+    "topic": "sache",
+    "title": "Woher kommt unser Essen?",
+    "icon": "🧺"
+  },
+  {
+    "id": "sache.wasser",
+    "topic": "sache",
+    "title": "Wasser",
+    "icon": "💧"
+  },
+  {
+    "id": "sache.feuer",
+    "topic": "sache",
+    "title": "Feuer",
+    "icon": "🔥"
+  },
+  {
+    "id": "sache.auge",
+    "topic": "sache",
+    "title": "Das Auge",
+    "icon": "👁️"
+  },
+  {
+    "id": "sache.zeit",
+    "topic": "sache",
+    "title": "Zeit und Zeitleiste",
+    "icon": "⏳"
+  },
+  {
+    "id": "rechnen.million",
+    "topic": "rechnen",
+    "title": "Zahlen bis zur Million",
+    "icon": "🔢"
+  },
+  {
+    "id": "schreiben.satz",
+    "topic": "schreiben",
+    "title": "Wörter im Satz",
+    "icon": "📝"
+  },
+  {
+    "id": "schreiben.stamm",
+    "topic": "schreiben",
+    "title": "Ableiten und Wortstamm",
+    "icon": "🔁"
+  },
+  {
+    "id": "schreiben.merk",
+    "topic": "schreiben",
+    "title": "Merkwörter und Diktat",
+    "icon": "⭐"
+  },
+  {
+    "id": "sprache.woerter4",
+    "topic": "sprache",
+    "title": "Wortarten, Zeitformen, Wortbildung",
+    "icon": "🏷️"
+  },
+  {
+    "id": "sprache.satz4",
+    "topic": "sprache",
+    "title": "Satzglieder und Fälle",
+    "icon": "🧱"
+  },
+  {
+    "id": "sprache.texte4",
+    "topic": "sprache",
+    "title": "Zeichen und Texte",
+    "icon": "📝"
+  },
+  {
+    "id": "lesen.geschichten4",
+    "topic": "lesen",
+    "title": "Geschichten und Redewendungen",
+    "icon": "📖"
+  },
+  {
+    "id": "lesen.sachtexte4",
+    "topic": "lesen",
+    "title": "Sachtexte, Tabellen, Meldungen",
+    "icon": "🔎"
+  },
+  {
+    "id": "messen.umwandeln",
+    "topic": "messen",
+    "title": "Umwandeln und vergleichen",
+    "icon": "🧮"
+  },
+  {
+    "id": "messen.sachrechnen",
+    "topic": "messen",
+    "title": "Sachrechnen mit Größen",
+    "icon": "💬"
+  },
+  {
+    "id": "formen.plaene",
+    "topic": "formen",
+    "title": "Maßstab und Pläne",
+    "icon": "🗺️"
+  },
+  {
+    "id": "formen.kippen",
+    "topic": "formen",
+    "title": "Kippen und Parkette",
+    "icon": "🧊"
+  },
+  {
+    "id": "englisch.freizeit",
+    "topic": "englisch",
+    "title": "Freizeit und Feste",
+    "icon": "🎉"
+  },
+  {
+    "id": "englisch.einkaufen",
+    "topic": "englisch",
+    "title": "Einkaufen",
+    "icon": "🛒"
+  },
+  {
+    "id": "sache.gewaesser",
+    "topic": "sache",
+    "title": "Lebensraum Gewässer",
+    "icon": "🦆"
+  },
+  {
+    "id": "sache.strom",
+    "topic": "sache",
+    "title": "Strom",
+    "icon": "⚡"
+  },
+  {
+    "id": "sache.orientierung",
+    "topic": "sache",
+    "title": "Orientierung und Karten",
+    "icon": "🧭"
+  },
+  {
+    "id": "sache.bayern",
+    "topic": "sache",
+    "title": "Bayern, Deutschland, Europa",
+    "icon": "🗺️"
+  },
+  {
+    "id": "sache.radfahren",
+    "topic": "sache",
+    "title": "Radfahren",
+    "icon": "🚲"
+  },
+  {
+    "id": "sache.gemeinde",
+    "topic": "sache",
+    "title": "Gemeinde und Demokratie",
+    "icon": "🏛️"
+  },
+  {
+    "id": "sache.erste-hilfe",
+    "topic": "sache",
+    "title": "Erste Hilfe und Notruf",
+    "icon": "🩹"
+  },
+  {
+    "id": "sache.technik",
+    "topic": "sache",
+    "title": "Technik: Hebel, Zahnrad, Brücke",
+    "icon": "⚙️"
+  },
+  {
+    "id": "schreiben.schrift3",
+    "topic": "schreiben",
+    "title": "Schreibschrift",
+    "icon": "🖋️"
+  }
+]

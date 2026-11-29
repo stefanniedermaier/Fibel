@@ -1,5 +1,6 @@
 /** Statistics for the parent area – computed from sessions and progress, nothing stored. */
-import { BASE_CATALOG } from './content'
+import { BASE_CATALOG, getCategory } from './content'
+import { BEGRIFFE, THEMEN } from '@/exercises/sache/shared'
 import type { ProgressRecord, SessionRecord, Topic } from './types'
 
 const DAY_MS = 24 * 60 * 60 * 1000
@@ -68,6 +69,50 @@ export function hitRates(sessions: readonly SessionRecord[]): TopicStat[] {
     .sort((a, b) => a.grade - b.grade || a.topic.localeCompare(b.topic))
 }
 
+export interface CategoryStat {
+  grade: number
+  topic: Topic
+  category: string
+  title: string
+  icon: string
+  tasks: number
+  stars: number
+  rate: number
+}
+
+/** Hit rate per category, from the catalog entry of each task (mixed units included). */
+export function categoryRates(sessions: readonly SessionRecord[]): CategoryStat[] {
+  const entries = new Map(BASE_CATALOG.map((e) => [e.id, e]))
+  const map = new Map<string, CategoryStat>()
+  for (const s of sessions) {
+    for (const t of s.tasks) {
+      const entry = entries.get(t.entryId)
+      const category = entry && getCategory(entry.category)
+      if (!entry || !category) continue
+      const key = `${s.grade}:${category.id}`
+      const stat = map.get(key) ?? {
+        grade: s.grade,
+        topic: entry.topic,
+        category: category.id,
+        title: category.title,
+        icon: category.icon,
+        tasks: 0,
+        stars: 0,
+        rate: 0,
+      }
+      stat.tasks++
+      if (t.star) stat.stars++
+      map.set(key, stat)
+    }
+  }
+  return [...map.values()]
+    .map((s) => ({ ...s, rate: s.stars / s.tasks }))
+    .sort(
+      (a, b) =>
+        a.grade - b.grade || a.topic.localeCompare(b.topic) || a.title.localeCompare(b.title),
+    )
+}
+
 export interface Stumble {
   itemKey: string
   exercise: string
@@ -116,7 +161,49 @@ export function itemLabel(itemKey: string, wordText: (id: string) => string | un
     case 'lesen.silben-hoeren':
     case 'schreiben.nachspuren':
       return part
+    case 'lesen.satz-bild':
+    case 'schreiben.diktat':
+      return wordText(part.slice(part.indexOf(':') + 1)) ?? part.slice(part.indexOf(':') + 1)
+    case 'lesen.lautposition': {
+      const cut = part.lastIndexOf('-')
+      return `${part.slice(cut + 1).toUpperCase()} in ${wordText(part.slice(0, cut)) ?? part.slice(0, cut)}`
+    }
+    case 'sache.hoeren-bild':
+      return sacheLabel(part)
+    case 'sache.sortieren':
+      return sacheLabel(part.slice(part.indexOf(':') + 1))
+    case 'sache.stimmt-das': {
+      const [thema, i] = part.split(':')
+      return THEMEN.find((t) => t.id === thema)?.aussagen[Number(i)]?.text ?? part
+    }
+    case 'sache.suchbild': {
+      const [bild, i] = part.split(':')
+      const b = THEMEN.flatMap((t) => t.suchbilder).find((x) => x.id === bild)
+      return b?.fragen[Number(i)]?.frage ?? part
+    }
+    case 'sprache.wortbildung':
+      return part
+    case 'formen.pfeilweg':
+      return `Pfeilweg mit ${part} Pfeilen`
+    case 'formen.symmetrie':
+      return 'Symmetrisch oder nicht?'
+    case 'rechnen.daten':
+      return part.startsWith('zaehlen')
+        ? `Strichliste: ${part.split(':')[1]}`
+        : 'Strichliste: am meisten'
+    case 'sache.turm':
+      return `Turm: ${part}`
+    case 'sache.jahreskreis':
+      return `Jahreskreis: ${part.replace(':', ' ')}`
+    case 'sache.paare': {
+      const [thema, i] = part.split(':')
+      return THEMEN.find((t) => t.id === thema)?.paare[Number(i)]?.frage ?? part
+    }
     default:
       return wordText(part) ?? part
   }
+}
+
+function sacheLabel(id: string): string {
+  return BEGRIFFE.find((b) => b.id === id)?.text ?? id
 }

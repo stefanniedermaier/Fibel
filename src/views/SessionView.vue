@@ -3,25 +3,24 @@ import { computed, onMounted, onUnmounted, ref } from 'vue'
 import { useRoute } from 'vue-router'
 import ProgressBeads from '@/components/ProgressBeads.vue'
 import StarBurst from '@/components/StarBurst.vue'
-import { catalogFor } from '@/core/content'
+import { getCategory } from '@/core/content'
 import { updateProgress } from '@/core/leitner'
 import { numberWord } from '@/core/numbers'
+import { activeFocus, planFocused, planStumbles, practiceEntries } from '@/core/practice'
 import { createId, createRng } from '@/core/random'
 import {
   MAX_WRONG,
-  availableEntries,
   countStars,
   earnsCrown,
   earnsStar,
   outcomeOf,
-  planSession,
   type PlannedTask,
 } from '@/core/session'
 import { playCrown, playError, playSuccess } from '@/core/sounds'
-import { phrase, stopSpeaking } from '@/core/speech'
+import { phrase, shownText, stopSpeaking } from '@/core/speech'
 import { getDb, loadProgress, saveProgress, saveSession } from '@/core/storage/db'
 import type { ProgressRecord, SessionRecord, TaskResult, Topic } from '@/core/types'
-import { TOPIC_INFO } from '@/core/types'
+import { TOPIC_INFO, topicLabel } from '@/core/types'
 import { getExercise } from '@/exercises/registry'
 import { useAppStore } from '@/stores/app'
 
@@ -29,6 +28,15 @@ const route = useRoute()
 const store = useAppStore()
 const grade = Number(route.params.grade)
 const topic = route.params.topic as Topic
+/** Chosen category; empty = everything mixed; 'stolpersteine' = what often went wrong. */
+const STUMBLES = 'stolpersteine'
+const category = (route.params.category as string | undefined) || undefined
+const stumbleUnit = category === STUMBLES
+const categoryInfo = stumbleUnit
+  ? { icon: '💪', title: 'Stolpersteine' }
+  : category
+    ? getCategory(category)
+    : undefined
 const rng = createRng()
 
 type Phase = 'loading' | 'empty' | 'running' | 'done'
@@ -56,19 +64,26 @@ async function start() {
   const settings = store.settings
   if (!profile || !settings) return
   const ctx = { land: profile.land, grade, settings }
-  const entries = availableEntries(catalogFor(profile.land, grade, topic), ctx, getExercise)
+  const revision = grade < profile.grade
+  const chosen = stumbleUnit ? undefined : category
+  const entries = practiceEntries(ctx, topic, getExercise, chosen, { revision })
+  // The parents' focus of the week only shapes "Alles gemischt" of the own grade.
+  const focus = !category && !revision ? activeFocus(settings, topic) : undefined
   if (entries.length === 0) {
     phase.value = 'empty'
     return
   }
   progress = await loadProgress(await getDb(), profile.id)
-  tasks.value = planSession(entries, ctx, progress, settings.tasksPerUnit, rng, getExercise)
+  tasks.value = stumbleUnit
+    ? planStumbles(entries, ctx, progress, settings.tasksPerUnit, rng, getExercise)
+    : planFocused(entries, focus, ctx, progress, settings.tasksPerUnit, rng, getExercise)
   record = {
     id: createId(),
     profileId: profile.id,
     land: profile.land,
     grade,
     topic,
+    ...(category ? { category } : {}),
     startedAt: Date.now(),
     durationMs: 0,
     total: tasks.value.length,
@@ -135,6 +150,7 @@ async function onAnswer(correct: boolean) {
     if (star) starTrigger.value++
     await finishTask(star)
     await Promise.all([store.say(phrase('praise', rng), 3000), wait(1100)])
+    if (task.task.afterword) await store.say(task.task.afterword, 6000)
     await next()
     return
   }
@@ -212,7 +228,7 @@ onUnmounted(() => {
     </header>
 
     <div v-if="phase === 'running' && current" class="instruction">
-      <p>{{ current.task.caption ?? current.task.instruction }}</p>
+      <p>{{ shownText(current.task.caption ?? current.task.instruction) }}</p>
       <button class="icon-btn speak" aria-label="Nochmal vorlesen" @click="speakInstruction">
         🔊
       </button>
@@ -245,7 +261,9 @@ onUnmounted(() => {
         <RouterLink class="btn" :to="{ name: 'home' }">Fertig</RouterLink>
       </div>
       <p class="muted">
-        {{ TOPIC_INFO[topic].icon }} {{ TOPIC_INFO[topic].label }} · Klasse {{ grade }}
+        {{ TOPIC_INFO[topic].icon }} {{ topicLabel(topic, store.active?.land) }}
+        <template v-if="categoryInfo"> · {{ categoryInfo.icon }} {{ categoryInfo.title }}</template>
+        · Klasse {{ grade }}
       </p>
     </section>
 

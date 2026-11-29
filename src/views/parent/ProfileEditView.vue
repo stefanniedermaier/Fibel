@@ -3,16 +3,7 @@ import BackButton from '@/components/BackButton.vue'
 import { computed, onMounted, reactive, ref, watch } from 'vue'
 import { useRouter } from 'vue-router'
 import EmojiPicture from '@/components/EmojiPicture.vue'
-import SyllableWord from '@/components/SyllableWord.vue'
 import { AVATARS, DEFAULT_AVATAR } from '@/core/avatars'
-import {
-  LETTERS,
-  baseSyllables,
-  resolveWords,
-  syllablesForSettings,
-  wordsForSettings,
-} from '@/core/words'
-import { READING_LEVEL_KEY } from '@/exercises/lesen/shared'
 import { LEVEL_KEY as REIHEN_LEVEL_KEY } from '@/exercises/rechnen/reihen'
 import { CLOCK_LEVEL_KEY } from '@/exercises/uhr/time'
 import {
@@ -24,10 +15,15 @@ import {
   resolveDefaults,
 } from '@/core/content'
 import { plain } from '@/core/plain'
-import { say } from '@/core/speech'
-import { loadVoices, rankGermanVoices } from '@/core/tts'
+import { cleanLernwoerter } from '@/exercises/schreiben/diktat'
 import type { ProfileSettings } from '@/core/types'
 import { useAppStore } from '@/stores/app'
+import { levelSetting } from './profile/levels'
+import ReadingSection from './profile/ReadingSection.vue'
+import UnitsSection from './profile/UnitsSection.vue'
+import VoiceSection from './profile/VoiceSection.vue'
+import WritingSection from './profile/WritingSection.vue'
+import './profile/settings-form.css'
 
 const props = defineProps<{ id?: string }>()
 const store = useAppStore()
@@ -60,7 +56,12 @@ watch(
   () => [form.land, form.grade] as const,
   ([land, grade]) => {
     if (isNew.value) {
-      const keep = { voiceURI: settings.value.voiceURI, speechRate: settings.value.speechRate }
+      const keep = {
+        voiceURI: settings.value.voiceURI,
+        voiceURIEn: settings.value.voiceURIEn,
+        schreibschrift: settings.value.schreibschrift,
+        speechRate: settings.value.speechRate,
+      }
       settings.value = { ...resolveDefaults(land, grade), ...keep }
     }
   },
@@ -76,52 +77,8 @@ const crownStars = computed({
   set: (n: number) => (settings.value.crownRatio = n / settings.value.tasksPerUnit),
 })
 
-// --- Reading: letters, syllables, word level -------------------------------
-const gradeWordList = computed(() => resolveWords(form.land, form.grade))
-const readable = computed(() => wordsForSettings(gradeWordList.value, settings.value))
-const readableSyllables = computed(
-  () => syllablesForSettings(baseSyllables(form.grade), settings.value).length,
-)
-const letterSet = computed(() => new Set(settings.value.letters))
-
-function toggleLetter(id: string) {
-  const set = new Set(settings.value.letters)
-  if (set.has(id)) set.delete(id)
-  else set.add(id)
-  // Keep the school order of letters.json.
-  settings.value.letters = LETTERS.map((l) => l.id).filter((l) => set.has(l))
-}
-
-/** All letters up to (and including) this one, in school order. */
-function lettersUpTo(id: string) {
-  const index = LETTERS.findIndex((l) => l.id === id)
-  settings.value.letters = LETTERS.slice(0, index + 1).map((l) => l.id)
-}
-
-/** A level set by hand (0 = automatic), stored in settings.levels[key]. */
-function levelSetting(key: string) {
-  return computed({
-    get: () => settings.value.levels[key] ?? 0,
-    set: (level: number) => {
-      const levels = { ...settings.value.levels }
-      if (level === 0) delete levels[key]
-      else levels[key] = level
-      settings.value.levels = levels
-    },
-  })
-}
-const reihenLevelSetting = levelSetting(REIHEN_LEVEL_KEY)
-const clockLevelSetting = levelSetting(CLOCK_LEVEL_KEY)
-
-const readingLevel = computed({
-  get: () => settings.value.levels[READING_LEVEL_KEY] ?? 0,
-  set: (level: number) => {
-    const levels = { ...settings.value.levels }
-    if (level === 0) delete levels[READING_LEVEL_KEY]
-    else levels[READING_LEVEL_KEY] = level
-    settings.value.levels = levels
-  },
-})
+const reihenLevelSetting = levelSetting(settings, REIHEN_LEVEL_KEY)
+const clockLevelSetting = levelSetting(settings, CLOCK_LEVEL_KEY)
 
 // --- Arithmetic --------------------------------------------------------------
 const hasRechnen = computed(() => catalogFor(form.land, form.grade, 'rechnen').length > 0)
@@ -140,15 +97,6 @@ function toggleGrade(g: number, on: boolean) {
   settings.value.unlockedGrades = [...set].sort()
 }
 
-// Voices
-const voices = ref<SpeechSynthesisVoice[]>([])
-const germanVoices = computed(() => rankGermanVoices(voices.value))
-onMounted(async () => (voices.value = await loadVoices()))
-
-function testVoice() {
-  void say(`Hallo ${form.name || 'du'}! So klinge ich.`, settings.value)
-}
-
 async function save() {
   error.value = undefined
   const name = form.name.trim()
@@ -160,6 +108,7 @@ async function save() {
   try {
     const s: ProfileSettings = {
       ...settings.value,
+      lernwoerter: cleanLernwoerter(settings.value.lernwoerter),
       unlockedGrades: settings.value.unlockedGrades.filter((g) => g > form.grade),
     }
     if (isNew.value) {
@@ -178,7 +127,15 @@ async function save() {
       await store.updateProfile({ ...before, ...form, name }, applyDefaults)
       await store.updateSettings(
         before.id,
-        applyDefaults ? { sound: s.sound, voiceURI: s.voiceURI, speechRate: s.speechRate } : s,
+        applyDefaults
+          ? {
+              sound: s.sound,
+              voiceURI: s.voiceURI,
+              voiceURIEn: s.voiceURIEn,
+              schreibschrift: s.schreibschrift,
+              speechRate: s.speechRate,
+            }
+          : s,
       )
     }
     await router.push({ name: 'parent' })
@@ -206,7 +163,7 @@ async function remove() {
     <h1>{{ isNew ? 'Neues Profil' : 'Profil bearbeiten' }}</h1>
   </header>
 
-  <form @submit.prevent="save">
+  <form class="settings-form" @submit.prevent="save">
     <section class="card">
       <h2>Kind</h2>
       <label>
@@ -263,67 +220,9 @@ async function remove() {
       </label>
     </section>
 
-    <section v-if="gradeWordList.length > 0" class="card">
-      <h2>Lesen</h2>
+    <UnitsSection v-model:settings="settings" :grade="form.grade" />
 
-      <label class="check">
-        <input v-model="settings.letterFilter" type="checkbox" />
-        Nur Buchstaben, die in der Schule schon dran waren
-      </label>
-
-      <template v-if="settings.letterFilter">
-        <p class="muted">
-          Tippe die gelernten Buchstaben an. Lange drücken markiert alle bis zu diesem Buchstaben.
-        </p>
-        <div class="letters">
-          <button
-            v-for="l in LETTERS"
-            :key="l.id"
-            type="button"
-            class="letter"
-            :class="{ on: letterSet.has(l.id) }"
-            :aria-pressed="letterSet.has(l.id)"
-            @click="toggleLetter(l.id)"
-            @contextmenu.prevent="lettersUpTo(l.id)"
-          >
-            {{ l.upper }}
-          </button>
-        </div>
-      </template>
-      <p class="count" :class="{ warn: readable.length < 3 }">
-        Damit gibt es <strong>{{ readable.length }}</strong> Wörter und
-        <strong>{{ readableSyllables }}</strong> Silben zum Lesen.
-        <span v-if="readable.length < 3">Für alle Leseübungen braucht es mindestens 3 Wörter.</span>
-      </p>
-
-      <label class="check">
-        <input v-model="settings.syllableColoring" type="checkbox" />
-        Silben farbig (blau/rot)
-      </label>
-      <label class="check">
-        <input v-model="settings.syllableArcs" type="checkbox" />
-        Silbenbögen
-      </label>
-      <p class="preview">
-        <SyllableWord
-          :syllables="['To', 'ma', 'te']"
-          :coloring="settings.syllableColoring"
-          :arcs="settings.syllableArcs"
-          :size="44"
-        />
-      </p>
-
-      <label>
-        Wort-Level beim Lesen
-        <select v-model.number="readingLevel">
-          <option :value="0">automatisch (steigt mit dem Lernfortschritt)</option>
-          <option :value="1">1 – zwei offene Silben (Oma, Rose)</option>
-          <option :value="2">2 – drei offene Silben (Tomate)</option>
-          <option :value="3">3 – geschlossene Silben (Igel, Brot)</option>
-          <option :value="4">4 – Sch, Ei, Au, Umlaute (Schaf, Eis)</option>
-        </select>
-      </label>
-    </section>
+    <ReadingSection v-model:settings="settings" :land="form.land" :grade="form.grade" />
 
     <section v-if="hasRechnen" class="card">
       <h2>Rechnen</h2>
@@ -369,33 +268,7 @@ async function remove() {
       </label>
     </section>
 
-    <section v-if="hasSchreiben" class="card">
-      <h2>Schreiben</h2>
-      <label class="check">
-        <input v-model="settings.strictCase" type="checkbox" />
-        Groß-/Kleinschreibung werten (sonst wird der Anfangsbuchstabe von Nomen automatisch groß)
-      </label>
-      <label>
-        Nachspuren: Wie genau muss der Finger der Linie folgen?
-        <select v-model.number="settings.traceTolerance">
-          <option :value="1.4">locker</option>
-          <option :value="1">normal</option>
-          <option :value="0.7">genau</option>
-        </select>
-      </label>
-      <label class="check">
-        <input v-model="settings.kaestchen" type="checkbox" />
-        Experiment: Wörter frei in Kästchen schreiben (die App erkennt die Buchstaben)
-      </label>
-      <label v-if="settings.kaestchen">
-        Erkennung: Wie genau muss geschrieben werden?
-        <select v-model.number="settings.recognitionTolerance">
-          <option :value="1.25">locker</option>
-          <option :value="1">normal</option>
-          <option :value="0.8">genau</option>
-        </select>
-      </label>
-    </section>
+    <WritingSection v-model:settings="settings" :grade="form.grade" :has-schreiben="hasSchreiben" />
 
     <section class="card">
       <h2>Einheit</h2>
@@ -431,24 +304,7 @@ async function remove() {
       </p>
     </section>
 
-    <section class="card">
-      <h2>Stimme</h2>
-      <label v-if="germanVoices.length > 0">
-        Stimme
-        <select v-model="settings.voiceURI">
-          <option :value="null">automatisch (beste Offline-Stimme)</option>
-          <option v-for="v in germanVoices" :key="v.voiceURI" :value="v.voiceURI">
-            {{ v.name }}{{ v.localService ? '' : ' (nur online)' }}
-          </option>
-        </select>
-      </label>
-      <p v-else class="muted">Keine deutsche Stimme gefunden – siehe Gerätetest.</p>
-      <label>
-        Tempo {{ settings.speechRate.toFixed(2) }}
-        <input v-model.number="settings.speechRate" type="range" min="0.5" max="1.3" step="0.05" />
-      </label>
-      <button type="button" class="btn" @click="testVoice">🔊 Stimme testen</button>
-    </section>
+    <VoiceSection v-model:settings="settings" :name="form.name" :grade="form.grade" />
 
     <p v-if="error" class="error">{{ error }}</p>
 
@@ -469,54 +325,6 @@ async function remove() {
   display: flex;
   align-items: center;
   gap: 16px;
-}
-
-.card {
-  margin-top: 16px;
-}
-
-h2 {
-  margin-top: 0;
-}
-
-label {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  margin-bottom: 14px;
-}
-
-label.check {
-  flex-direction: row;
-  align-items: center;
-  gap: 12px;
-  min-height: 48px;
-}
-
-.check input {
-  width: 28px;
-  height: 28px;
-}
-
-input[type='text'],
-select {
-  width: 100%;
-  min-width: 0;
-  min-height: 52px;
-  padding: 0 12px;
-  border: 2px solid var(--accent);
-  border-radius: 12px;
-  background: #fff;
-}
-
-fieldset {
-  margin: 0 0 14px;
-  padding: 0;
-  border: 0;
-}
-
-legend {
-  margin-bottom: 4px;
 }
 
 .avatars {
@@ -553,41 +361,5 @@ legend {
 
 .danger {
   margin-top: 32px;
-}
-
-.letters {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(52px, 1fr));
-  gap: 6px;
-  margin-bottom: 12px;
-}
-
-.letter {
-  min-height: 52px;
-  border: 2px solid #e2d3bd;
-  border-radius: 12px;
-  background: var(--bg);
-  font-size: 22px;
-  font-weight: 700;
-  color: var(--muted);
-}
-
-.letter.on {
-  border-color: var(--accent-strong);
-  background: var(--accent);
-  color: var(--text);
-}
-
-.count {
-  margin: 0 0 14px;
-}
-
-.count.warn span {
-  display: block;
-  color: var(--accent-strong);
-}
-
-.preview {
-  margin: 0 0 14px;
 }
 </style>

@@ -1,0 +1,4924 @@
+{
+  "begriffe": [
+    {
+      "id": "apfel",
+      "text": "der Apfel",
+      "wen": "den Apfel",
+      "image": "1F34E",
+      "merksatz": "Äpfel werden im Herbst reif."
+    },
+    {
+      "id": "birne",
+      "text": "die Birne",
+      "wen": "die Birne",
+      "image": "1F350",
+      "merksatz": "Birnen werden im Herbst reif."
+    },
+    {
+      "id": "kirsche",
+      "text": "die Kirschen",
+      "wen": "die Kirschen",
+      "image": "1F352",
+      "merksatz": "Kirschen werden im Sommer reif."
+    },
+    {
+      "id": "erdbeere",
+      "text": "die Erdbeere",
+      "wen": "die Erdbeere",
+      "image": "1F353",
+      "merksatz": "Erdbeeren werden im Frühsommer reif."
+    },
+    {
+      "id": "trauben",
+      "text": "die Weintrauben",
+      "wen": "die Weintrauben",
+      "image": "1F347",
+      "merksatz": "Weintrauben werden im Herbst geerntet."
+    },
+    {
+      "id": "gurke",
+      "text": "die Gurke",
+      "wen": "die Gurke",
+      "image": "1F952",
+      "merksatz": "Gurken wachsen im Sommer."
+    },
+    {
+      "id": "kartoffel",
+      "text": "die Kartoffel",
+      "wen": "die Kartoffel",
+      "image": "1F954",
+      "merksatz": "Kartoffeln wachsen unter der Erde."
+    },
+    {
+      "id": "karotte",
+      "text": "die Karotte",
+      "wen": "die Karotte",
+      "image": "1F955",
+      "merksatz": "Die Karotte wächst unter der Erde."
+    },
+    {
+      "id": "brokkoli",
+      "text": "der Brokkoli",
+      "wen": "den Brokkoli",
+      "image": "1F966",
+      "merksatz": "Brokkoli ist ein Gemüse."
+    },
+    {
+      "id": "paprika",
+      "text": "die Paprika",
+      "wen": "die Paprika",
+      "image": "1FAD1",
+      "merksatz": "Paprika ist ein Gemüse."
+    },
+    {
+      "id": "mais",
+      "text": "der Mais",
+      "wen": "den Mais",
+      "image": "1F33D",
+      "merksatz": "Mais wächst auf dem Feld."
+    },
+    {
+      "id": "zwiebel",
+      "text": "die Zwiebel",
+      "wen": "die Zwiebel",
+      "image": "1F9C5",
+      "merksatz": "Zwiebeln wachsen in der Erde."
+    },
+    {
+      "id": "banane",
+      "text": "die Banane",
+      "wen": "die Banane",
+      "image": "1F34C",
+      "merksatz": "Bananen wachsen in warmen Ländern."
+    },
+    {
+      "id": "kastanie",
+      "text": "die Kastanie",
+      "wen": "die Kastanie",
+      "image": "1F330",
+      "merksatz": "Kastanien fallen im Herbst vom Baum."
+    },
+    {
+      "id": "auge",
+      "text": "das Auge",
+      "wen": "das Auge",
+      "image": "1F441",
+      "merksatz": "Mit den Augen sehen wir."
+    },
+    {
+      "id": "ohr",
+      "text": "das Ohr",
+      "wen": "das Ohr",
+      "image": "1F442",
+      "merksatz": "Mit den Ohren hören wir."
+    },
+    {
+      "id": "nase",
+      "text": "die Nase",
+      "wen": "die Nase",
+      "image": "1F443",
+      "merksatz": "Mit der Nase riechen wir."
+    },
+    {
+      "id": "zunge",
+      "text": "die Zunge",
+      "wen": "die Zunge",
+      "image": "1F445",
+      "merksatz": "Mit der Zunge schmecken wir."
+    },
+    {
+      "id": "hand",
+      "text": "die Hand",
+      "wen": "die Hand",
+      "image": "270B",
+      "merksatz": "Mit der Haut und den Händen fühlen wir."
+    },
+    {
+      "id": "glocke",
+      "text": "die Glocke",
+      "wen": "die Glocke",
+      "image": "1F514",
+      "merksatz": "Eine Glocke hören wir."
+    },
+    {
+      "id": "rose",
+      "text": "die Rose",
+      "wen": "die Rose",
+      "image": "1F339",
+      "merksatz": "Eine Rose duftet."
+    },
+    {
+      "id": "regenbogen",
+      "text": "der Regenbogen",
+      "wen": "den Regenbogen",
+      "image": "1F308",
+      "merksatz": "Einen Regenbogen sehen wir."
+    },
+    {
+      "id": "eis",
+      "text": "das Eis",
+      "wen": "das Eis",
+      "image": "1F366",
+      "merksatz": "Eis schmeckt süß."
+    },
+    {
+      "id": "zitrone",
+      "text": "die Zitrone",
+      "wen": "die Zitrone",
+      "image": "1F34B",
+      "merksatz": "Eine Zitrone schmeckt sauer."
+    },
+    {
+      "id": "igel",
+      "text": "der Igel",
+      "wen": "den Igel",
+      "image": "1F994",
+      "merksatz": "Der Igel hat Stacheln."
+    },
+    {
+      "id": "musik",
+      "text": "die Musik",
+      "wen": "die Musik",
+      "image": "1F3B5",
+      "merksatz": "Musik hören wir mit den Ohren."
+    },
+    {
+      "id": "eiswuerfel",
+      "text": "der Eiswürfel",
+      "wen": "den Eiswürfel",
+      "image": "1F9CA",
+      "merksatz": "Ein Eiswürfel fühlt sich kalt an."
+    },
+    {
+      "id": "mond",
+      "text": "der Mond",
+      "wen": "den Mond",
+      "image": "1F319",
+      "merksatz": "Den Mond sehen wir in der Nacht."
+    },
+    {
+      "id": "schneemann",
+      "text": "der Schneemann",
+      "wen": "den Schneemann",
+      "image": "26C4",
+      "merksatz": "Einen Schneemann bauen wir im Winter."
+    },
+    {
+      "id": "schlitten",
+      "text": "der Schlitten",
+      "wen": "den Schlitten",
+      "image": "1F6F7",
+      "merksatz": "Schlitten fahren wir im Winter."
+    },
+    {
+      "id": "handschuhe",
+      "text": "die Handschuhe",
+      "wen": "die Handschuhe",
+      "image": "1F9E4",
+      "merksatz": "Handschuhe wärmen im Winter."
+    },
+    {
+      "id": "badeanzug",
+      "text": "der Badeanzug",
+      "wen": "den Badeanzug",
+      "image": "1FA71",
+      "merksatz": "Baden gehen wir im Sommer."
+    },
+    {
+      "id": "sonnenbrille",
+      "text": "die Sonnenbrille",
+      "wen": "die Sonnenbrille",
+      "image": "1F576",
+      "merksatz": "Die Sonnenbrille schützt die Augen vor der Sonne."
+    },
+    {
+      "id": "drachen",
+      "text": "der Drachen",
+      "wen": "den Drachen",
+      "image": "1FA81",
+      "merksatz": "Drachen steigen lassen wir im Herbst, wenn es windig ist."
+    },
+    {
+      "id": "pilz",
+      "text": "der Pilz",
+      "wen": "den Pilz",
+      "image": "1F344",
+      "merksatz": "Viele Pilze wachsen im Herbst. Nie ohne Erwachsene sammeln!"
+    },
+    {
+      "id": "tulpe",
+      "text": "die Tulpe",
+      "wen": "die Tulpe",
+      "image": "1F337",
+      "merksatz": "Tulpen blühen im Frühling."
+    },
+    {
+      "id": "kueken",
+      "text": "das Küken",
+      "wen": "das Küken",
+      "image": "1F423",
+      "merksatz": "Im Frühling schlüpfen viele Küken."
+    },
+    {
+      "id": "bluete",
+      "text": "die Blüte",
+      "wen": "die Blüte",
+      "image": "1F338",
+      "merksatz": "Im Frühling blühen die Bäume."
+    },
+    {
+      "id": "weihnachten",
+      "text": "Weihnachten",
+      "wen": "Weihnachten",
+      "image": "1F384",
+      "merksatz": "Weihnachten feiern wir im Dezember."
+    },
+    {
+      "id": "nikolaus",
+      "text": "der Nikolaus",
+      "wen": "den Nikolaus",
+      "image": "1F385",
+      "merksatz": "Der Nikolaustag ist am 6. Dezember."
+    },
+    {
+      "id": "ostern",
+      "text": "Ostern",
+      "wen": "Ostern",
+      "image": "1F423",
+      "merksatz": "Ostern feiern wir im Frühling."
+    },
+    {
+      "id": "fasching",
+      "text": "der Fasching",
+      "wen": "den Fasching",
+      "image": "1F3AD",
+      "merksatz": "Fasching feiern wir im Winter, im Januar oder Februar."
+    },
+    {
+      "id": "martin",
+      "text": "Sankt Martin",
+      "wen": "Sankt Martin",
+      "image": "1F3EE",
+      "merksatz": "Am Martinstag im November gehen wir mit Laternen."
+    },
+    {
+      "id": "erntedank",
+      "text": "Erntedank",
+      "wen": "Erntedank",
+      "image": "1F33E",
+      "merksatz": "Erntedank feiern wir im Herbst."
+    },
+    {
+      "id": "silvester",
+      "text": "Silvester",
+      "wen": "Silvester",
+      "image": "1F386",
+      "merksatz": "An Silvester feiern wir das neue Jahr."
+    },
+    {
+      "id": "geburtstag",
+      "text": "der Geburtstag",
+      "wen": "den Geburtstag",
+      "image": "1F382",
+      "merksatz": "Geburtstag hat jeder einmal im Jahr."
+    },
+    {
+      "id": "sonne",
+      "text": "die Sonne",
+      "wen": "die Sonne",
+      "image": "2600",
+      "merksatz": "Die Sonne wärmt."
+    },
+    {
+      "id": "wolke",
+      "text": "die Wolke",
+      "wen": "die Wolke",
+      "image": "2601",
+      "merksatz": "Aus Wolken kann Regen fallen."
+    },
+    {
+      "id": "regen",
+      "text": "der Regen",
+      "wen": "den Regen",
+      "image": "1F327",
+      "merksatz": "Bei Regen brauchen wir eine Regenjacke oder einen Schirm."
+    },
+    {
+      "id": "gewitter",
+      "text": "das Gewitter",
+      "wen": "das Gewitter",
+      "image": "26C8",
+      "merksatz": "Bei Gewitter gehen wir ins Haus."
+    },
+    {
+      "id": "schnee",
+      "text": "der Schnee",
+      "wen": "den Schnee",
+      "image": "1F328",
+      "merksatz": "Schnee fällt, wenn es sehr kalt ist."
+    },
+    {
+      "id": "wind",
+      "text": "der Wind",
+      "wen": "den Wind",
+      "image": "1F32C",
+      "merksatz": "Wind bewegt die Blätter und die Wolken."
+    },
+    {
+      "id": "nebel",
+      "text": "der Nebel",
+      "wen": "den Nebel",
+      "image": "1F32B",
+      "merksatz": "Bei Nebel sieht man nicht weit."
+    },
+    {
+      "id": "schirm",
+      "text": "der Regenschirm",
+      "wen": "den Regenschirm",
+      "image": "2602",
+      "merksatz": "Der Regenschirm hält uns trocken."
+    },
+    {
+      "id": "jacke",
+      "text": "die Jacke",
+      "wen": "die Jacke",
+      "image": "1F9E5",
+      "merksatz": "Eine warme Jacke ziehen wir an, wenn es kalt ist."
+    },
+    {
+      "id": "kurze-hose",
+      "text": "die kurze Hose",
+      "wen": "die kurze Hose",
+      "image": "1FA73",
+      "merksatz": "Eine kurze Hose ziehen wir an, wenn es heiß ist."
+    },
+    {
+      "id": "kappe",
+      "text": "die Kappe",
+      "wen": "die Kappe",
+      "image": "1F9E2",
+      "merksatz": "Eine Kappe schützt vor der Sonne."
+    },
+    {
+      "id": "haus",
+      "text": "das Haus",
+      "wen": "das Haus",
+      "image": "1F3E0",
+      "merksatz": "Bei Gewitter sind wir im Haus sicher."
+    },
+    {
+      "id": "baum",
+      "text": "der Baum",
+      "wen": "den Baum",
+      "image": "1F333",
+      "merksatz": "Bei Gewitter nie unter einen Baum stellen!"
+    },
+    {
+      "id": "schwimmen",
+      "text": "das Schwimmen",
+      "wen": "das Schwimmen",
+      "image": "1F3CA",
+      "merksatz": "Bei Gewitter sofort aus dem Wasser gehen!"
+    },
+    {
+      "id": "marienkaefer",
+      "text": "der Marienkäfer",
+      "wen": "den Marienkäfer",
+      "image": "1F41E",
+      "merksatz": "Der Marienkäfer frisst Blattläuse."
+    },
+    {
+      "id": "biene",
+      "text": "die Biene",
+      "wen": "die Biene",
+      "image": "1F41D",
+      "merksatz": "Die Biene sammelt Nektar und macht Honig."
+    },
+    {
+      "id": "schmetterling",
+      "text": "der Schmetterling",
+      "wen": "den Schmetterling",
+      "image": "1F98B",
+      "merksatz": "Der Schmetterling war vorher eine Raupe."
+    },
+    {
+      "id": "raupe",
+      "text": "die Raupe",
+      "wen": "die Raupe",
+      "image": "1F41B",
+      "merksatz": "Aus der Raupe wird ein Schmetterling."
+    },
+    {
+      "id": "schnecke",
+      "text": "die Schnecke",
+      "wen": "die Schnecke",
+      "image": "1F40C",
+      "merksatz": "Die Schnecke trägt ihr Haus auf dem Rücken."
+    },
+    {
+      "id": "regenwurm",
+      "text": "der Regenwurm",
+      "wen": "den Regenwurm",
+      "image": "1FAB1",
+      "merksatz": "Der Regenwurm lockert die Erde."
+    },
+    {
+      "id": "ameise",
+      "text": "die Ameise",
+      "wen": "die Ameise",
+      "image": "1F41C",
+      "merksatz": "Ameisen leben in großen Gruppen."
+    },
+    {
+      "id": "grashuepfer",
+      "text": "der Grashüpfer",
+      "wen": "den Grashüpfer",
+      "image": "1F997",
+      "merksatz": "Der Grashüpfer kann weit springen."
+    },
+    {
+      "id": "gaensebluemchen",
+      "text": "die Blume",
+      "wen": "die Blume",
+      "image": "1F33C",
+      "merksatz": "Auf der Wiese blühen viele Blumen."
+    },
+    {
+      "id": "amsel",
+      "text": "die Amsel",
+      "wen": "die Amsel",
+      "image": "1F426-200D-2B1B",
+      "merksatz": "Die Amsel frisst Würmer und Schnecken."
+    },
+    {
+      "id": "maus",
+      "text": "die Maus",
+      "wen": "die Maus",
+      "image": "1F42D",
+      "merksatz": "Die Maus frisst Körner."
+    },
+    {
+      "id": "spinne",
+      "text": "die Spinne",
+      "wen": "die Spinne",
+      "image": "1F577",
+      "merksatz": "Die Spinne baut ein Netz."
+    },
+    {
+      "id": "eichhoernchen",
+      "text": "das Eichhörnchen",
+      "wen": "das Eichhörnchen",
+      "image": "1F43F",
+      "merksatz": "Das Eichhörnchen sammelt Nüsse für den Winter."
+    },
+    {
+      "id": "eule",
+      "text": "die Eule",
+      "wen": "die Eule",
+      "image": "1F989",
+      "merksatz": "Die Eule jagt in der Nacht Mäuse."
+    },
+    {
+      "id": "blatt",
+      "text": "die Pflanze",
+      "wen": "die Pflanze",
+      "image": "1F33F",
+      "merksatz": "Pflanzen sind Futter für viele Tiere."
+    },
+    {
+      "id": "salatblatt",
+      "text": "das Salatblatt",
+      "wen": "das Salatblatt",
+      "image": "1F96C",
+      "merksatz": "Schnecken fressen gern Blätter."
+    },
+    {
+      "id": "koerner",
+      "text": "die Körner",
+      "wen": "die Körner",
+      "image": "1F33E",
+      "merksatz": "Mäuse und Vögel fressen Körner."
+    },
+    {
+      "id": "hund",
+      "text": "der Hund",
+      "wen": "den Hund",
+      "image": "1F415",
+      "merksatz": "Ein Hund muss jeden Tag nach draußen."
+    },
+    {
+      "id": "katze",
+      "text": "die Katze",
+      "wen": "die Katze",
+      "image": "1F408",
+      "merksatz": "Katzen putzen sich selbst."
+    },
+    {
+      "id": "hamster",
+      "text": "der Hamster",
+      "wen": "den Hamster",
+      "image": "1F439",
+      "merksatz": "Der Hamster schläft am Tag und ist in der Nacht wach."
+    },
+    {
+      "id": "goldfisch",
+      "text": "der Fisch",
+      "wen": "den Fisch",
+      "image": "1F420",
+      "merksatz": "Fische brauchen sauberes Wasser."
+    },
+    {
+      "id": "kuh",
+      "text": "die Kuh",
+      "wen": "die Kuh",
+      "image": "1F404",
+      "merksatz": "Die Kuh gibt Milch."
+    },
+    {
+      "id": "schwein",
+      "text": "das Schwein",
+      "wen": "das Schwein",
+      "image": "1F416",
+      "merksatz": "Das Schwein lebt auf dem Bauernhof."
+    },
+    {
+      "id": "schaf",
+      "text": "das Schaf",
+      "wen": "das Schaf",
+      "image": "1F411",
+      "merksatz": "Das Schaf gibt Wolle."
+    },
+    {
+      "id": "huhn",
+      "text": "das Huhn",
+      "wen": "das Huhn",
+      "image": "1F414",
+      "merksatz": "Das Huhn legt Eier."
+    },
+    {
+      "id": "ziege",
+      "text": "die Ziege",
+      "wen": "die Ziege",
+      "image": "1F410",
+      "merksatz": "Aus Ziegenmilch macht man Käse."
+    },
+    {
+      "id": "milch",
+      "text": "die Milch",
+      "wen": "die Milch",
+      "image": "1F95B",
+      "merksatz": "Milch kommt von der Kuh."
+    },
+    {
+      "id": "ei",
+      "text": "das Ei",
+      "wen": "das Ei",
+      "image": "1F95A",
+      "merksatz": "Eier legt das Huhn."
+    },
+    {
+      "id": "wolle",
+      "text": "die Wolle",
+      "wen": "die Wolle",
+      "image": "1F9F6",
+      "merksatz": "Wolle kommt vom Schaf."
+    },
+    {
+      "id": "honig",
+      "text": "der Honig",
+      "wen": "den Honig",
+      "image": "1F36F",
+      "merksatz": "Honig machen die Bienen."
+    },
+    {
+      "id": "kaese",
+      "text": "der Käse",
+      "wen": "den Käse",
+      "image": "1F9C0",
+      "merksatz": "Käse macht man aus Milch."
+    },
+    {
+      "id": "feuerwehr",
+      "text": "die Feuerwehr",
+      "wen": "die Feuerwehr",
+      "image": "1F9D1-200D-1F692",
+      "merksatz": "Die Feuerwehr löscht Feuer und hilft bei Unfällen."
+    },
+    {
+      "id": "polizei",
+      "text": "die Polizei",
+      "wen": "die Polizei",
+      "image": "1F46E",
+      "merksatz": "Die Polizei hilft und sorgt für Sicherheit. Notruf 110."
+    },
+    {
+      "id": "aerztin",
+      "text": "die Ärztin",
+      "wen": "die Ärztin",
+      "image": "1F9D1-200D-2695-FE0F",
+      "merksatz": "Die Ärztin hilft, wenn wir krank sind."
+    },
+    {
+      "id": "landwirt",
+      "text": "der Landwirt",
+      "wen": "den Landwirt",
+      "image": "1F9D1-200D-1F33E",
+      "merksatz": "Der Landwirt arbeitet auf dem Bauernhof."
+    },
+    {
+      "id": "koechin",
+      "text": "die Köchin",
+      "wen": "die Köchin",
+      "image": "1F9D1-200D-1F373",
+      "merksatz": "Die Köchin kocht in der Küche."
+    },
+    {
+      "id": "lehrer",
+      "text": "der Lehrer",
+      "wen": "den Lehrer",
+      "image": "1F9D1-200D-1F3EB",
+      "merksatz": "Der Lehrer arbeitet in der Schule."
+    },
+    {
+      "id": "mechanikerin",
+      "text": "die Mechanikerin",
+      "wen": "die Mechanikerin",
+      "image": "1F9D1-200D-1F527",
+      "merksatz": "Die Mechanikerin repariert Autos."
+    },
+    {
+      "id": "bauarbeiter",
+      "text": "der Bauarbeiter",
+      "wen": "den Bauarbeiter",
+      "image": "1F477",
+      "merksatz": "Der Bauarbeiter baut Häuser und Straßen."
+    },
+    {
+      "id": "schere",
+      "text": "die Schere",
+      "wen": "die Schere",
+      "image": "2702",
+      "merksatz": "Mit der Schere schneiden wir."
+    },
+    {
+      "id": "hammer",
+      "text": "der Hammer",
+      "wen": "den Hammer",
+      "image": "1F528",
+      "merksatz": "Mit dem Hammer schlagen wir Nägel ein."
+    },
+    {
+      "id": "saege",
+      "text": "die Säge",
+      "wen": "die Säge",
+      "image": "1FA9A",
+      "merksatz": "Mit der Säge sägen wir Holz."
+    },
+    {
+      "id": "schraubenzieher",
+      "text": "der Schraubenzieher",
+      "wen": "den Schraubenzieher",
+      "image": "1FA9B",
+      "merksatz": "Mit dem Schraubenzieher drehen wir Schrauben."
+    },
+    {
+      "id": "lineal",
+      "text": "das Lineal",
+      "wen": "das Lineal",
+      "image": "1F4CF",
+      "merksatz": "Mit dem Lineal messen wir und ziehen gerade Striche."
+    },
+    {
+      "id": "papier",
+      "text": "das Papier",
+      "wen": "das Papier",
+      "image": "1F4C4",
+      "merksatz": "Papier kann man schneiden."
+    },
+    {
+      "id": "nagel",
+      "text": "die Schraube",
+      "wen": "die Schraube",
+      "image": "1F529",
+      "merksatz": "Eine Schraube dreht man mit dem Schraubenzieher."
+    },
+    {
+      "id": "holz",
+      "text": "das Holz",
+      "wen": "das Holz",
+      "image": "1FAB5",
+      "merksatz": "Holz sägt man mit der Säge."
+    },
+    {
+      "id": "feuerloescher",
+      "text": "der Feuerlöscher",
+      "wen": "den Feuerlöscher",
+      "image": "1F9EF",
+      "merksatz": "Mit dem Feuerlöscher löscht man kleine Feuer."
+    },
+    {
+      "id": "stethoskop",
+      "text": "das Stethoskop",
+      "wen": "das Stethoskop",
+      "image": "1FA7A",
+      "merksatz": "Mit dem Stethoskop hört die Ärztin das Herz ab."
+    },
+    {
+      "id": "pfanne",
+      "text": "die Pfanne",
+      "wen": "die Pfanne",
+      "image": "1F373",
+      "merksatz": "In der Pfanne brät man Essen."
+    },
+    {
+      "id": "traktor",
+      "text": "der Traktor",
+      "wen": "den Traktor",
+      "image": "1F69C",
+      "merksatz": "Mit dem Traktor arbeitet der Landwirt auf dem Feld."
+    },
+    {
+      "id": "polizeiauto",
+      "text": "das Polizeiauto",
+      "wen": "das Polizeiauto",
+      "image": "1F693",
+      "merksatz": "Mit dem Polizeiauto fährt die Polizei."
+    },
+    {
+      "id": "ampel-rot",
+      "text": "die rote Ampel",
+      "wen": "die rote Ampel",
+      "image": "fibel-ampel-rot",
+      "merksatz": "Bei Rot bleibst du stehen, auch wenn kein Auto kommt."
+    },
+    {
+      "id": "ampel-gruen",
+      "text": "die grüne Ampel",
+      "wen": "die grüne Ampel",
+      "image": "fibel-ampel-gruen",
+      "merksatz": "Bei Grün darfst du gehen. Schau vorher trotzdem nach links und rechts."
+    },
+    {
+      "id": "zebrastreifen",
+      "text": "der Zebrastreifen",
+      "wen": "den Zebrastreifen",
+      "image": "fibel-zebrastreifen",
+      "merksatz": "Am Zebrastreifen gehst du erst los, wenn die Autos stehen."
+    },
+    {
+      "id": "schild-ueberweg",
+      "text": "das Schild für den Zebrastreifen",
+      "wen": "das Schild für den Zebrastreifen",
+      "image": "fibel-schild-ueberweg",
+      "merksatz": "Dieses Schild zeigt: Hier ist ein Zebrastreifen."
+    },
+    {
+      "id": "schild-gehweg",
+      "text": "das Schild für den Gehweg",
+      "wen": "das Schild für den Gehweg",
+      "image": "fibel-schild-gehweg",
+      "merksatz": "Dieses Schild zeigt: Hier ist ein Weg für Fußgänger."
+    },
+    {
+      "id": "schild-kinder",
+      "text": "das Schild mit den Kindern",
+      "wen": "das Schild mit den Kindern",
+      "image": "1F6B8",
+      "merksatz": "Dieses Schild warnt Autofahrer: Achtung, hier sind Kinder."
+    },
+    {
+      "id": "bus",
+      "text": "der Bus",
+      "wen": "den Bus",
+      "image": "1F68C",
+      "merksatz": "Der Bus hält an der Haltestelle."
+    },
+    {
+      "id": "fahrrad",
+      "text": "das Fahrrad",
+      "wen": "das Fahrrad",
+      "image": "1F6B2",
+      "merksatz": "Beim Fahrradfahren trägst du einen Helm."
+    },
+    {
+      "id": "roller",
+      "text": "der Roller",
+      "wen": "den Roller",
+      "image": "1F6F4",
+      "merksatz": "Beim Rollerfahren trägst du einen Helm."
+    },
+    {
+      "id": "auto",
+      "text": "das Auto",
+      "wen": "das Auto",
+      "image": "1F697",
+      "merksatz": "Ein Auto braucht einen langen Weg, bis es anhält."
+    },
+    {
+      "id": "zug",
+      "text": "der Zug",
+      "wen": "den Zug",
+      "image": "1F686",
+      "merksatz": "Der Zug fährt auf Schienen."
+    },
+    {
+      "id": "strassenbahn",
+      "text": "die Straßenbahn",
+      "wen": "die Straßenbahn",
+      "image": "1F68B",
+      "merksatz": "Die Straßenbahn fährt auf Schienen durch die Stadt."
+    },
+    {
+      "id": "ubahn",
+      "text": "die U-Bahn",
+      "wen": "die U-Bahn",
+      "image": "1F687",
+      "merksatz": "Die U-Bahn fährt unter der Erde."
+    },
+    {
+      "id": "dampflok",
+      "text": "die Dampflok",
+      "wen": "die Dampflok",
+      "image": "1F682",
+      "merksatz": "Früher fuhren Züge mit Dampf."
+    },
+    {
+      "id": "ball",
+      "text": "der Ball",
+      "wen": "den Ball",
+      "image": "26BD",
+      "merksatz": "Rollt ein Ball auf die Straße, bleibst du stehen."
+    },
+    {
+      "id": "warnweste",
+      "text": "die Warnweste",
+      "wen": "die Warnweste",
+      "image": "1F9BA",
+      "merksatz": "Eine Warnweste leuchtet hell, wenn Licht darauf fällt."
+    },
+    {
+      "id": "taschenlampe",
+      "text": "die Taschenlampe",
+      "wen": "die Taschenlampe",
+      "image": "1F526",
+      "merksatz": "Mit einer Taschenlampe sehen dich andere im Dunkeln."
+    },
+    {
+      "id": "reflektor",
+      "text": "der Reflektor",
+      "wen": "den Reflektor",
+      "image": "fibel-reflektor",
+      "merksatz": "Ein Reflektor leuchtet hell, wenn Autolicht darauf fällt."
+    },
+    {
+      "id": "jacke-hell",
+      "text": "die helle Jacke",
+      "wen": "die helle Jacke",
+      "image": "fibel-jacke-hell",
+      "merksatz": "Eine helle Jacke sieht man im Dunkeln gut."
+    },
+    {
+      "id": "jacke-dunkel",
+      "text": "die dunkle Jacke",
+      "wen": "die dunkle Jacke",
+      "image": "fibel-jacke-dunkel",
+      "merksatz": "Eine dunkle Jacke sieht man im Dunkeln schlecht."
+    },
+    {
+      "id": "wasser",
+      "text": "das Wasser",
+      "wen": "das Wasser",
+      "image": "1F4A7",
+      "merksatz": "Wasser ist das beste Getränk bei Durst."
+    },
+    {
+      "id": "brot",
+      "text": "das Brot",
+      "wen": "das Brot",
+      "image": "1F35E",
+      "merksatz": "Brot macht lange satt."
+    },
+    {
+      "id": "haehnchen",
+      "text": "das Hähnchen",
+      "wen": "das Hähnchen",
+      "image": "1F357",
+      "merksatz": "Fleisch isst man nur manchmal."
+    },
+    {
+      "id": "fruehstuecksei",
+      "text": "das Ei",
+      "wen": "das Ei",
+      "image": "1F95A",
+      "merksatz": "Ein Ei isst man nur manchmal."
+    },
+    {
+      "id": "schokolade",
+      "text": "die Schokolade",
+      "wen": "die Schokolade",
+      "image": "1F36B",
+      "merksatz": "Süßes isst man nur selten."
+    },
+    {
+      "id": "lolli",
+      "text": "der Lolli",
+      "wen": "den Lolli",
+      "image": "1F36D",
+      "merksatz": "Zucker schadet den Zähnen."
+    },
+    {
+      "id": "pommes",
+      "text": "die Pommes",
+      "wen": "die Pommes",
+      "image": "1F35F",
+      "merksatz": "Pommes sind fettig. Die gibt es nur selten."
+    },
+    {
+      "id": "kuchen",
+      "text": "der Kuchen",
+      "wen": "den Kuchen",
+      "image": "1F370",
+      "merksatz": "Kuchen ist süß. Den gibt es nur selten."
+    },
+    {
+      "id": "limo",
+      "text": "die Limo",
+      "wen": "die Limo",
+      "image": "1F964",
+      "merksatz": "In Limo ist viel Zucker. Trink lieber Wasser."
+    },
+    {
+      "id": "zahnbuerste",
+      "text": "die Zahnbürste",
+      "wen": "die Zahnbürste",
+      "image": "1FAA5",
+      "merksatz": "Zähne putzt du morgens und abends."
+    },
+    {
+      "id": "zahn",
+      "text": "der Zahn",
+      "wen": "den Zahn",
+      "image": "1F9B7",
+      "merksatz": "Zucker schadet den Zähnen."
+    },
+    {
+      "id": "seife",
+      "text": "die Seife",
+      "wen": "die Seife",
+      "image": "1F9FC",
+      "merksatz": "Mit Seife werden die Hände sauber."
+    },
+    {
+      "id": "froh",
+      "text": "das fröhliche Gesicht",
+      "wen": "das fröhliche Gesicht",
+      "image": "1F600",
+      "merksatz": "Wer sich freut, lacht."
+    },
+    {
+      "id": "traurig",
+      "text": "das traurige Gesicht",
+      "wen": "das traurige Gesicht",
+      "image": "1F622",
+      "merksatz": "Wer traurig ist, weint manchmal. Dann hilft Trost."
+    },
+    {
+      "id": "wuetend",
+      "text": "das wütende Gesicht",
+      "wen": "das wütende Gesicht",
+      "image": "1F621",
+      "merksatz": "Wer wütend ist, kann tief durchatmen."
+    },
+    {
+      "id": "aengstlich",
+      "text": "das ängstliche Gesicht",
+      "wen": "das ängstliche Gesicht",
+      "image": "1F628",
+      "merksatz": "Wer Angst hat, sucht sich Hilfe bei einem Erwachsenen."
+    },
+    {
+      "id": "ueberrascht",
+      "text": "das überraschte Gesicht",
+      "wen": "das überraschte Gesicht",
+      "image": "1F632",
+      "merksatz": "Wer überrascht ist, macht große Augen."
+    },
+    {
+      "id": "muede",
+      "text": "das müde Gesicht",
+      "wen": "das müde Gesicht",
+      "image": "1F634",
+      "merksatz": "Wer müde ist, braucht Schlaf."
+    },
+    {
+      "id": "geschenk",
+      "text": "das Geschenk",
+      "wen": "das Geschenk",
+      "image": "1F381",
+      "merksatz": "Über ein Geschenk freut man sich."
+    },
+    {
+      "id": "luftballon",
+      "text": "der Luftballon",
+      "wen": "den Luftballon",
+      "image": "1F388",
+      "merksatz": "Fliegt der Luftballon weg, ist man traurig."
+    },
+    {
+      "id": "zeitung",
+      "text": "die Zeitung",
+      "wen": "die Zeitung",
+      "image": "1F4F0",
+      "merksatz": "Zeitungen gehören ins Altpapier."
+    },
+    {
+      "id": "karton",
+      "text": "der Karton",
+      "wen": "den Karton",
+      "image": "1F4E6",
+      "merksatz": "Kartons gehören ins Altpapier."
+    },
+    {
+      "id": "dose",
+      "text": "die Dose",
+      "wen": "die Dose",
+      "image": "1F96B",
+      "merksatz": "Dosen sind Verpackung. Sie gehören in die Gelbe Tonne."
+    },
+    {
+      "id": "saftkarton",
+      "text": "der Saftkarton",
+      "wen": "den Saftkarton",
+      "image": "1F9C3",
+      "merksatz": "Saftkartons sind Verpackung. Sie gehören in die Gelbe Tonne."
+    },
+    {
+      "id": "plastikflasche",
+      "text": "die Plastikflasche",
+      "wen": "die Plastikflasche",
+      "image": "1F9F4",
+      "merksatz": "Plastikverpackungen gehören in die Gelbe Tonne."
+    },
+    {
+      "id": "bananenschale",
+      "text": "die Bananenschale",
+      "wen": "die Bananenschale",
+      "image": "1F34C",
+      "merksatz": "Bananenschalen gehören in die Biotonne."
+    },
+    {
+      "id": "eierschalen",
+      "text": "die Eierschalen",
+      "wen": "die Eierschalen",
+      "image": "1F95A",
+      "merksatz": "Eierschalen gehören in die Biotonne."
+    },
+    {
+      "id": "laub",
+      "text": "das Laub",
+      "wen": "das Laub",
+      "image": "1F342",
+      "merksatz": "Laub gehört in die Biotonne oder auf den Kompost."
+    },
+    {
+      "id": "marmeladenglas",
+      "text": "das Marmeladenglas",
+      "wen": "das Marmeladenglas",
+      "image": "1FAD9",
+      "merksatz": "Leere Gläser kommen in den Glascontainer."
+    },
+    {
+      "id": "glasflasche",
+      "text": "die Glasflasche",
+      "wen": "die Glasflasche",
+      "image": "1F37E",
+      "merksatz": "Glasflaschen ohne Pfand kommen in den Glascontainer."
+    },
+    {
+      "id": "alte-zahnbuerste",
+      "text": "die alte Zahnbürste",
+      "wen": "die alte Zahnbürste",
+      "image": "1FAA5",
+      "merksatz": "Eine alte Zahnbürste gehört in den Restmüll."
+    },
+    {
+      "id": "schwamm",
+      "text": "der alte Schwamm",
+      "wen": "den alten Schwamm",
+      "image": "1F9FD",
+      "merksatz": "Ein alter Schwamm gehört in den Restmüll."
+    },
+    {
+      "id": "batterie",
+      "text": "die Batterie",
+      "wen": "die Batterie",
+      "image": "1F50B",
+      "merksatz": "Alte Batterien kommen in die Sammelbox im Laden."
+    },
+    {
+      "id": "brotdose",
+      "text": "die Brotdose",
+      "wen": "die Brotdose",
+      "image": "1F371",
+      "merksatz": "Eine Brotdose kann man jeden Tag wieder benutzen."
+    },
+    {
+      "id": "muelleimer",
+      "text": "der Mülleimer",
+      "wen": "den Mülleimer",
+      "image": "1F5D1",
+      "merksatz": "Müll gehört in den Mülleimer, nie in die Natur."
+    },
+    {
+      "id": "pferd",
+      "text": "das Pferd",
+      "wen": "das Pferd",
+      "image": "1F40E",
+      "merksatz": "Pferde gibt es wirklich."
+    },
+    {
+      "id": "elefant",
+      "text": "der Elefant",
+      "wen": "den Elefanten",
+      "image": "1F418",
+      "merksatz": "Elefanten leben heute in Afrika und Asien."
+    },
+    {
+      "id": "giraffe",
+      "text": "die Giraffe",
+      "wen": "die Giraffe",
+      "image": "1F992",
+      "merksatz": "Giraffen leben heute in Afrika."
+    },
+    {
+      "id": "dinosaurier",
+      "text": "der Dinosaurier",
+      "wen": "den Dinosaurier",
+      "image": "1F996",
+      "merksatz": "Dinosaurier lebten vor sehr langer Zeit. Heute gibt es sie nicht mehr."
+    },
+    {
+      "id": "langhals",
+      "text": "der Langhals-Dinosaurier",
+      "wen": "den Langhals-Dinosaurier",
+      "image": "1F995",
+      "merksatz": "Dinosaurier kennen wir von ihren Knochen."
+    },
+    {
+      "id": "mammut",
+      "text": "das Mammut",
+      "wen": "das Mammut",
+      "image": "1F9A3",
+      "merksatz": "Mammuts lebten früher in der Eiszeit."
+    },
+    {
+      "id": "einhorn",
+      "text": "das Einhorn",
+      "wen": "das Einhorn",
+      "image": "1F984",
+      "merksatz": "Einhörner gibt es nur in Geschichten."
+    },
+    {
+      "id": "drache",
+      "text": "der Drache",
+      "wen": "den Drachen",
+      "image": "1F409",
+      "merksatz": "Drachen gibt es nur in Märchen."
+    },
+    {
+      "id": "meerjungfrau",
+      "text": "die Meerjungfrau",
+      "wen": "die Meerjungfrau",
+      "image": "1F9DC-200D-2640-FE0F",
+      "merksatz": "Meerjungfrauen gibt es nur in Geschichten."
+    },
+    {
+      "id": "fee",
+      "text": "die Fee",
+      "wen": "die Fee",
+      "image": "1F9DA",
+      "merksatz": "Feen gibt es nur in Märchen."
+    },
+    {
+      "id": "gespenst",
+      "text": "das Gespenst",
+      "wen": "das Gespenst",
+      "image": "1F47B",
+      "merksatz": "Gespenster gibt es nicht. Sie sind ausgedacht."
+    },
+    {
+      "id": "gluehbirne",
+      "text": "die Glühbirne",
+      "wen": "die Glühbirne",
+      "image": "1F4A1",
+      "merksatz": "Heute machen wir Licht mit Strom."
+    },
+    {
+      "id": "kerze",
+      "text": "die Kerze",
+      "wen": "die Kerze",
+      "image": "1F56F",
+      "merksatz": "Früher machte man Licht mit Kerzen."
+    },
+    {
+      "id": "handy",
+      "text": "das Handy",
+      "wen": "das Handy",
+      "image": "1F4F1",
+      "merksatz": "Heute telefonieren viele mit dem Handy."
+    },
+    {
+      "id": "telefon",
+      "text": "das alte Telefon",
+      "wen": "das alte Telefon",
+      "image": "260E",
+      "merksatz": "Früher hing das Telefon an einem Kabel und stand zu Hause."
+    },
+    {
+      "id": "kutschpferd",
+      "text": "das Pferd",
+      "wen": "das Pferd",
+      "image": "1F40E",
+      "merksatz": "Früher zogen Pferde die Kutschen."
+    },
+    {
+      "id": "radio",
+      "text": "das Radio",
+      "wen": "das Radio",
+      "image": "1F4FB",
+      "merksatz": "Bevor es Fernseher gab, hörte man Radio."
+    },
+    {
+      "id": "fernseher",
+      "text": "der Fernseher",
+      "wen": "den Fernseher",
+      "image": "1F4FA",
+      "merksatz": "Fernseher gibt es seit ungefähr 70 Jahren."
+    },
+    {
+      "id": "computer",
+      "text": "der Computer",
+      "wen": "den Computer",
+      "image": "1F4BB",
+      "merksatz": "Computer gibt es noch nicht so lange."
+    },
+    {
+      "id": "oben-tisch",
+      "text": "der Tisch von oben",
+      "wen": "den Tisch von oben",
+      "image": "fibel-oben-tisch",
+      "merksatz": "Von oben siehst du die Tischplatte und die Stühle."
+    },
+    {
+      "id": "oben-tasse",
+      "text": "die Tasse von oben",
+      "wen": "die Tasse von oben",
+      "image": "fibel-oben-tasse",
+      "merksatz": "Von oben ist eine Tasse rund."
+    },
+    {
+      "id": "oben-bett",
+      "text": "das Bett von oben",
+      "wen": "das Bett von oben",
+      "image": "fibel-oben-bett",
+      "merksatz": "Von oben siehst du die Decke und das Kissen."
+    },
+    {
+      "id": "oben-auto",
+      "text": "das Auto von oben",
+      "wen": "das Auto von oben",
+      "image": "fibel-oben-auto",
+      "merksatz": "Von oben siehst du das Dach vom Auto."
+    },
+    {
+      "id": "oben-baum",
+      "text": "der Baum von oben",
+      "wen": "den Baum von oben",
+      "image": "fibel-oben-baum",
+      "merksatz": "Von oben siehst du nur die Krone vom Baum."
+    },
+    {
+      "id": "oben-haus",
+      "text": "das Haus von oben",
+      "wen": "das Haus von oben",
+      "image": "fibel-oben-haus",
+      "merksatz": "Von oben siehst du das Dach vom Haus."
+    },
+    {
+      "id": "tisch",
+      "text": "der Tisch",
+      "wen": "den Tisch",
+      "image": "fibel-tisch",
+      "merksatz": "Am Tisch sitzen wir beim Essen."
+    },
+    {
+      "id": "tasse",
+      "text": "die Tasse",
+      "wen": "die Tasse",
+      "image": "2615",
+      "merksatz": "Aus der Tasse trinken wir."
+    },
+    {
+      "id": "bett",
+      "text": "das Bett",
+      "wen": "das Bett",
+      "image": "1F6CF",
+      "merksatz": "Im Bett schlafen wir."
+    },
+    {
+      "id": "burg",
+      "text": "die Burg",
+      "wen": "die Burg",
+      "image": "1F3F0",
+      "merksatz": "Burgen wurden früher mit dicken Mauern gebaut."
+    },
+    {
+      "id": "kirche",
+      "text": "die Kirche",
+      "wen": "die Kirche",
+      "image": "26EA",
+      "merksatz": "Viele Kirchen haben einen hohen Turm."
+    },
+    {
+      "id": "bruecke",
+      "text": "die Brücke",
+      "wen": "die Brücke",
+      "image": "1F309",
+      "merksatz": "Über eine Brücke kommt man über einen Fluss."
+    },
+    {
+      "id": "ziegel",
+      "text": "die Ziegelsteine",
+      "wen": "die Ziegelsteine",
+      "image": "1F9F1",
+      "merksatz": "Aus Ziegelsteinen baut man Häuser."
+    },
+    {
+      "id": "kran",
+      "text": "der Kran",
+      "wen": "den Kran",
+      "image": "1F3D7",
+      "merksatz": "Auf der Baustelle hebt ein Kran schwere Teile."
+    },
+    {
+      "id": "schule",
+      "text": "die Schule",
+      "wen": "die Schule",
+      "image": "1F3EB",
+      "merksatz": "In die Schule gehen wir zum Lernen."
+    },
+    {
+      "id": "kerze-brennt",
+      "text": "die brennende Kerze",
+      "wen": "die brennende Kerze",
+      "image": "1F56F",
+      "merksatz": "Eine brennende Kerze nie allein lassen."
+    },
+    {
+      "id": "messer",
+      "text": "das Messer",
+      "wen": "das Messer",
+      "image": "1F52A",
+      "merksatz": "Mit einem Messer schneidet man. Vorsicht, es ist scharf!"
+    },
+    {
+      "id": "tabletten",
+      "text": "die Tabletten",
+      "wen": "die Tabletten",
+      "image": "1F48A",
+      "merksatz": "Tabletten nimmst du nur, wenn ein Erwachsener sie dir gibt."
+    },
+    {
+      "id": "teddy",
+      "text": "der Teddy",
+      "wen": "den Teddy",
+      "image": "1F9F8",
+      "merksatz": "Mit dem Teddy kannst du ohne Gefahr spielen."
+    },
+    {
+      "id": "feuer",
+      "text": "das Feuer",
+      "wen": "das Feuer",
+      "image": "1F525",
+      "merksatz": "Wenn es brennt: raus, Tür zu und einen Erwachsenen rufen."
+    },
+    {
+      "id": "stein-hsu",
+      "text": "der Stein",
+      "wen": "den Stein",
+      "image": "1FAA8",
+      "merksatz": "Steine sind hart und schwer. Sie gehen im Wasser unter."
+    },
+    {
+      "id": "loeffel",
+      "text": "der Löffel",
+      "wen": "den Löffel",
+      "image": "1F944",
+      "merksatz": "Viele Löffel sind aus Metall."
+    },
+    {
+      "id": "muenze",
+      "text": "die Münze",
+      "wen": "die Münze",
+      "image": "1FA99",
+      "merksatz": "Münzen sind aus Metall."
+    },
+    {
+      "id": "magnet",
+      "text": "der Magnet",
+      "wen": "den Magneten",
+      "image": "1F9F2",
+      "merksatz": "Ein Magnet zieht Dinge aus Eisen an."
+    },
+    {
+      "id": "bueroklammer",
+      "text": "die Büroklammer",
+      "wen": "die Büroklammer",
+      "image": "1F4CE",
+      "merksatz": "Eine Büroklammer ist aus Eisen. Der Magnet zieht sie an."
+    },
+    {
+      "id": "bleistift",
+      "text": "der Bleistift",
+      "wen": "den Bleistift",
+      "image": "270F",
+      "merksatz": "Ein Bleistift ist aus Holz."
+    },
+    {
+      "id": "holzstuhl",
+      "text": "der Holzstuhl",
+      "wen": "den Holzstuhl",
+      "image": "1FA91",
+      "merksatz": "Viele Stühle sind aus Holz."
+    },
+    {
+      "id": "herbstblatt",
+      "text": "das Blatt",
+      "wen": "das Blatt",
+      "image": "1F343",
+      "merksatz": "Ein Blatt ist leicht und schwimmt."
+    },
+    {
+      "id": "baeckerin",
+      "text": "die Bäckerin",
+      "wen": "die Bäckerin",
+      "image": "1F35E",
+      "merksatz": "Die Bäckerin backt Brot und Brezen."
+    },
+    {
+      "id": "zahnaerztin",
+      "text": "die Zahnärztin",
+      "wen": "die Zahnärztin",
+      "image": "1F9B7",
+      "merksatz": "Die Zahnärztin kümmert sich um unsere Zähne."
+    },
+    {
+      "id": "apothekerin",
+      "text": "die Apothekerin",
+      "wen": "die Apothekerin",
+      "image": "1F3E5",
+      "merksatz": "Die Apothekerin gibt Medikamente aus."
+    },
+    {
+      "id": "schreinerin",
+      "text": "die Schreinerin",
+      "wen": "die Schreinerin",
+      "image": "1FAB5",
+      "merksatz": "Die Schreinerin baut Möbel aus Holz."
+    },
+    {
+      "id": "informatikerin",
+      "text": "die Informatikerin",
+      "wen": "die Informatikerin",
+      "image": "1F9D1-200D-1F4BB",
+      "merksatz": "Die Informatikerin schreibt Programme für Computer."
+    },
+    {
+      "id": "forscherin",
+      "text": "die Forscherin",
+      "wen": "die Forscherin",
+      "image": "1F9D1-200D-1F52C",
+      "merksatz": "Die Forscherin will herausfinden, wie die Welt funktioniert."
+    },
+    {
+      "id": "reh",
+      "text": "das Reh",
+      "wen": "das Reh",
+      "image": "1F98C",
+      "merksatz": "Rehe fressen Gras, Kräuter und Knospen. Sie sind Pflanzenfresser."
+    },
+    {
+      "id": "wildschwein",
+      "text": "das Wildschwein",
+      "wen": "das Wildschwein",
+      "image": "1F417",
+      "merksatz": "Wildschweine wühlen mit der Schnauze im Boden. Sie fressen fast alles."
+    },
+    {
+      "id": "dachs",
+      "text": "der Dachs",
+      "wen": "den Dachs",
+      "image": "1F9A1",
+      "merksatz": "Der Dachs gräbt sich einen Bau unter der Erde. Er kommt nachts heraus."
+    },
+    {
+      "id": "fuchs",
+      "text": "der Fuchs",
+      "wen": "den Fuchs",
+      "image": "1F98A",
+      "merksatz": "Der Fuchs jagt Mäuse, frisst aber auch Beeren und Obst."
+    },
+    {
+      "id": "nadelbaum",
+      "text": "der Nadelbaum",
+      "wen": "den Nadelbaum",
+      "image": "1F332",
+      "merksatz": "Nadelbäume wie Fichte und Tanne behalten im Winter ihre Nadeln."
+    },
+    {
+      "id": "laubbaum",
+      "text": "der Laubbaum",
+      "wen": "den Laubbaum",
+      "image": "1F333",
+      "merksatz": "Laubbäume wie Buche und Eiche verlieren im Herbst ihre Blätter."
+    },
+    {
+      "id": "wolf",
+      "text": "der Wolf",
+      "wen": "den Wolf",
+      "image": "1F43A",
+      "merksatz": "Wölfe leben in Rudeln und jagen gemeinsam."
+    },
+    {
+      "id": "frosch",
+      "text": "der Frosch",
+      "wen": "den Frosch",
+      "image": "1F438",
+      "merksatz": "Frösche leben im Wasser und an Land. Sie legen ihre Eier ins Wasser."
+    },
+    {
+      "id": "kaulquappe",
+      "text": "die Kaulquappe",
+      "wen": "die Kaulquappe",
+      "image": "fibel-kaulquappe",
+      "merksatz": "Kaulquappen leben im Wasser und atmen mit Kiemen. Später wachsen ihnen Beine."
+    },
+    {
+      "id": "kaefer-larve",
+      "text": "die Larve",
+      "wen": "die Larve",
+      "image": "fibel-kaefer-larve",
+      "merksatz": "Aus dem Ei des Marienkäfers schlüpft eine Larve. Sie frisst viele Blattläuse."
+    },
+    {
+      "id": "butter",
+      "text": "die Butter",
+      "wen": "die Butter",
+      "image": "1F9C8",
+      "merksatz": "Butter wird aus dem Rahm der Milch gemacht."
+    },
+    {
+      "id": "ananas",
+      "text": "die Ananas",
+      "wen": "die Ananas",
+      "image": "1F34D",
+      "merksatz": "Ananas wachsen in warmen Ländern und kommen mit dem Schiff zu uns."
+    },
+    {
+      "id": "dampf",
+      "text": "der Wasserdampf",
+      "wen": "den Wasserdampf",
+      "image": "2668",
+      "merksatz": "Wenn Wasser kocht, wird es zu Wasserdampf. Er ist ein Gas."
+    },
+    {
+      "id": "feuerwehrauto",
+      "text": "das Feuerwehrauto",
+      "wen": "das Feuerwehrauto",
+      "image": "1F692",
+      "merksatz": "Die Feuerwehr erreichst du unter der Nummer 112."
+    },
+    {
+      "id": "schutzbrille",
+      "text": "die Schutzbrille",
+      "wen": "die Schutzbrille",
+      "image": "1F97D",
+      "merksatz": "Eine Schutzbrille schützt die Augen beim Werken."
+    },
+    {
+      "id": "ente",
+      "text": "die Ente",
+      "wen": "die Ente",
+      "image": "1F986",
+      "merksatz": "Enten gründeln: Sie tauchen mit dem Kopf unter und suchen Pflanzen und kleine Tiere."
+    },
+    {
+      "id": "fisch-hsu",
+      "text": "der Fisch",
+      "wen": "den Fisch",
+      "image": "1F41F",
+      "merksatz": "Fische atmen mit Kiemen den Sauerstoff im Wasser."
+    },
+    {
+      "id": "seerose",
+      "text": "die Seerose",
+      "wen": "die Seerose",
+      "image": "1FAB7",
+      "merksatz": "Die Seerose wurzelt im Boden des Teiches, ihre Blätter schwimmen auf dem Wasser."
+    },
+    {
+      "id": "biber",
+      "text": "der Biber",
+      "wen": "den Biber",
+      "image": "1F9AB",
+      "merksatz": "Der Biber fällt mit seinen Zähnen Bäume und baut Dämme."
+    },
+    {
+      "id": "schwan",
+      "text": "der Schwan",
+      "wen": "den Schwan",
+      "image": "1F9A2",
+      "merksatz": "Schwäne fressen Wasserpflanzen."
+    },
+    {
+      "id": "muecke",
+      "text": "die Mücke",
+      "wen": "die Mücke",
+      "image": "1F99F",
+      "merksatz": "Mückenlarven leben im Wasser."
+    },
+    {
+      "id": "ringelnatter",
+      "text": "die Ringelnatter",
+      "wen": "die Ringelnatter",
+      "image": "1F40D",
+      "merksatz": "Die Ringelnatter ist ungiftig. Sie schwimmt gut und frisst Frösche."
+    },
+    {
+      "id": "kompass",
+      "text": "der Kompass",
+      "wen": "den Kompass",
+      "image": "1F9ED",
+      "merksatz": "Die Kompassnadel zeigt immer nach Norden."
+    },
+    {
+      "id": "landkarte",
+      "text": "die Landkarte",
+      "wen": "die Landkarte",
+      "image": "1F5FA",
+      "merksatz": "Auf einer Karte ist Norden meistens oben."
+    },
+    {
+      "id": "globus",
+      "text": "der Globus",
+      "wen": "den Globus",
+      "image": "1F30D",
+      "merksatz": "Ein Globus ist ein kleines Modell der Erde."
+    },
+    {
+      "id": "wegweiser",
+      "text": "der Wegweiser",
+      "wen": "den Wegweiser",
+      "image": "1F4CD",
+      "merksatz": "Ein Wegweiser zeigt die Richtung und oft auch die Entfernung."
+    },
+    {
+      "id": "fluss-hsu",
+      "text": "der Fluss",
+      "wen": "den Fluss",
+      "image": "1F30A",
+      "merksatz": "Große Flüsse in Bayern sind Donau, Main, Inn und Isar."
+    },
+    {
+      "id": "berg",
+      "text": "der Berg",
+      "wen": "den Berg",
+      "image": "26F0",
+      "merksatz": "Der höchste Berg Deutschlands ist die Zugspitze in Bayern."
+    },
+    {
+      "id": "donau",
+      "text": "die Donau",
+      "wen": "die Donau",
+      "image": "1F30A",
+      "merksatz": "Die Donau fließt von Westen nach Osten durch Bayern bis ins Schwarze Meer."
+    },
+    {
+      "id": "isar",
+      "text": "die Isar",
+      "wen": "die Isar",
+      "image": "1F30A",
+      "merksatz": "Die Isar fließt durch München."
+    },
+    {
+      "id": "main",
+      "text": "der Main",
+      "wen": "den Main",
+      "image": "1F30A",
+      "merksatz": "Der Main fließt durch Unterfranken, zum Beispiel durch Würzburg."
+    },
+    {
+      "id": "inn",
+      "text": "der Inn",
+      "wen": "den Inn",
+      "image": "1F30A",
+      "merksatz": "Der Inn kommt aus den Alpen und mündet bei Passau in die Donau."
+    },
+    {
+      "id": "zugspitze",
+      "text": "die Zugspitze",
+      "wen": "die Zugspitze",
+      "image": "1F3D4",
+      "merksatz": "Die Zugspitze ist fast 3000 Meter hoch."
+    },
+    {
+      "id": "alpen",
+      "text": "die Alpen",
+      "wen": "die Alpen",
+      "image": "1F3D4",
+      "merksatz": "Die Alpen liegen im Süden von Bayern."
+    },
+    {
+      "id": "bayerischer-wald",
+      "text": "der Bayerische Wald",
+      "wen": "den Bayerischen Wald",
+      "image": "26F0",
+      "merksatz": "Der Bayerische Wald ist ein Mittelgebirge im Osten von Bayern."
+    },
+    {
+      "id": "fichtelgebirge",
+      "text": "das Fichtelgebirge",
+      "wen": "das Fichtelgebirge",
+      "image": "26F0",
+      "merksatz": "Das Fichtelgebirge liegt in Oberfranken."
+    },
+    {
+      "id": "schild-vorfahrt-achten",
+      "text": "Vorfahrt achten",
+      "wen": "das Schild Vorfahrt achten",
+      "image": "fibel-schild-vorfahrt-achten",
+      "merksatz": "Bei diesem Schild musst du die anderen zuerst fahren lassen."
+    },
+    {
+      "id": "schild-stop",
+      "text": "das Stoppschild",
+      "wen": "das Stoppschild",
+      "image": "fibel-schild-stop",
+      "merksatz": "Beim Stoppschild hältst du ganz an und lässt die anderen fahren."
+    },
+    {
+      "id": "schild-vorfahrtstrasse",
+      "text": "die Vorfahrtstraße",
+      "wen": "das Schild Vorfahrtstraße",
+      "image": "fibel-schild-vorfahrtstrasse",
+      "merksatz": "Auf der Vorfahrtstraße hast du Vorfahrt an den nächsten Kreuzungen."
+    },
+    {
+      "id": "schild-radweg",
+      "text": "der Radweg",
+      "wen": "das Schild Radweg",
+      "image": "fibel-schild-radweg",
+      "merksatz": "Dieser Radweg muss benutzt werden."
+    },
+    {
+      "id": "schild-fahrrad-verboten",
+      "text": "Verbot für Fahrräder",
+      "wen": "das Schild Verbot für Fahrräder",
+      "image": "fibel-schild-fahrrad-verboten",
+      "merksatz": "Hier dürfen keine Fahrräder fahren."
+    },
+    {
+      "id": "klingel-rad",
+      "text": "die Klingel",
+      "wen": "die Klingel",
+      "image": "1F514",
+      "merksatz": "Mit der Klingel warnst du andere."
+    },
+    {
+      "id": "fahrradlicht",
+      "text": "das Licht",
+      "wen": "das Licht",
+      "image": "1F526",
+      "merksatz": "Vorne leuchtet ein weißes, hinten ein rotes Licht."
+    },
+    {
+      "id": "helm",
+      "text": "der Helm",
+      "wen": "den Helm",
+      "image": "26D1",
+      "merksatz": "Ein Helm schützt deinen Kopf bei einem Sturz."
+    },
+    {
+      "id": "wahlurne",
+      "text": "die Wahlurne",
+      "wen": "die Wahlurne",
+      "image": "1F5F3",
+      "merksatz": "Bei einer Wahl ist jede Stimme gleich viel wert."
+    },
+    {
+      "id": "pflaster-hsu",
+      "text": "das Pflaster",
+      "wen": "das Pflaster",
+      "image": "1FA79",
+      "merksatz": "Eine kleine Wunde deckt man mit einem Pflaster ab."
+    },
+    {
+      "id": "krankenwagen",
+      "text": "der Krankenwagen",
+      "wen": "den Krankenwagen",
+      "image": "1F691",
+      "merksatz": "Den Rettungsdienst rufst du unter der Nummer 112."
+    },
+    {
+      "id": "zahnrad-hsu",
+      "text": "das Zahnrad",
+      "wen": "das Zahnrad",
+      "image": "2699",
+      "merksatz": "Zahnräder übertragen eine Drehung."
+    },
+    {
+      "id": "roboter",
+      "text": "der Roboter",
+      "wen": "den Roboter",
+      "image": "1F916",
+      "merksatz": "Roboter sind Maschinen, die Arbeit nach einem Programm erledigen."
+    },
+    {
+      "id": "gluehbirne-strom",
+      "text": "die Glühbirne",
+      "wen": "die Glühbirne",
+      "image": "1F4A1",
+      "merksatz": "Eine Lampe leuchtet nur, wenn der Stromkreis geschlossen ist."
+    },
+    {
+      "id": "stecker",
+      "text": "der Stecker",
+      "wen": "den Stecker",
+      "image": "1F50C",
+      "merksatz": "Steckdosen sind gefährlich: Niemals etwas hineinstecken!"
+    }
+  ],
+  "themen": [
+    {
+      "id": "verkehr",
+      "title": "Sicher zu Fuß",
+      "icon": "🚦",
+      "term": 1,
+      "lehrplan": "HSU 1/2 5.3",
+      "quelle": "LehrplanPLUS HSU 1/2, 5.3 (sich als Fußgänger sicher verhalten); StVO § 25 (Fußgänger benutzen den Gehweg), § 26 (Fußgängerüberweg), § 37 (Lichtzeichen); Schulweg-Hinweise von DVR und Polizei",
+      "forscherauftrag": "Geht zusammen den Weg zur Schule oder zum Spielplatz. Bleibt an jedem Bordstein stehen und schaut gemeinsam: links, rechts, links.",
+      "erkennen": [
+        "ampel-rot",
+        "ampel-gruen",
+        "zebrastreifen",
+        "schild-ueberweg",
+        "schild-gehweg",
+        "bus",
+        "fahrrad",
+        "auto"
+      ],
+      "sortieren": [
+        {
+          "id": "schienen",
+          "frage": "Fährt das auf Schienen oder auf der Straße?",
+          "gruppen": [
+            {
+              "id": "schienen",
+              "title": "auf Schienen",
+              "image": "1F6E4"
+            },
+            {
+              "id": "strasse",
+              "title": "auf der Straße",
+              "image": "1F6E3"
+            }
+          ],
+          "zuordnung": {
+            "zug": "schienen",
+            "strassenbahn": "schienen",
+            "ubahn": "schienen",
+            "dampflok": "schienen",
+            "bus": "strasse",
+            "auto": "strasse",
+            "traktor": "strasse",
+            "polizeiauto": "strasse"
+          }
+        }
+      ],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Bei Rot bleibe ich stehen.",
+          "image": "fibel-ampel-rot",
+          "richtig": true,
+          "regel": "Bei Rot bleibst du immer stehen, auch wenn kein Auto kommt."
+        },
+        {
+          "text": "Bei Rot darf ich schnell über die Straße laufen, wenn kein Auto kommt.",
+          "image": "fibel-ampel-rot",
+          "richtig": false,
+          "regel": "Bei Rot bleibst du immer stehen, auch wenn kein Auto kommt."
+        },
+        {
+          "text": "Auch bei Grün schaue ich nach links und rechts, bevor ich gehe.",
+          "image": "fibel-ampel-gruen",
+          "richtig": true,
+          "regel": "Auch bei Grün schaust du, ob alle Autos stehen."
+        },
+        {
+          "text": "Am Zebrastreifen gehe ich erst los, wenn die Autos stehen.",
+          "image": "fibel-zebrastreifen",
+          "richtig": true,
+          "regel": "Am Zebrastreifen wartest du, bis die Autos stehen. Dann gehst du los."
+        },
+        {
+          "text": "Am Zebrastreifen renne ich los, ohne zu schauen.",
+          "image": "fibel-zebrastreifen",
+          "richtig": false,
+          "regel": "Am Zebrastreifen bleibst du am Bordstein stehen und schaust, ob die Autos halten."
+        },
+        {
+          "text": "Ich gehe auf dem Gehweg und nicht auf der Straße.",
+          "image": "fibel-schild-gehweg",
+          "richtig": true,
+          "regel": "Fußgänger gehen auf dem Gehweg."
+        },
+        {
+          "text": "Am Bordstein bleibe ich stehen und schaue: links, rechts, links.",
+          "image": "1F6B8",
+          "richtig": true,
+          "regel": "Am Bordstein bleibst du stehen und schaust: links, rechts, links."
+        },
+        {
+          "text": "Zwischen parkenden Autos laufe ich schnell über die Straße.",
+          "image": "1F697",
+          "richtig": false,
+          "regel": "Zwischen parkenden Autos sehen dich die Fahrer nicht. Geh lieber zur Ampel oder zum Zebrastreifen."
+        },
+        {
+          "text": "Rollt mein Ball auf die Straße, renne ich sofort hinterher.",
+          "image": "26BD",
+          "richtig": false,
+          "regel": "Bleib stehen! Ein Erwachsener holt den Ball."
+        },
+        {
+          "text": "Beim Rollerfahren trage ich einen Helm.",
+          "image": "1F6F4",
+          "richtig": true,
+          "regel": "Ein Helm schützt deinen Kopf."
+        }
+      ],
+      "ablaeufe": [],
+      "suchbilder": [
+        {
+          "id": "strasse",
+          "hintergrund": "strasse",
+          "stellen": [
+            {
+              "key": "zebra",
+              "box": [25, 80, 70, 110],
+              "form": "zebra"
+            },
+            {
+              "key": "ampel",
+              "box": [120, 6, 70, 258],
+              "form": "furt",
+              "bilder": [
+                {
+                  "image": "fibel-ampel-gruen",
+                  "x": 128,
+                  "y": 2,
+                  "size": 42
+                },
+                {
+                  "image": "fibel-ampel-gruen",
+                  "x": 128,
+                  "y": 226,
+                  "size": 42
+                }
+              ]
+            },
+            {
+              "key": "bus",
+              "box": [207, 74, 101, 68],
+              "bilder": [
+                {
+                  "image": "1F68C",
+                  "x": 212,
+                  "y": 68,
+                  "size": 80
+                }
+              ]
+            },
+            {
+              "key": "autos",
+              "box": [292, 128, 108, 70],
+              "bilder": [
+                {
+                  "image": "1F697",
+                  "x": 294,
+                  "y": 126,
+                  "size": 62
+                },
+                {
+                  "image": "1F697",
+                  "x": 346,
+                  "y": 126,
+                  "size": 62
+                }
+              ]
+            },
+            {
+              "key": "kind",
+              "box": [207, 186, 76, 84],
+              "bilder": [
+                {
+                  "image": "1F9D2",
+                  "x": 214,
+                  "y": 190,
+                  "size": 62
+                }
+              ]
+            },
+            {
+              "key": "baum",
+              "box": [312, 0, 86, 50],
+              "bilder": [
+                {
+                  "image": "1F333",
+                  "x": 330,
+                  "y": -5,
+                  "size": 50
+                }
+              ]
+            }
+          ],
+          "fragen": [
+            {
+              "frage": "Wo kannst du sicher über die Straße gehen?",
+              "richtig": ["zebra", "ampel"],
+              "regel": "Am Zebrastreifen und an der Ampel gehst du sicher über die Straße."
+            },
+            {
+              "frage": "Wo ist es gefährlich, über die Straße zu gehen?",
+              "richtig": ["bus", "autos"],
+              "regel": "Hinter einem Bus und zwischen parkenden Autos sehen dich die Fahrer nicht."
+            },
+            {
+              "frage": "Tippe auf den Zebrastreifen.",
+              "richtig": ["zebra"],
+              "regel": "Am Zebrastreifen wartest du, bis die Autos stehen."
+            },
+            {
+              "frage": "Tippe auf die Ampel.",
+              "richtig": ["ampel"],
+              "regel": "An der Ampel gehst du nur bei Grün."
+            },
+            {
+              "frage": "Das Kind will über die Straße. Wo bleibt es zuerst stehen?",
+              "richtig": ["kind"],
+              "regel": "Am Bordstein bleibst du stehen und schaust: links, rechts, links."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "obst-gemuese",
+      "title": "Obst und Gemüse",
+      "icon": "🍎",
+      "term": 1,
+      "lehrplan": "HSU 1/2 3.1, 2.1",
+      "quelle": "LehrplanPLUS HSU 1/2, 3.1 („ordnen heimische Obst- und Gemüsesorten den typischen Zeiträumen ihrer Reife zu“)",
+      "erkennen": [
+        "apfel",
+        "birne",
+        "kirsche",
+        "erdbeere",
+        "trauben",
+        "gurke",
+        "kartoffel",
+        "karotte",
+        "brokkoli",
+        "paprika",
+        "mais",
+        "zwiebel",
+        "banane"
+      ],
+      "sortieren": [
+        {
+          "id": "obst-oder-gemuese",
+          "frage": "Ist das Obst oder Gemüse?",
+          "gruppen": [
+            {
+              "id": "obst",
+              "title": "Obst",
+              "image": "1F34F"
+            },
+            {
+              "id": "gemuese",
+              "title": "Gemüse",
+              "image": "1F96C"
+            }
+          ],
+          "zuordnung": {
+            "apfel": "obst",
+            "birne": "obst",
+            "kirsche": "obst",
+            "erdbeere": "obst",
+            "trauben": "obst",
+            "banane": "obst",
+            "karotte": "gemuese",
+            "brokkoli": "gemuese",
+            "paprika": "gemuese",
+            "zwiebel": "gemuese",
+            "kartoffel": "gemuese",
+            "gurke": "gemuese"
+          }
+        },
+        {
+          "id": "erntezeit",
+          "frage": "Wann wird das reif?",
+          "gruppen": [
+            {
+              "id": "sommer",
+              "title": "im Sommer",
+              "image": "2600"
+            },
+            {
+              "id": "herbst",
+              "title": "im Herbst",
+              "image": "1F342"
+            }
+          ],
+          "zuordnung": {
+            "kirsche": "sommer",
+            "erdbeere": "sommer",
+            "gurke": "sommer",
+            "apfel": "herbst",
+            "birne": "herbst",
+            "trauben": "herbst",
+            "kastanie": "herbst"
+          },
+          "optionen": true
+        }
+      ],
+      "paare": [],
+      "ablaeufe": ["apfel"],
+      "forscherauftrag": "Geht zusammen auf den Markt oder in den Supermarkt: Welches Obst und Gemüse kommt gerade aus Deutschland?",
+      "aussagen": [],
+      "suchbilder": []
+    },
+    {
+      "id": "sinne",
+      "title": "Meine Sinne",
+      "icon": "👂",
+      "term": 1,
+      "lehrplan": "HSU 1/2 2.1",
+      "quelle": "LehrplanPLUS HSU 1/2, 2.1 („beschreiben die Bedeutung der Sinne“)",
+      "erkennen": ["auge", "ohr", "nase", "zunge", "hand"],
+      "sortieren": [],
+      "paare": [
+        {
+          "frage": "Womit hörst du die Glocke?",
+          "ziel": "glocke",
+          "richtig": "ohr",
+          "ablenker": ["auge", "nase", "zunge"]
+        },
+        {
+          "frage": "Womit riechst du die Rose?",
+          "ziel": "rose",
+          "richtig": "nase",
+          "ablenker": ["ohr", "zunge", "auge"]
+        },
+        {
+          "frage": "Womit siehst du den Regenbogen?",
+          "ziel": "regenbogen",
+          "richtig": "auge",
+          "ablenker": ["ohr", "nase", "zunge"]
+        },
+        {
+          "frage": "Womit schmeckst du das Eis?",
+          "ziel": "eis",
+          "richtig": "zunge",
+          "ablenker": ["ohr", "auge", "hand"]
+        },
+        {
+          "frage": "Womit schmeckst du, dass die Zitrone sauer ist?",
+          "ziel": "zitrone",
+          "richtig": "zunge",
+          "ablenker": ["ohr", "auge", "hand"]
+        },
+        {
+          "frage": "Womit fühlst du die Stacheln vom Igel?",
+          "ziel": "igel",
+          "richtig": "hand",
+          "ablenker": ["ohr", "zunge", "nase"]
+        },
+        {
+          "frage": "Womit hörst du die Musik?",
+          "ziel": "musik",
+          "richtig": "ohr",
+          "ablenker": ["auge", "nase", "hand"]
+        },
+        {
+          "frage": "Womit fühlst du, dass der Eiswürfel kalt ist?",
+          "ziel": "eiswuerfel",
+          "richtig": "hand",
+          "ablenker": ["ohr", "auge", "nase"]
+        },
+        {
+          "frage": "Womit siehst du den Mond?",
+          "ziel": "mond",
+          "richtig": "auge",
+          "ablenker": ["ohr", "nase", "zunge"]
+        }
+      ],
+      "ablaeufe": [],
+      "merke": "richtig",
+      "forscherauftrag": "Verbindet dem Kind die Augen und lasst es Dinge nur durch Fühlen, Riechen oder Schmecken erraten.",
+      "aussagen": [],
+      "suchbilder": []
+    },
+    {
+      "id": "sichtbar",
+      "title": "Gut sichtbar im Dunkeln",
+      "icon": "🔦",
+      "term": 1,
+      "lehrplan": "HSU 1/2 5.3",
+      "quelle": "LehrplanPLUS HSU 1/2, 5.3 (Bedeutung der Sichtbarkeit im Straßenverkehr); StVZO § 67 (Beleuchtung am Fahrrad); Hinweise von DVR und ADAC zur Sichtbarkeit",
+      "forscherauftrag": "Macht abends im dunklen Zimmer eine Taschenlampe an und leuchtet auf eine helle Jacke, eine dunkle Jacke und einen Reflektor. Was sieht man am besten?",
+      "erkennen": ["warnweste", "taschenlampe", "reflektor", "jacke-hell", "jacke-dunkel"],
+      "sortieren": [
+        {
+          "id": "sichtbar",
+          "frage": "Hilft das, damit dich Autofahrer im Dunkeln sehen?",
+          "gruppen": [
+            {
+              "id": "ja",
+              "title": "hilft",
+              "image": "1F44D"
+            },
+            {
+              "id": "nein",
+              "title": "hilft nicht",
+              "image": "1F44E"
+            }
+          ],
+          "zuordnung": {
+            "warnweste": "ja",
+            "taschenlampe": "ja",
+            "reflektor": "ja",
+            "jacke-hell": "ja",
+            "jacke-dunkel": "nein",
+            "sonnenbrille": "nein",
+            "kappe": "nein"
+          }
+        }
+      ],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Im Dunkeln sieht man helle Kleidung besser als dunkle.",
+          "image": "fibel-jacke-hell",
+          "richtig": true,
+          "regel": "Helle Kleidung sieht man im Dunkeln viel besser."
+        },
+        {
+          "text": "Eine dunkle Jacke sieht man nachts besonders gut.",
+          "image": "fibel-jacke-dunkel",
+          "richtig": false,
+          "regel": "Eine dunkle Jacke sieht man im Dunkeln schlecht. Zieh etwas Helles an."
+        },
+        {
+          "text": "Ein Reflektor leuchtet, wenn das Licht von einem Auto darauf fällt.",
+          "image": "fibel-reflektor",
+          "richtig": true,
+          "regel": "Reflektoren werfen das Licht zurück. So sieht dich der Autofahrer."
+        },
+        {
+          "text": "Eine Warnweste hilft, dass Autofahrer mich sehen.",
+          "image": "1F9BA",
+          "richtig": true,
+          "regel": "Mit einer Warnweste sieht man dich schon von weitem."
+        },
+        {
+          "text": "Mit einer Sonnenbrille sieht man mich im Dunkeln besser.",
+          "image": "1F576",
+          "richtig": false,
+          "regel": "Eine Sonnenbrille hilft nicht im Dunkeln. Helle Kleidung und Reflektoren helfen."
+        },
+        {
+          "text": "Ein Fahrrad braucht im Dunkeln Licht vorne und hinten.",
+          "image": "1F6B2",
+          "richtig": true,
+          "regel": "Am Fahrrad gehört vorne ein weißes und hinten ein rotes Licht."
+        }
+      ],
+      "ablaeufe": [],
+      "suchbilder": []
+    },
+    {
+      "id": "jahreszeiten",
+      "title": "Zeit und Jahreszeiten",
+      "icon": "🍂",
+      "term": 1,
+      "lehrplan": "HSU 1/2 4.1",
+      "quelle": "LehrplanPLUS HSU 1/2, 4.1 (Tagesablauf und Jahresablauf)",
+      "erkennen": [],
+      "sortieren": [
+        {
+          "id": "jahreszeit",
+          "frage": "Zu welcher Jahreszeit passt das?",
+          "gruppen": [
+            {
+              "id": "fruehling",
+              "title": "im Frühling",
+              "image": "1F338"
+            },
+            {
+              "id": "sommer",
+              "title": "im Sommer",
+              "image": "2600"
+            },
+            {
+              "id": "herbst",
+              "title": "im Herbst",
+              "image": "1F342"
+            },
+            {
+              "id": "winter",
+              "title": "im Winter",
+              "image": "2744"
+            }
+          ],
+          "zuordnung": {
+            "schneemann": "winter",
+            "schlitten": "winter",
+            "handschuhe": "winter",
+            "badeanzug": "sommer",
+            "sonnenbrille": "sommer",
+            "eis": "sommer",
+            "drachen": "herbst",
+            "kastanie": "herbst",
+            "pilz": "herbst",
+            "tulpe": "fruehling",
+            "kueken": "fruehling",
+            "bluete": "fruehling"
+          },
+          "optionen": true
+        }
+      ],
+      "paare": [],
+      "ablaeufe": ["tag", "morgen"],
+      "forscherauftrag": "Sucht euch einen Baum in der Nähe und schaut ihn euch in jeder Jahreszeit an. Was hat sich verändert?",
+      "aussagen": [],
+      "suchbilder": [],
+      "jahreskreis": ["nach", "vor", "monat-jahreszeit", "monat"]
+    },
+    {
+      "id": "feste",
+      "title": "Feste im Jahr",
+      "icon": "🎄",
+      "term": 1,
+      "lehrplan": "HSU 1/2 4.1",
+      "quelle": "LehrplanPLUS HSU 1/2, 4.1 („ordnen Feste ihrem Datum oder ihrer zeitlichen Lage im Jahreslauf zu“)",
+      "erkennen": [
+        "weihnachten",
+        "nikolaus",
+        "ostern",
+        "fasching",
+        "martin",
+        "erntedank",
+        "silvester",
+        "geburtstag"
+      ],
+      "sortieren": [
+        {
+          "id": "fest-jahreszeit",
+          "frage": "Wann feiern wir das?",
+          "gruppen": [
+            {
+              "id": "fruehling",
+              "title": "im Frühling",
+              "image": "1F338"
+            },
+            {
+              "id": "herbst",
+              "title": "im Herbst",
+              "image": "1F342"
+            },
+            {
+              "id": "winter",
+              "title": "im Winter",
+              "image": "2744"
+            }
+          ],
+          "zuordnung": {
+            "weihnachten": "winter",
+            "nikolaus": "winter",
+            "fasching": "winter",
+            "silvester": "winter",
+            "ostern": "fruehling",
+            "martin": "herbst",
+            "erntedank": "herbst"
+          },
+          "optionen": true
+        }
+      ],
+      "paare": [],
+      "ablaeufe": [],
+      "forscherauftrag": "Hängt einen Kalender auf und malt die Feste des Jahres ein.",
+      "aussagen": [],
+      "suchbilder": [],
+      "jahreskreis": ["fest"]
+    },
+    {
+      "id": "wetter",
+      "title": "Wetter",
+      "icon": "🌦️",
+      "term": 1,
+      "lehrplan": "HSU 1/2 3.3",
+      "quelle": "LehrplanPLUS HSU 1/2, 3.3 („nutzen ihr Wissen über Wettererscheinungen, um sich angemessen zu verhalten (z. B. bei Gewitter)“)",
+      "erkennen": ["sonne", "wolke", "regen", "gewitter", "schnee", "wind", "nebel", "regenbogen"],
+      "sortieren": [],
+      "paare": [
+        {
+          "frage": "Was nimmst du bei Regen mit?",
+          "ziel": "regen",
+          "richtig": "schirm",
+          "ablenker": ["sonnenbrille", "kurze-hose"]
+        },
+        {
+          "frage": "Was ziehst du an, wenn es schneit?",
+          "ziel": "schnee",
+          "richtig": "handschuhe",
+          "ablenker": ["kurze-hose", "badeanzug"]
+        },
+        {
+          "frage": "Was schützt dich vor der Sonne?",
+          "ziel": "sonne",
+          "richtig": "kappe",
+          "ablenker": ["handschuhe", "schirm"]
+        },
+        {
+          "frage": "Wo bist du bei Gewitter sicher?",
+          "ziel": "gewitter",
+          "richtig": "haus",
+          "ablenker": ["baum", "schwimmen"]
+        },
+        {
+          "frage": "Was ziehst du an, wenn es kalt ist?",
+          "ziel": "schneemann",
+          "richtig": "jacke",
+          "ablenker": ["kurze-hose", "badeanzug"],
+          "merke": "richtig"
+        }
+      ],
+      "ablaeufe": ["regen", "schneemann"],
+      "forscherauftrag": "Schaut eine Woche lang jeden Morgen aus dem Fenster und malt das Wetter auf.",
+      "aussagen": [],
+      "suchbilder": []
+    },
+    {
+      "id": "gesund",
+      "title": "Gesund essen, gesunde Zähne",
+      "icon": "🦷",
+      "term": 1,
+      "lehrplan": "HSU 1/2 2.1",
+      "quelle": "LehrplanPLUS HSU 1/2, 2.1 (gesunde Ernährung, Zahnpflege); Ernährungspyramide des Bundeszentrums für Ernährung",
+      "forscherauftrag": "Schaut zusammen in den Kühlschrank: Was davon esst ihr oft, was manchmal, was nur selten?",
+      "erkennen": ["zahnbuerste", "zahn", "seife", "wasser", "brot", "lolli"],
+      "sortieren": [
+        {
+          "id": "wie-oft",
+          "frage": "Wie oft sollte man das essen oder trinken?",
+          "optionen": true,
+          "gruppen": [
+            {
+              "id": "oft",
+              "title": "oft",
+              "image": "1F7E2"
+            },
+            {
+              "id": "manchmal",
+              "title": "manchmal",
+              "image": "1F7E1"
+            },
+            {
+              "id": "selten",
+              "title": "selten",
+              "image": "1F534"
+            }
+          ],
+          "zuordnung": {
+            "wasser": "oft",
+            "apfel": "oft",
+            "karotte": "oft",
+            "brot": "oft",
+            "brokkoli": "oft",
+            "fruehstuecksei": "manchmal",
+            "haehnchen": "manchmal",
+            "schokolade": "selten",
+            "lolli": "selten",
+            "pommes": "selten",
+            "kuchen": "selten",
+            "limo": "selten"
+          }
+        }
+      ],
+      "paare": [
+        {
+          "frage": "Womit putzt du die Zähne?",
+          "ziel": "zahn",
+          "richtig": "zahnbuerste",
+          "ablenker": ["seife", "lineal"]
+        },
+        {
+          "frage": "Womit wäschst du die Hände?",
+          "ziel": "hand",
+          "richtig": "seife",
+          "ablenker": ["zahnbuerste", "schere"]
+        },
+        {
+          "frage": "Was trinkst du am besten bei Durst?",
+          "ziel": "sonne",
+          "richtig": "wasser",
+          "ablenker": ["limo", "kuchen"]
+        }
+      ],
+      "merke": "richtig",
+      "aussagen": [
+        {
+          "text": "Zähne putzt man morgens und abends.",
+          "image": "1FAA5",
+          "richtig": true,
+          "regel": "Morgens und abends Zähne putzen, so bleiben sie gesund."
+        },
+        {
+          "text": "Süßigkeiten sind gut für die Zähne.",
+          "image": "1F36D",
+          "richtig": false,
+          "regel": "Zucker schadet den Zähnen. Süßes gibt es nur selten."
+        },
+        {
+          "text": "Bei Durst ist Wasser ein gutes Getränk.",
+          "image": "1F4A7",
+          "richtig": true,
+          "regel": "Wasser ist das beste Getränk bei Durst."
+        },
+        {
+          "text": "Vor dem Essen wasche ich mir die Hände.",
+          "image": "1F9FC",
+          "richtig": true,
+          "regel": "Vor dem Essen und nach der Toilette wäschst du die Hände mit Seife."
+        },
+        {
+          "text": "Limo kann man den ganzen Tag trinken.",
+          "image": "1F964",
+          "richtig": false,
+          "regel": "In Limo ist viel Zucker. Trink lieber Wasser."
+        },
+        {
+          "text": "Obst und Gemüse darf man jeden Tag essen.",
+          "image": "1F34E",
+          "richtig": true,
+          "regel": "Obst und Gemüse isst du am besten jeden Tag."
+        }
+      ],
+      "ablaeufe": ["haende"],
+      "suchbilder": []
+    },
+    {
+      "id": "gefuehle",
+      "title": "Gefühle erkennen",
+      "icon": "😀",
+      "term": 1,
+      "lehrplan": "HSU 1/2 2.2",
+      "quelle": "LehrplanPLUS HSU 1/2, 2.2 (Gefühle wahrnehmen und benennen)",
+      "forscherauftrag": "Spielt Gefühle vor dem Spiegel: Wie sieht ein fröhliches, trauriges oder überraschtes Gesicht aus? Die anderen raten.",
+      "erkennen": ["froh", "traurig", "wuetend", "aengstlich", "ueberrascht", "muede"],
+      "sortieren": [],
+      "paare": [
+        {
+          "frage": "Ein Kind bekommt ein Geschenk. Wie fühlt es sich wohl?",
+          "ziel": "geschenk",
+          "richtig": "froh",
+          "ablenker": ["traurig", "wuetend"]
+        },
+        {
+          "frage": "Der Luftballon ist weggeflogen. Wie fühlt sich das Kind wohl?",
+          "ziel": "luftballon",
+          "richtig": "traurig",
+          "ablenker": ["froh", "ueberrascht"]
+        },
+        {
+          "frage": "Es donnert laut. Wie fühlt sich das Kind wohl?",
+          "ziel": "gewitter",
+          "richtig": "aengstlich",
+          "ablenker": ["froh", "muede"]
+        },
+        {
+          "frage": "Es ist spät am Abend. Wie fühlt sich das Kind wohl?",
+          "ziel": "mond",
+          "richtig": "muede",
+          "ablenker": ["wuetend", "ueberrascht"]
+        }
+      ],
+      "merke": "richtig",
+      "aussagen": [],
+      "ablaeufe": [],
+      "suchbilder": []
+    },
+    {
+      "id": "zuhause",
+      "title": "Sicher zu Hause",
+      "icon": "🔥",
+      "term": 2,
+      "lehrplan": "HSU 1/2 3.2",
+      "quelle": "LehrplanPLUS HSU 1/2, 3.2 (Feuer: Gefahren und richtiges Verhalten, Notruf); Brandschutzerziehung der Feuerwehren (Notruf 112)",
+      "forscherauftrag": "Geht zusammen durch die Wohnung: Wo ist es gefährlich? Übt den Notruf 112 mit einem Spieltelefon.",
+      "erkennen": ["feuerloescher", "messer", "tabletten", "kerze-brennt", "teddy"],
+      "sortieren": [],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Wenn es brennt, rufe ich die Feuerwehr unter 112.",
+          "image": "1F9D1-200D-1F692",
+          "richtig": true,
+          "regel": "Die Feuerwehr erreichst du unter 112."
+        },
+        {
+          "text": "Wenn es brennt, verstecke ich mich unter dem Bett.",
+          "image": "1F525",
+          "richtig": false,
+          "regel": "Nie verstecken! Raus aus dem Raum, Tür zu und laut um Hilfe rufen."
+        },
+        {
+          "text": "Streichhölzer und Feuerzeuge sind kein Spielzeug.",
+          "image": "1F525",
+          "richtig": true,
+          "regel": "Mit Feuer spielen ist gefährlich. Nur Erwachsene zünden etwas an."
+        },
+        {
+          "text": "In die Steckdose darf ich etwas hineinstecken.",
+          "image": "1F50C",
+          "richtig": false,
+          "regel": "In die Steckdose steckst du nie etwas hinein. Strom ist gefährlich."
+        },
+        {
+          "text": "Tabletten esse ich nur, wenn ein Erwachsener sie mir gibt.",
+          "image": "1F48A",
+          "richtig": true,
+          "regel": "Tabletten sind keine Bonbons."
+        },
+        {
+          "text": "Eine heiße Herdplatte darf ich anfassen.",
+          "image": "1F373",
+          "richtig": false,
+          "regel": "Herdplatten können sehr heiß sein. Nicht anfassen!"
+        }
+      ],
+      "suchbilder": [
+        {
+          "id": "kueche",
+          "hintergrund": "kueche",
+          "stellen": [
+            {
+              "key": "herd",
+              "box": [0, 64, 102, 86],
+              "bilder": [
+                {
+                  "image": "1F373",
+                  "x": 15,
+                  "y": 71,
+                  "size": 70
+                }
+              ]
+            },
+            {
+              "key": "messer",
+              "box": [92, 76, 76, 72],
+              "bilder": [
+                {
+                  "image": "1F52A",
+                  "x": 100,
+                  "y": 82,
+                  "size": 60
+                }
+              ]
+            },
+            {
+              "key": "putzmittel",
+              "box": [157, 72, 76, 76],
+              "bilder": [
+                {
+                  "image": "1F9F4",
+                  "x": 165,
+                  "y": 78,
+                  "size": 62
+                }
+              ]
+            },
+            {
+              "key": "apfel",
+              "box": [222, 80, 71, 68],
+              "bilder": [
+                {
+                  "image": "1F34E",
+                  "x": 230,
+                  "y": 86,
+                  "size": 56
+                }
+              ]
+            },
+            {
+              "key": "tabletten",
+              "box": [280, 84, 64, 64],
+              "bilder": [
+                {
+                  "image": "1F48A",
+                  "x": 287,
+                  "y": 91,
+                  "size": 50
+                }
+              ]
+            },
+            {
+              "key": "kerze",
+              "box": [322, 12, 76, 68],
+              "bilder": [
+                {
+                  "image": "1F56F",
+                  "x": 332,
+                  "y": 16,
+                  "size": 58
+                }
+              ]
+            },
+            {
+              "key": "steckdose",
+              "box": [230, 20, 50, 50],
+              "form": "steckdose"
+            },
+            {
+              "key": "teddy",
+              "box": [22, 198, 86, 72],
+              "bilder": [
+                {
+                  "image": "1F9F8",
+                  "x": 31,
+                  "y": 203,
+                  "size": 70
+                }
+              ]
+            },
+            {
+              "key": "buch",
+              "box": [252, 204, 86, 66],
+              "bilder": [
+                {
+                  "image": "1F4D6",
+                  "x": 264,
+                  "y": 208,
+                  "size": 62
+                }
+              ]
+            }
+          ],
+          "fragen": [
+            {
+              "frage": "Was kann dich verbrennen?",
+              "richtig": ["herd", "kerze"],
+              "regel": "Herd und Kerze sind heiß. Nicht anfassen!"
+            },
+            {
+              "frage": "Was darfst du nie ohne Erwachsene in den Mund nehmen?",
+              "richtig": ["tabletten", "putzmittel"],
+              "regel": "Tabletten und Putzmittel können giftig sein. Erst einen Erwachsenen fragen."
+            },
+            {
+              "frage": "Womit kann man sich schneiden?",
+              "richtig": ["messer"],
+              "regel": "Ein Messer ist scharf. Vorsicht!"
+            },
+            {
+              "frage": "Wo darfst du nie etwas hineinstecken?",
+              "richtig": ["steckdose"],
+              "regel": "In der Steckdose ist Strom. Nie etwas hineinstecken!"
+            },
+            {
+              "frage": "Womit kannst du ohne Gefahr spielen?",
+              "richtig": ["teddy", "buch"],
+              "regel": "Teddy und Buch sind nicht gefährlich."
+            }
+          ]
+        }
+      ],
+      "ablaeufe": []
+    },
+    {
+      "id": "wiese",
+      "title": "Auf der Wiese",
+      "icon": "🐞",
+      "term": 2,
+      "lehrplan": "HSU 1/2 3.1",
+      "quelle": "LehrplanPLUS HSU 1/2, 3.1 (Tierarten aus den Lebensräumen Wiese oder Hecke, Artenkenntnis)",
+      "erkennen": [
+        "marienkaefer",
+        "biene",
+        "schmetterling",
+        "raupe",
+        "schnecke",
+        "regenwurm",
+        "ameise",
+        "grashuepfer",
+        "gaensebluemchen"
+      ],
+      "sortieren": [
+        {
+          "id": "fliegen",
+          "frage": "Kann das Tier fliegen?",
+          "gruppen": [
+            {
+              "id": "ja",
+              "title": "kann fliegen",
+              "image": "1F44D"
+            },
+            {
+              "id": "nein",
+              "title": "kann nicht fliegen",
+              "image": "1F44E"
+            }
+          ],
+          "zuordnung": {
+            "biene": "ja",
+            "marienkaefer": "ja",
+            "schmetterling": "ja",
+            "raupe": "nein",
+            "schnecke": "nein",
+            "regenwurm": "nein",
+            "ameise": "nein"
+          }
+        }
+      ],
+      "paare": [],
+      "ablaeufe": ["schmetterling-kurz", "blume"],
+      "forscherauftrag": "Setzt euch zehn Minuten auf eine Wiese und zählt, wie viele verschiedene Tiere ihr seht.",
+      "aussagen": [],
+      "suchbilder": []
+    },
+    {
+      "id": "muell",
+      "title": "Müll trennen",
+      "icon": "♻️",
+      "term": 2,
+      "lehrplan": "HSU 1/2 3.2, 5.2",
+      "quelle": "LehrplanPLUS HSU 1/2, 3.2 (Müll vermeiden und trennen) und 5.2; Abfalltrennung nach Verpackungsgesetz (Gelbe Tonne/Gelber Sack) und Batteriegesetz (Rücknahme im Handel)",
+      "forscherauftrag": "Sammelt einen Tag lang den Müll der Familie und sortiert ihn zusammen in die richtigen Tonnen.",
+      "erkennen": [],
+      "sortieren": [
+        {
+          "id": "tonne",
+          "frage": "In welche Tonne gehört das?",
+          "muell": true,
+          "gruppen": [
+            {
+              "id": "papier",
+              "title": "Papiertonne",
+              "image": "fibel-tonne-papier"
+            },
+            {
+              "id": "gelb",
+              "title": "Gelbe Tonne",
+              "image": "fibel-tonne-gelb"
+            },
+            {
+              "id": "bio",
+              "title": "Biotonne",
+              "image": "fibel-tonne-bio"
+            },
+            {
+              "id": "glas",
+              "title": "Glascontainer",
+              "image": "fibel-glascontainer"
+            },
+            {
+              "id": "rest",
+              "title": "Restmüll",
+              "image": "fibel-tonne-rest"
+            }
+          ],
+          "zuordnung": {
+            "zeitung": "papier",
+            "karton": "papier",
+            "dose": "gelb",
+            "saftkarton": "gelb",
+            "plastikflasche": "gelb",
+            "bananenschale": "bio",
+            "eierschalen": "bio",
+            "laub": "bio",
+            "marmeladenglas": "glas",
+            "glasflasche": "glas",
+            "alte-zahnbuerste": "rest",
+            "schwamm": "rest"
+          }
+        }
+      ],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Alte Batterien gehören in den Restmüll.",
+          "image": "1F50B",
+          "richtig": false,
+          "regel": "Alte Batterien kommen in die Sammelbox im Laden."
+        },
+        {
+          "text": "Eine Brotdose spart Müll.",
+          "image": "1F371",
+          "richtig": true,
+          "regel": "Eine Brotdose kann man jeden Tag wieder benutzen. So entsteht weniger Müll."
+        },
+        {
+          "text": "Müll darf man auf der Wiese liegen lassen.",
+          "image": "1F5D1",
+          "richtig": false,
+          "regel": "Müll gehört in den Mülleimer, nie in die Natur."
+        },
+        {
+          "text": "Aus Altpapier macht man neues Papier.",
+          "image": "1F4F0",
+          "richtig": true,
+          "regel": "Aus Altpapier wird neues Papier gemacht."
+        }
+      ],
+      "ablaeufe": [],
+      "suchbilder": []
+    },
+    {
+      "id": "tiere",
+      "title": "Haustiere und Nutztiere",
+      "icon": "🐄",
+      "term": 2,
+      "lehrplan": "HSU 1/2 3.1",
+      "quelle": "LehrplanPLUS HSU 1/2, 3.1 (Haustiere, Nutztiere und -pflanzen; Bedeutung von Nutztieren)",
+      "erkennen": [
+        "hund",
+        "katze",
+        "hamster",
+        "goldfisch",
+        "kuh",
+        "schwein",
+        "schaf",
+        "huhn",
+        "ziege"
+      ],
+      "sortieren": [
+        {
+          "id": "haustier-nutztier",
+          "frage": "Ist das ein Haustier oder ein Nutztier?",
+          "gruppen": [
+            {
+              "id": "haustier",
+              "title": "Haustier",
+              "image": "1F3E0"
+            },
+            {
+              "id": "nutztier",
+              "title": "Nutztier",
+              "image": "1F69C"
+            }
+          ],
+          "zuordnung": {
+            "hund": "haustier",
+            "katze": "haustier",
+            "hamster": "haustier",
+            "goldfisch": "haustier",
+            "kuh": "nutztier",
+            "schwein": "nutztier",
+            "schaf": "nutztier",
+            "huhn": "nutztier",
+            "ziege": "nutztier"
+          }
+        }
+      ],
+      "paare": [
+        {
+          "frage": "Was gibt uns die Kuh?",
+          "ziel": "kuh",
+          "richtig": "milch",
+          "ablenker": ["ei", "wolle", "honig"]
+        },
+        {
+          "frage": "Was legt das Huhn?",
+          "ziel": "huhn",
+          "richtig": "ei",
+          "ablenker": ["milch", "wolle", "honig"]
+        },
+        {
+          "frage": "Was gibt uns das Schaf?",
+          "ziel": "schaf",
+          "richtig": "wolle",
+          "ablenker": ["milch", "ei", "honig"]
+        },
+        {
+          "frage": "Was machen die Bienen?",
+          "ziel": "biene",
+          "richtig": "honig",
+          "ablenker": ["milch", "ei", "wolle"]
+        },
+        {
+          "frage": "Was macht man aus Ziegenmilch?",
+          "ziel": "ziege",
+          "richtig": "kaese",
+          "ablenker": ["ei", "wolle", "honig"]
+        }
+      ],
+      "ablaeufe": ["huhn"],
+      "forscherauftrag": "Besucht einen Bauernhof oder Tierpark: Welche Tiere geben uns etwas?",
+      "aussagen": [],
+      "suchbilder": []
+    },
+    {
+      "id": "hecke",
+      "title": "In der Hecke: Wer frisst wen?",
+      "icon": "🦔",
+      "term": 2,
+      "lehrplan": "HSU 1/2 3.1",
+      "quelle": "LehrplanPLUS HSU 1/2, 3.1 („einfache Nahrungsbeziehungen … (z. B. Pflanze – Schnecke – Amsel)“)",
+      "erkennen": ["igel", "amsel", "maus", "spinne", "eichhoernchen", "eule"],
+      "sortieren": [],
+      "paare": [
+        {
+          "frage": "Was frisst die Amsel?",
+          "ziel": "amsel",
+          "richtig": "regenwurm",
+          "ablenker": ["kaese", "eis"]
+        },
+        {
+          "frage": "Was frisst die Maus?",
+          "ziel": "maus",
+          "richtig": "koerner",
+          "ablenker": ["honig", "eis"]
+        },
+        {
+          "frage": "Was frisst die Schnecke?",
+          "ziel": "schnecke",
+          "richtig": "salatblatt",
+          "ablenker": ["kaese", "ei"]
+        },
+        {
+          "frage": "Was frisst der Igel?",
+          "ziel": "igel",
+          "richtig": "schnecke",
+          "ablenker": ["eis", "kaese"]
+        },
+        {
+          "frage": "Was jagt die Eule in der Nacht?",
+          "ziel": "eule",
+          "richtig": "maus",
+          "ablenker": ["eis", "apfel"]
+        }
+      ],
+      "ablaeufe": ["kette-amsel", "kette-eule"],
+      "forscherauftrag": "Beobachtet einen Vogel am Futterhaus oder in der Hecke: Was frisst er?",
+      "aussagen": [],
+      "suchbilder": []
+    },
+    {
+      "id": "raum",
+      "title": "Von oben gesehen",
+      "icon": "🗺️",
+      "term": 2,
+      "lehrplan": "HSU 1/2 5.1",
+      "quelle": "LehrplanPLUS HSU 1/2, 5.1 (Räume darstellen, einfache Pläne lesen, Raum-Lage-Begriffe)",
+      "forscherauftrag": "Stellt euch auf einen Stuhl und schaut auf den Tisch hinunter. Zeichnet zusammen, was ihr von oben seht.",
+      "erkennen": [],
+      "sortieren": [],
+      "paare": [
+        {
+          "frage": "So sieht etwas von oben aus. Was ist das?",
+          "ziel": "oben-tisch",
+          "richtig": "tisch",
+          "ablenker": ["bett", "auto"]
+        },
+        {
+          "frage": "So sieht etwas von oben aus. Was ist das?",
+          "ziel": "oben-tasse",
+          "richtig": "tasse",
+          "ablenker": ["bett", "haus"]
+        },
+        {
+          "frage": "So sieht etwas von oben aus. Was ist das?",
+          "ziel": "oben-bett",
+          "richtig": "bett",
+          "ablenker": ["tisch", "tasse"]
+        },
+        {
+          "frage": "So sieht etwas von oben aus. Was ist das?",
+          "ziel": "oben-auto",
+          "richtig": "auto",
+          "ablenker": ["tisch", "baum"]
+        },
+        {
+          "frage": "So sieht etwas von oben aus. Was ist das?",
+          "ziel": "oben-baum",
+          "richtig": "baum",
+          "ablenker": ["tasse", "haus"]
+        },
+        {
+          "frage": "So sieht etwas von oben aus. Was ist das?",
+          "ziel": "oben-haus",
+          "richtig": "haus",
+          "ablenker": ["auto", "bett"]
+        }
+      ],
+      "merke": "ziel",
+      "aussagen": [],
+      "suchbilder": [
+        {
+          "id": "zimmer",
+          "hintergrund": "zimmer",
+          "stellen": [
+            {
+              "key": "bett",
+              "box": [20, 20, 90, 120],
+              "bilder": [
+                {
+                  "image": "fibel-oben-bett",
+                  "x": 10,
+                  "y": 20,
+                  "size": 110
+                }
+              ]
+            },
+            {
+              "key": "schrank",
+              "box": [230, 18, 150, 70],
+              "bilder": [
+                {
+                  "image": "fibel-oben-schrank",
+                  "x": 250,
+                  "y": 0,
+                  "size": 110
+                }
+              ]
+            },
+            {
+              "key": "tisch",
+              "box": [250, 130, 120, 110],
+              "bilder": [
+                {
+                  "image": "fibel-oben-tisch",
+                  "x": 255,
+                  "y": 130,
+                  "size": 110
+                }
+              ]
+            },
+            {
+              "key": "teppich",
+              "box": [115, 110, 120, 90],
+              "bilder": [
+                {
+                  "image": "fibel-oben-teppich",
+                  "x": 120,
+                  "y": 100,
+                  "size": 110
+                }
+              ]
+            },
+            {
+              "key": "tuer",
+              "box": [18, 170, 90, 85],
+              "bilder": [
+                {
+                  "image": "fibel-oben-tuer",
+                  "x": 20,
+                  "y": 170,
+                  "size": 84
+                }
+              ]
+            },
+            {
+              "key": "pflanze",
+              "box": [140, 20, 60, 60],
+              "bilder": [
+                {
+                  "image": "fibel-oben-baum",
+                  "x": 145,
+                  "y": 25,
+                  "size": 50
+                }
+              ]
+            }
+          ],
+          "fragen": [
+            {
+              "frage": "Das ist ein Zimmer von oben. Tippe auf das Bett.",
+              "richtig": ["bett"],
+              "regel": "Das Bett steht oben links in der Ecke."
+            },
+            {
+              "frage": "Das ist ein Zimmer von oben. Tippe auf den Tisch mit den Stühlen.",
+              "richtig": ["tisch"],
+              "regel": "Der Tisch steht unten rechts."
+            },
+            {
+              "frage": "Das ist ein Zimmer von oben. Wo ist die Tür?",
+              "richtig": ["tuer"],
+              "regel": "Die Tür ist unten links. Der Bogen zeigt, wie sie aufgeht."
+            },
+            {
+              "frage": "Das ist ein Zimmer von oben. Was liegt in der Mitte?",
+              "richtig": ["teppich"],
+              "regel": "In der Mitte liegt ein runder Teppich."
+            },
+            {
+              "frage": "Das ist ein Zimmer von oben. Tippe auf den Schrank.",
+              "richtig": ["schrank"],
+              "regel": "Der Schrank steht oben rechts an der Wand."
+            },
+            {
+              "frage": "Das ist ein Zimmer von oben. Tippe auf die Pflanze.",
+              "richtig": ["pflanze"],
+              "regel": "Von oben siehst du nur die Blätter der Pflanze."
+            }
+          ]
+        }
+      ],
+      "ablaeufe": []
+    },
+    {
+      "id": "bauen",
+      "title": "Bauen: Was steht sicher?",
+      "icon": "🧱",
+      "term": 2,
+      "lehrplan": "HSU 1/2 6.2",
+      "quelle": "LehrplanPLUS HSU 1/2, 6.2 (Standfestigkeit von Bauwerken: Grundfläche, Schwerpunkt, Höhe; bedeutsame Bauwerke)",
+      "forscherauftrag": "Baut zusammen zwei Türme aus Bausteinen: einen unten breit, einen unten schmal. Pustet vorsichtig dagegen. Welcher fällt zuerst?",
+      "erkennen": ["burg", "kirche", "bruecke", "haus", "kran", "schule"],
+      "sortieren": [],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Ein Turm mit breitem Fuß steht sicherer.",
+          "image": "1F9F1",
+          "richtig": true,
+          "regel": "Unten breit, oben schmal: So steht ein Turm sicher."
+        },
+        {
+          "text": "Je höher ein Turm, desto weniger wackelt er.",
+          "image": "1F5FC",
+          "richtig": false,
+          "regel": "Hohe, dünne Türme wackeln leichter."
+        },
+        {
+          "text": "Die schwersten Steine legt man nach unten.",
+          "image": "1F9F1",
+          "richtig": true,
+          "regel": "Schwere Steine unten machen einen Turm sicherer."
+        }
+      ],
+      "suchbilder": [],
+      "turm": true,
+      "ablaeufe": []
+    },
+    {
+      "id": "berufe",
+      "title": "Berufe und Werkzeuge",
+      "icon": "🔨",
+      "term": 2,
+      "lehrplan": "HSU 1/2 6.1",
+      "quelle": "LehrplanPLUS HSU 1/2, 6.1 (Werkzeuge und Geräte; Berufe)",
+      "erkennen": [
+        "feuerwehr",
+        "polizei",
+        "aerztin",
+        "landwirt",
+        "koechin",
+        "lehrer",
+        "mechanikerin",
+        "bauarbeiter",
+        "schere",
+        "hammer",
+        "saege",
+        "schraubenzieher",
+        "lineal"
+      ],
+      "sortieren": [],
+      "paare": [
+        {
+          "frage": "Womit schneidest du Papier?",
+          "ziel": "papier",
+          "richtig": "schere",
+          "ablenker": ["hammer", "lineal"]
+        },
+        {
+          "frage": "Womit sägst du Holz?",
+          "ziel": "holz",
+          "richtig": "saege",
+          "ablenker": ["schere", "lineal"]
+        },
+        {
+          "frage": "Womit drehst du die Schraube?",
+          "ziel": "nagel",
+          "richtig": "schraubenzieher",
+          "ablenker": ["schere", "saege"]
+        },
+        {
+          "frage": "Was braucht die Feuerwehr?",
+          "ziel": "feuerwehr",
+          "richtig": "feuerloescher",
+          "ablenker": ["stethoskop", "traktor"]
+        },
+        {
+          "frage": "Was braucht die Ärztin?",
+          "ziel": "aerztin",
+          "richtig": "stethoskop",
+          "ablenker": ["feuerloescher", "hammer"]
+        },
+        {
+          "frage": "Womit arbeitet der Landwirt?",
+          "ziel": "landwirt",
+          "richtig": "traktor",
+          "ablenker": ["polizeiauto", "stethoskop"]
+        },
+        {
+          "frage": "Womit fährt die Polizei?",
+          "ziel": "polizei",
+          "richtig": "polizeiauto",
+          "ablenker": ["traktor", "feuerloescher"]
+        },
+        {
+          "frage": "Was braucht die Köchin?",
+          "ziel": "koechin",
+          "richtig": "pfanne",
+          "ablenker": ["saege", "lineal"]
+        }
+      ],
+      "ablaeufe": [],
+      "merke": "richtig",
+      "forscherauftrag": "Fragt Verwandte nach ihrem Beruf: Welche Werkzeuge brauchen sie?",
+      "aussagen": [],
+      "suchbilder": []
+    },
+    {
+      "id": "wirklich",
+      "title": "Gibt es das wirklich?",
+      "icon": "🦄",
+      "term": 2,
+      "lehrplan": "HSU 1/2 4.3",
+      "quelle": "LehrplanPLUS HSU 1/2, 4.3 (zwischen Wirklichkeit und Fantasie unterscheiden)",
+      "forscherauftrag": "Lest zusammen ein Märchen. Was darin gibt es wirklich, was ist ausgedacht?",
+      "erkennen": ["dinosaurier", "mammut", "einhorn", "drache", "meerjungfrau", "fee"],
+      "sortieren": [
+        {
+          "id": "wirklich",
+          "frage": "Gibt es das wirklich?",
+          "optionen": true,
+          "gruppen": [
+            {
+              "id": "heute",
+              "title": "gibt es heute",
+              "image": "1F30D"
+            },
+            {
+              "id": "frueher",
+              "title": "gab es früher",
+              "image": "1F9B4"
+            },
+            {
+              "id": "erfunden",
+              "title": "nur in Geschichten",
+              "image": "1F4D6"
+            }
+          ],
+          "zuordnung": {
+            "pferd": "heute",
+            "elefant": "heute",
+            "giraffe": "heute",
+            "dinosaurier": "frueher",
+            "langhals": "frueher",
+            "mammut": "frueher",
+            "einhorn": "erfunden",
+            "drache": "erfunden",
+            "meerjungfrau": "erfunden",
+            "fee": "erfunden",
+            "gespenst": "erfunden"
+          }
+        }
+      ],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Dinosaurier leben heute noch im Wald.",
+          "image": "1F996",
+          "richtig": false,
+          "regel": "Dinosaurier lebten vor sehr langer Zeit. Heute gibt es sie nicht mehr."
+        },
+        {
+          "text": "Einhörner gibt es nur in Geschichten.",
+          "image": "1F984",
+          "richtig": true,
+          "regel": "Einhörner sind ausgedacht."
+        },
+        {
+          "text": "Elefanten gibt es wirklich.",
+          "image": "1F418",
+          "richtig": true,
+          "regel": "Elefanten leben heute in Afrika und Asien."
+        },
+        {
+          "text": "Drachen wohnen in unserem Garten.",
+          "image": "1F409",
+          "richtig": false,
+          "regel": "Drachen gibt es nur in Märchen."
+        }
+      ],
+      "ablaeufe": [],
+      "suchbilder": []
+    },
+    {
+      "id": "frueher",
+      "title": "Früher und heute",
+      "icon": "🕯️",
+      "term": 2,
+      "lehrplan": "HSU 1/2 4.2",
+      "quelle": "LehrplanPLUS HSU 1/2, 4.2 (Veränderungen im Alltag früher und heute)",
+      "forscherauftrag": "Fragt Oma, Opa oder ältere Nachbarn: Was gab es früher noch nicht, als sie Kinder waren?",
+      "erkennen": [],
+      "sortieren": [],
+      "paare": [
+        {
+          "frage": "Heute machen wir Licht mit Strom. Womit machte man früher Licht?",
+          "ziel": "gluehbirne",
+          "richtig": "kerze",
+          "ablenker": ["taschenlampe", "handy"]
+        },
+        {
+          "frage": "Heute telefonieren viele mit dem Handy. Womit telefonierte man früher?",
+          "ziel": "handy",
+          "richtig": "telefon",
+          "ablenker": ["computer", "fernseher"]
+        },
+        {
+          "frage": "Heute fahren viele mit dem Auto. Wer zog früher die Kutschen?",
+          "ziel": "auto",
+          "richtig": "kutschpferd",
+          "ablenker": ["fahrrad", "bus"]
+        },
+        {
+          "frage": "Bevor es Fernseher gab: Was hörte man da?",
+          "ziel": "fernseher",
+          "richtig": "radio",
+          "ablenker": ["handy", "computer"]
+        },
+        {
+          "frage": "Heute fahren Züge mit Strom. Womit fuhren Züge früher?",
+          "ziel": "zug",
+          "richtig": "dampflok",
+          "ablenker": ["auto", "bus"]
+        }
+      ],
+      "merke": "richtig",
+      "aussagen": [
+        {
+          "text": "Früher gab es noch keine Handys.",
+          "image": "1F4F1",
+          "richtig": true,
+          "regel": "Handys gibt es erst seit ungefähr 30 Jahren."
+        },
+        {
+          "text": "Früher hatten alle Kinder einen Computer.",
+          "image": "1F4BB",
+          "richtig": false,
+          "regel": "Computer gibt es noch nicht so lange."
+        }
+      ],
+      "ablaeufe": [],
+      "suchbilder": []
+    },
+    {
+      "id": "stoffe",
+      "klasse": 2,
+      "title": "Stoffe und ihre Eigenschaften",
+      "icon": "🧲",
+      "term": 1,
+      "lehrplan": "HSU 1/2 3.2",
+      "quelle": "LehrplanPLUS HSU 1/2, 3.2 (Stoffe benennen, nach Eigenschaften ordnen: schwimmt/sinkt, magnetisch)",
+      "forscherauftrag": "Füllt eine Schüssel mit Wasser: Was schwimmt, was geht unter? Testet mit einem Magneten, was er anzieht.",
+      "erkennen": ["holz", "stein-hsu", "loeffel", "glasflasche", "papier", "wolle", "magnet"],
+      "sortieren": [
+        {
+          "id": "material",
+          "frage": "Woraus ist das?",
+          "optionen": true,
+          "gruppen": [
+            {
+              "id": "holz",
+              "title": "aus Holz",
+              "image": "1FAB5"
+            },
+            {
+              "id": "metall",
+              "title": "aus Metall",
+              "image": "1F529"
+            },
+            {
+              "id": "glas",
+              "title": "aus Glas",
+              "image": "1F95B"
+            },
+            {
+              "id": "papier",
+              "title": "aus Papier",
+              "image": "1F4C4"
+            }
+          ],
+          "zuordnung": {
+            "bleistift": "holz",
+            "holzstuhl": "holz",
+            "muenze": "metall",
+            "loeffel": "metall",
+            "bueroklammer": "metall",
+            "marmeladenglas": "glas",
+            "glasflasche": "glas",
+            "zeitung": "papier",
+            "karton": "papier"
+          }
+        },
+        {
+          "id": "schwimmt",
+          "frage": "Schwimmt das, oder geht es unter?",
+          "gruppen": [
+            {
+              "id": "schwimmt",
+              "title": "schwimmt",
+              "image": "1F30A"
+            },
+            {
+              "id": "sinkt",
+              "title": "geht unter",
+              "image": "2B07"
+            }
+          ],
+          "zuordnung": {
+            "holz": "schwimmt",
+            "herbstblatt": "schwimmt",
+            "apfel": "schwimmt",
+            "ball": "schwimmt",
+            "stein-hsu": "sinkt",
+            "muenze": "sinkt",
+            "loeffel": "sinkt",
+            "nagel": "sinkt"
+          }
+        },
+        {
+          "id": "magnet",
+          "frage": "Zieht der Magnet das an?",
+          "gruppen": [
+            {
+              "id": "ja",
+              "title": "zieht an",
+              "image": "1F9F2"
+            },
+            {
+              "id": "nein",
+              "title": "zieht nicht an",
+              "image": "274C"
+            }
+          ],
+          "zuordnung": {
+            "nagel": "ja",
+            "bueroklammer": "ja",
+            "schere": "ja",
+            "holz": "nein",
+            "papier": "nein",
+            "glasflasche": "nein",
+            "wolle": "nein",
+            "apfel": "nein"
+          }
+        }
+      ],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Holz schwimmt auf dem Wasser.",
+          "image": "1FAB5",
+          "richtig": true,
+          "regel": "Holz ist leichter als Wasser und schwimmt."
+        },
+        {
+          "text": "Ein Magnet zieht Holz an.",
+          "image": "1F9F2",
+          "richtig": false,
+          "regel": "Ein Magnet zieht nur Dinge aus Eisen an, kein Holz."
+        },
+        {
+          "text": "Glas kann zerbrechen.",
+          "image": "1F95B",
+          "richtig": true,
+          "regel": "Glas ist hart, aber es zerbricht leicht. Vorsicht mit Scherben!"
+        },
+        {
+          "text": "Aus Wolle kann man Pullover stricken.",
+          "image": "1F9F6",
+          "richtig": true,
+          "regel": "Wolle ist weich und warm."
+        },
+        {
+          "text": "Ein Stein schwimmt auf dem Wasser.",
+          "image": "1FAA8",
+          "richtig": false,
+          "regel": "Ein Stein ist schwer und geht unter."
+        }
+      ],
+      "suchbilder": [],
+      "ablaeufe": []
+    },
+    {
+      "id": "arbeitsfelder",
+      "klasse": 2,
+      "title": "Berufe nach Arbeitsfeldern",
+      "icon": "👩‍🔧",
+      "term": 2,
+      "lehrplan": "HSU 1/2 6.1",
+      "quelle": "LehrplanPLUS HSU 1/2, 6.1 (Berufe und Arbeitsfelder, Arbeit in der Region)",
+      "forscherauftrag": "Sprecht über die Berufe in eurer Familie und bei Freunden: In welchem Arbeitsfeld arbeiten sie?",
+      "erkennen": [
+        "aerztin",
+        "landwirt",
+        "koechin",
+        "mechanikerin",
+        "bauarbeiter",
+        "feuerwehr",
+        "polizei",
+        "informatikerin",
+        "forscherin"
+      ],
+      "sortieren": [
+        {
+          "id": "arbeitsfeld",
+          "frage": "In welchem Bereich arbeitet sie oder er?",
+          "gruppen": [
+            {
+              "id": "gesundheit",
+              "title": "Gesundheit",
+              "image": "1F3E5"
+            },
+            {
+              "id": "essen",
+              "title": "Essen",
+              "image": "1F33E"
+            },
+            {
+              "id": "handwerk",
+              "title": "Bauen und Reparieren",
+              "image": "1F527"
+            },
+            {
+              "id": "sicherheit",
+              "title": "Sicherheit",
+              "image": "1F6A8"
+            }
+          ],
+          "zuordnung": {
+            "aerztin": "gesundheit",
+            "zahnaerztin": "gesundheit",
+            "apothekerin": "gesundheit",
+            "landwirt": "essen",
+            "koechin": "essen",
+            "baeckerin": "essen",
+            "mechanikerin": "handwerk",
+            "bauarbeiter": "handwerk",
+            "schreinerin": "handwerk",
+            "feuerwehr": "sicherheit",
+            "polizei": "sicherheit"
+          }
+        }
+      ],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Die Zahnärztin hilft, wenn ein Zahn wehtut.",
+          "image": "1F9B7",
+          "richtig": true,
+          "regel": "Die Zahnärztin kümmert sich um unsere Zähne."
+        },
+        {
+          "text": "Die Bäckerin repariert Autos.",
+          "image": "1F35E",
+          "richtig": false,
+          "regel": "Die Bäckerin backt Brot. Autos repariert die Mechanikerin."
+        },
+        {
+          "text": "Viele Menschen arbeiten, damit wir genug zu essen haben.",
+          "image": "1F33E",
+          "richtig": true,
+          "regel": "Landwirte, Bäcker und Köche sorgen für unser Essen."
+        },
+        {
+          "text": "Nur Männer können bei der Polizei arbeiten.",
+          "image": "1F46E",
+          "richtig": false,
+          "regel": "Alle Berufe können Frauen und Männer lernen."
+        }
+      ],
+      "suchbilder": [],
+      "ablaeufe": []
+    },
+    {
+      "klasse": 3,
+      "erkennen": [
+        "reh",
+        "wildschwein",
+        "dachs",
+        "fuchs",
+        "eule",
+        "eichhoernchen",
+        "igel",
+        "nadelbaum",
+        "laubbaum",
+        "pilz"
+      ],
+      "sortieren": [
+        {
+          "id": "nahrung",
+          "frage": "Was frisst das Tier?",
+          "optionen": true,
+          "gruppen": [
+            {
+              "id": "pflanzen",
+              "title": "Pflanzenfresser",
+              "image": "1F33F"
+            },
+            {
+              "id": "fleisch",
+              "title": "Fleischfresser",
+              "image": "1F357"
+            },
+            {
+              "id": "alles",
+              "title": "Allesfresser",
+              "image": "1F374"
+            }
+          ],
+          "zuordnung": {
+            "reh": "pflanzen",
+            "eichhoernchen": "pflanzen",
+            "eule": "fleisch",
+            "igel": "fleisch",
+            "wildschwein": "alles",
+            "dachs": "alles",
+            "fuchs": "alles"
+          }
+        }
+      ],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Nadelbäume behalten im Winter meistens ihre Nadeln.",
+          "image": "1F332",
+          "richtig": true,
+          "regel": "Fichte und Tanne sind auch im Winter grün. Nur die Lärche verliert ihre Nadeln."
+        },
+        {
+          "text": "Laubbäume verlieren im Herbst ihre Blätter.",
+          "image": "1F342",
+          "richtig": true,
+          "regel": "So sparen sie im Winter Wasser und Kraft."
+        },
+        {
+          "text": "Pilze sind Pflanzen.",
+          "image": "1F344",
+          "richtig": false,
+          "regel": "Pilze sind keine Pflanzen. Sie sind eine eigene Gruppe von Lebewesen."
+        },
+        {
+          "text": "Die Eule jagt vor allem nachts.",
+          "image": "1F989",
+          "richtig": true,
+          "regel": "Eulen sehen und hören im Dunkeln sehr gut."
+        },
+        {
+          "text": "Im Wald darf man ein Feuer machen.",
+          "image": "1F525",
+          "richtig": false,
+          "regel": "Feuer im Wald ist verboten: Es kann ein Waldbrand entstehen."
+        }
+      ],
+      "suchbilder": [],
+      "ablaeufe": ["kette-wald", "laubbaum-jahr"],
+      "id": "wald",
+      "title": "Lebensraum Wald",
+      "icon": "🌲",
+      "term": 1,
+      "lehrplan": "HSU 3/4 3.1",
+      "quelle": "LehrplanPLUS HSU 3/4, 3.1 Natur und Umwelt: Lebensraum Wald, Tiere und Pflanzen, Nahrungsbeziehungen",
+      "forscherauftrag": "Geht im Wald spazieren: Sammelt drei verschiedene Blätter und findet heraus, von welchem Baum sie sind."
+    },
+    {
+      "klasse": 3,
+      "erkennen": [],
+      "sortieren": [],
+      "paare": [
+        {
+          "frage": "Was wird aus der Kaulquappe?",
+          "ziel": "kaulquappe",
+          "richtig": "frosch",
+          "ablenker": ["schmetterling", "marienkaefer"]
+        },
+        {
+          "frage": "Was wird aus der Raupe?",
+          "ziel": "raupe",
+          "richtig": "schmetterling",
+          "ablenker": ["frosch", "marienkaefer"]
+        },
+        {
+          "frage": "Was wird aus der Larve?",
+          "ziel": "kaefer-larve",
+          "richtig": "marienkaefer",
+          "ablenker": ["frosch", "schmetterling"]
+        },
+        {
+          "frage": "Was wird aus dem Küken?",
+          "ziel": "kueken",
+          "richtig": "huhn",
+          "ablenker": ["frosch", "schmetterling"]
+        }
+      ],
+      "aussagen": [
+        {
+          "text": "Frösche legen ihre Eier ins Wasser.",
+          "image": "1F438",
+          "richtig": true,
+          "regel": "Die Eier heißen Froschlaich."
+        },
+        {
+          "text": "Kaulquappen atmen zuerst mit Kiemen.",
+          "image": "fibel-kaulquappe",
+          "richtig": true,
+          "regel": "Sie leben im Wasser. Später atmet der Frosch mit der Lunge."
+        },
+        {
+          "text": "Die Larve sieht genauso aus wie ein Marienkäfer.",
+          "image": "fibel-kaefer-larve",
+          "richtig": false,
+          "regel": "Die Larve ist länglich und dunkel. Erst nach der Puppe wird ein Marienkäfer daraus."
+        },
+        {
+          "text": "Aus der Raupe wird ein Schmetterling.",
+          "image": "1F98B",
+          "richtig": true,
+          "regel": "Zuerst verpuppt sich die Raupe. Aus der Puppe schlüpft der Schmetterling."
+        }
+      ],
+      "suchbilder": [],
+      "ablaeufe": ["frosch", "marienkaefer", "schmetterling-kurz"],
+      "id": "entwicklung",
+      "title": "Wie Tiere groß werden",
+      "icon": "🐸",
+      "term": 1,
+      "lehrplan": "HSU 3/4 3.1",
+      "quelle": "LehrplanPLUS HSU 3/4, 3.1 Natur und Umwelt: Entwicklung von Tieren (z. B. Frosch, Marienkäfer)",
+      "forscherauftrag": "Sucht im Frühling an einem Teich nach Froschlaich – nur anschauen, nicht mitnehmen: Frösche stehen unter Naturschutz.",
+      "merke": "richtig"
+    },
+    {
+      "klasse": 3,
+      "erkennen": [],
+      "sortieren": [
+        {
+          "id": "wild-haus",
+          "frage": "Ist das ein Wildtier oder ein Haustier?",
+          "optionen": true,
+          "gruppen": [
+            {
+              "id": "wild",
+              "title": "Wildtier",
+              "image": "1F332"
+            },
+            {
+              "id": "haus",
+              "title": "Haustier",
+              "image": "1F3E0"
+            }
+          ],
+          "zuordnung": {
+            "wolf": "wild",
+            "fuchs": "wild",
+            "reh": "wild",
+            "wildschwein": "wild",
+            "hund": "haus",
+            "katze": "haus",
+            "hamster": "haus",
+            "goldfisch": "haus"
+          }
+        }
+      ],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Der Hund stammt vom Wolf ab.",
+          "image": "1F415",
+          "richtig": true,
+          "regel": "Vor sehr langer Zeit haben Menschen Wölfe gezähmt. Daraus wurden unsere Hunde."
+        },
+        {
+          "text": "Wölfe leben in Rudeln.",
+          "image": "1F43A",
+          "richtig": true,
+          "regel": "Ein Rudel ist eine Wolfsfamilie. Sie jagt gemeinsam."
+        },
+        {
+          "text": "Ein Wolf frisst Gras.",
+          "image": "1F43A",
+          "richtig": false,
+          "regel": "Der Wolf ist ein Fleischfresser. Er jagt zum Beispiel Rehe und Wildschweine."
+        },
+        {
+          "text": "Hunde und Wölfe haben eine sehr feine Nase.",
+          "image": "1F443",
+          "richtig": true,
+          "regel": "Sie riechen viel besser als wir Menschen."
+        },
+        {
+          "text": "In Bayern leben wieder Wölfe.",
+          "image": "1F43A",
+          "richtig": true,
+          "regel": "Seit einigen Jahren gibt es wieder Wölfe in Bayern, zum Beispiel im Bayerischen Wald."
+        },
+        {
+          "text": "Alle Hunde sehen gleich aus.",
+          "image": "1F415",
+          "richtig": false,
+          "regel": "Es gibt viele Hunderassen: große und kleine, mit langem und kurzem Fell."
+        }
+      ],
+      "suchbilder": [],
+      "ablaeufe": [],
+      "id": "wolf-hund",
+      "title": "Wolf und Hund",
+      "icon": "🐺",
+      "term": 2,
+      "lehrplan": "HSU 3/4 3.1",
+      "quelle": "LehrplanPLUS HSU 3/4, 3.1 Natur und Umwelt: Wildtier und Haustier vergleichen (Wolf und Hund)",
+      "forscherauftrag": "Beobachtet einen Hund: Wie zeigt er, dass er sich freut oder Angst hat? Wölfe verständigen sich genauso mit Schwanz, Ohren und Lauten."
+    },
+    {
+      "klasse": 3,
+      "erkennen": [],
+      "sortieren": [
+        {
+          "id": "herkunft",
+          "frage": "Wächst das bei uns, oder kommt es von weit her?",
+          "optionen": true,
+          "gruppen": [
+            {
+              "id": "hier",
+              "title": "wächst bei uns",
+              "image": "1F69C"
+            },
+            {
+              "id": "weit",
+              "title": "kommt von weit her",
+              "image": "1F6A2"
+            }
+          ],
+          "zuordnung": {
+            "apfel": "hier",
+            "kartoffel": "hier",
+            "karotte": "hier",
+            "erdbeere": "hier",
+            "kirsche": "hier",
+            "banane": "weit",
+            "ananas": "weit",
+            "zitrone": "weit"
+          }
+        },
+        {
+          "id": "saison",
+          "frage": "Wann wird das bei uns reif?",
+          "optionen": true,
+          "gruppen": [
+            {
+              "id": "sommer",
+              "title": "im Sommer",
+              "image": "2600"
+            },
+            {
+              "id": "herbst",
+              "title": "im Herbst",
+              "image": "1F342"
+            }
+          ],
+          "zuordnung": {
+            "erdbeere": "sommer",
+            "kirsche": "sommer",
+            "gurke": "sommer",
+            "apfel": "herbst",
+            "birne": "herbst",
+            "trauben": "herbst",
+            "kartoffel": "herbst"
+          }
+        }
+      ],
+      "paare": [
+        {
+          "frage": "Woraus wird Butter gemacht?",
+          "ziel": "butter",
+          "richtig": "milch",
+          "ablenker": ["ei", "koerner"]
+        },
+        {
+          "frage": "Woraus wird Brot gebacken?",
+          "ziel": "brot",
+          "richtig": "koerner",
+          "ablenker": ["milch", "kartoffel"]
+        },
+        {
+          "frage": "Woraus werden Pommes gemacht?",
+          "ziel": "pommes",
+          "richtig": "kartoffel",
+          "ablenker": ["apfel", "karotte"]
+        },
+        {
+          "frage": "Woraus wird Käse gemacht?",
+          "ziel": "kaese",
+          "richtig": "milch",
+          "ablenker": ["ei", "koerner"]
+        },
+        {
+          "frage": "Welches Tier gibt uns die Milch?",
+          "ziel": "milch",
+          "richtig": "kuh",
+          "ablenker": ["huhn", "schwein"]
+        }
+      ],
+      "aussagen": [
+        {
+          "text": "Bananen wachsen auf den Feldern in Bayern.",
+          "image": "1F34C",
+          "richtig": false,
+          "regel": "Bananen brauchen es warm. Sie kommen mit dem Schiff aus fernen Ländern."
+        },
+        {
+          "text": "Erdbeeren aus Bayern gibt es im Winter frisch vom Feld.",
+          "image": "1F353",
+          "richtig": false,
+          "regel": "Erdbeeren werden bei uns im Frühsommer reif. Im Winter kommen sie von weit her."
+        },
+        {
+          "text": "Obst aus der Region hat einen kurzen Weg zu uns.",
+          "image": "1F34E",
+          "richtig": true,
+          "regel": "Kurze Wege sparen Energie, und das Obst ist frisch."
+        },
+        {
+          "text": "Kartoffeln wachsen unter der Erde.",
+          "image": "1F954",
+          "richtig": true,
+          "regel": "Im Herbst werden sie ausgegraben."
+        }
+      ],
+      "suchbilder": [],
+      "ablaeufe": [],
+      "id": "essen",
+      "title": "Woher kommt unser Essen?",
+      "icon": "🧺",
+      "term": 2,
+      "lehrplan": "HSU 3/4 3.1",
+      "quelle": "LehrplanPLUS HSU 3/4, 3.1: Lebensmittel aus der Region und von weit her, Jahreszeiten",
+      "forscherauftrag": "Schaut beim Einkaufen auf die Schilder: Woher kommen Äpfel, Tomaten und Bananen? Sucht die Länder auf einer Karte.",
+      "merke": "richtig"
+    },
+    {
+      "klasse": 3,
+      "erkennen": ["eiswuerfel", "wasser", "dampf", "wolke", "regen", "schnee"],
+      "sortieren": [
+        {
+          "id": "zustand",
+          "frage": "Ist das Wasser fest, flüssig oder gasförmig?",
+          "optionen": true,
+          "gruppen": [
+            {
+              "id": "fest",
+              "title": "fest",
+              "image": "1F9CA"
+            },
+            {
+              "id": "fluessig",
+              "title": "flüssig",
+              "image": "1F4A7"
+            },
+            {
+              "id": "gas",
+              "title": "gasförmig",
+              "image": "2668"
+            }
+          ],
+          "zuordnung": {
+            "eiswuerfel": "fest",
+            "schnee": "fest",
+            "wasser": "fluessig",
+            "regen": "fluessig",
+            "dampf": "gas"
+          }
+        }
+      ],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Eis ist gefrorenes Wasser.",
+          "image": "1F9CA",
+          "richtig": true,
+          "regel": "Unter null Grad gefriert Wasser zu Eis."
+        },
+        {
+          "text": "Wasser kocht bei hundert Grad.",
+          "image": "2668",
+          "richtig": true,
+          "regel": "Dann wird es zu Wasserdampf."
+        },
+        {
+          "text": "Wolken bestehen aus Rauch.",
+          "image": "2601",
+          "richtig": false,
+          "regel": "Wolken bestehen aus winzigen Wassertröpfchen."
+        },
+        {
+          "text": "Beim Zähneputzen soll das Wasser die ganze Zeit laufen.",
+          "image": "1FAA5",
+          "richtig": false,
+          "regel": "Dreh den Hahn zu, solange du putzt. Ein Becher Wasser reicht."
+        },
+        {
+          "text": "Duschen braucht meist weniger Wasser als ein Vollbad.",
+          "image": "1F6BF",
+          "richtig": true,
+          "regel": "So kannst du Wasser sparen."
+        }
+      ],
+      "suchbilder": [],
+      "ablaeufe": ["wasserkreislauf", "schmelzen"],
+      "id": "wasser",
+      "title": "Wasser",
+      "icon": "💧",
+      "term": 1,
+      "lehrplan": "HSU 3/4 3.3",
+      "quelle": "LehrplanPLUS HSU 3/4, 3.3 Natur und Umwelt: Wasser (Zustandsformen, Wasserkreislauf, sparsamer Umgang)",
+      "forscherauftrag": "Legt einen Eiswürfel auf einen Teller: Wie lange dauert es, bis er geschmolzen ist? Und wo ist das Wasser nach ein paar Tagen?"
+    },
+    {
+      "klasse": 3,
+      "erkennen": ["feuer", "kerze", "feuerloescher", "feuerwehrauto", "feuerwehr"],
+      "sortieren": [],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Ein Feuer braucht Brennstoff, Luft und Wärme.",
+          "image": "1F525",
+          "richtig": true,
+          "regel": "Fehlt eins davon, geht das Feuer aus."
+        },
+        {
+          "text": "Brennendes Fett löscht man mit Wasser.",
+          "image": "1F373",
+          "richtig": false,
+          "regel": "Niemals Wasser auf brennendes Fett! Deckel drauf, dann fehlt dem Feuer die Luft."
+        },
+        {
+          "text": "Die Feuerwehr erreicht man unter der Nummer 112.",
+          "image": "260E",
+          "richtig": true,
+          "regel": "Die 112 ist kostenlos, auch vom Handy."
+        },
+        {
+          "text": "Wenn es brennt, fährt man mit dem Aufzug nach unten.",
+          "image": "1F525",
+          "richtig": false,
+          "regel": "Bei Feuer nie den Aufzug nehmen. Ist das Treppenhaus voller Rauch: in der Wohnung bleiben, Tür zu, am Fenster um Hilfe rufen."
+        },
+        {
+          "text": "Ein Rauchmelder piept, wenn es brennt.",
+          "image": "1F6A8",
+          "richtig": true,
+          "regel": "Er warnt uns, auch wenn wir schlafen."
+        },
+        {
+          "text": "Kinder dürfen allein mit Streichhölzern spielen.",
+          "image": "1F525",
+          "richtig": false,
+          "regel": "Feuer nur zusammen mit Erwachsenen anzünden."
+        }
+      ],
+      "suchbilder": [],
+      "ablaeufe": ["notruf"],
+      "id": "feuer",
+      "title": "Feuer",
+      "icon": "🔥",
+      "term": 2,
+      "lehrplan": "HSU 3/4 3.2",
+      "quelle": "LehrplanPLUS HSU 3/4, 3.2 Natur und Umwelt: Verbrennung, Löschen, Brandschutz, Notruf",
+      "forscherauftrag": "Übt zusammen einen Notruf mit dem Telefon (ohne zu wählen!): Wo, was, wie viele? Schaut nach, wo bei euch der Rauchmelder hängt."
+    },
+    {
+      "klasse": 3,
+      "erkennen": [],
+      "sortieren": [],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Man darf nie direkt in die Sonne schauen.",
+          "image": "2600",
+          "richtig": true,
+          "regel": "Das grelle Licht kann die Augen für immer schädigen."
+        },
+        {
+          "text": "Eine Sonnenbrille schützt die Augen vor grellem Licht.",
+          "image": "1F576",
+          "richtig": true,
+          "regel": "Im Schnee und am Wasser ist das Licht besonders hell."
+        },
+        {
+          "text": "Beim Werken schützt eine Schutzbrille die Augen.",
+          "image": "1F97D",
+          "richtig": true,
+          "regel": "So fliegen keine Späne ins Auge."
+        },
+        {
+          "text": "Stundenlang auf den Bildschirm schauen ist gut für die Augen.",
+          "image": "1F4F1",
+          "richtig": false,
+          "regel": "Mach Pausen und schau in die Ferne. Das entspannt die Augen."
+        },
+        {
+          "text": "Im Dunkeln wird die Pupille größer.",
+          "image": "1F441",
+          "richtig": true,
+          "regel": "Dann kommt mehr Licht ins Auge."
+        },
+        {
+          "text": "Die Augen sehen auch ganz ohne Licht.",
+          "image": "1F440",
+          "richtig": false,
+          "regel": "Ohne Licht sehen wir nichts."
+        },
+        {
+          "text": "Die Wimpern schützen das Auge vor Staub.",
+          "image": "1F441",
+          "richtig": true,
+          "regel": "Auch das Blinzeln und die Tränen halten das Auge sauber."
+        }
+      ],
+      "suchbilder": [
+        {
+          "id": "auge-teile",
+          "hintergrund": "auge",
+          "stellen": [
+            {
+              "key": "braue",
+              "box": [86, 34, 228, 46],
+              "form": "teil"
+            },
+            {
+              "key": "wimpern",
+              "box": [120, 84, 160, 28],
+              "form": "teil"
+            },
+            {
+              "key": "weiss-l",
+              "box": [104, 126, 52, 48],
+              "form": "teil"
+            },
+            {
+              "key": "weiss-r",
+              "box": [244, 126, 52, 48],
+              "form": "teil"
+            },
+            {
+              "key": "iris",
+              "box": [160, 110, 80, 80],
+              "form": "teil"
+            },
+            {
+              "key": "pupille",
+              "box": [184, 134, 32, 32],
+              "form": "teil"
+            }
+          ],
+          "fragen": [
+            {
+              "frage": "Wo ist die Pupille? Tippe sie an.",
+              "richtig": ["pupille"],
+              "regel": "Die Pupille ist das schwarze Loch in der Mitte. Durch sie fällt Licht ins Auge."
+            },
+            {
+              "frage": "Wo ist die Iris, die Regenbogenhaut? Tippe sie an.",
+              "richtig": ["iris"],
+              "regel": "Die Iris gibt dem Auge seine Farbe. Sie macht die Pupille größer oder kleiner."
+            },
+            {
+              "frage": "Wo ist die Lederhaut, das Weiße im Auge? Tippe sie an.",
+              "richtig": ["weiss-l", "weiss-r"],
+              "regel": "Die Lederhaut ist fest und schützt das Auge."
+            },
+            {
+              "frage": "Wo sind die Wimpern? Tippe sie an.",
+              "richtig": ["wimpern"],
+              "regel": "Die Wimpern halten Staub vom Auge fern."
+            },
+            {
+              "frage": "Wo ist die Augenbraue? Tippe sie an.",
+              "richtig": ["braue"],
+              "regel": "Die Augenbraue hält Schweiß und Regen vom Auge fern."
+            }
+          ]
+        }
+      ],
+      "ablaeufe": [],
+      "id": "auge",
+      "title": "Das Auge",
+      "icon": "👁️",
+      "term": 1,
+      "lehrplan": "HSU 3/4 2.1",
+      "quelle": "LehrplanPLUS HSU 3/4, 2.1 Körper und Gesundheit: Sinnesorgan Auge, Schutz der Augen",
+      "forscherauftrag": "Schaut euch im Spiegel die Augen an: Macht das Licht aus und wieder an. Was passiert mit dem schwarzen Punkt in der Mitte, der Pupille?"
+    },
+    {
+      "klasse": 3,
+      "erkennen": [],
+      "sortieren": [],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Ein Jahrzehnt hat zehn Jahre.",
+          "image": "1F4C5",
+          "richtig": true,
+          "regel": "Jahrzehnt kommt von zehn Jahren."
+        },
+        {
+          "text": "Ein Jahrhundert hat hundert Jahre.",
+          "image": "23F3",
+          "richtig": true,
+          "regel": "Hundert Jahre sind ein Jahrhundert."
+        },
+        {
+          "text": "Ein Jahrtausend hat hundert Jahre.",
+          "image": "23F3",
+          "richtig": false,
+          "regel": "Ein Jahrtausend hat tausend Jahre."
+        },
+        {
+          "text": "Morgen liegt in der Vergangenheit.",
+          "image": "1F4C5",
+          "richtig": false,
+          "regel": "Morgen liegt in der Zukunft, gestern in der Vergangenheit."
+        },
+        {
+          "text": "Als Opa ein Kind war, ist Vergangenheit.",
+          "image": "1F474",
+          "richtig": true,
+          "regel": "Was schon passiert ist, gehört zur Vergangenheit."
+        },
+        {
+          "text": "Die Dinosaurier lebten vor den ersten Menschen.",
+          "image": "1F996",
+          "richtig": true,
+          "regel": "Die Dinosaurier starben vor sehr langer Zeit aus, lange bevor es Menschen gab."
+        }
+      ],
+      "suchbilder": [],
+      "ablaeufe": ["zeitleiste"],
+      "id": "zeit",
+      "title": "Zeit und Zeitleiste",
+      "icon": "⏳",
+      "term": 2,
+      "lehrplan": "HSU 3/4 4.1",
+      "quelle": "LehrplanPLUS HSU 3/4, 4.1 Zeit und Wandel: Zeiteinheiten, Zeitleiste, Vergangenheit, Gegenwart und Zukunft",
+      "forscherauftrag": "Macht eine Zeitleiste von deinem Leben: Geburt, erster Zahn, Kindergarten, Schule. Fragt Oma und Opa, wie es war, als sie in die dritte Klasse gingen."
+    },
+    {
+      "klasse": 4,
+      "erkennen": ["ente", "frosch", "fisch-hsu", "seerose", "biber", "schwan"],
+      "sortieren": [],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Frösche legen ihren Laich ins Wasser.",
+          "image": "1F438",
+          "richtig": true,
+          "regel": "Aus dem Laich schlüpfen Kaulquappen."
+        },
+        {
+          "text": "Müll im Bach schadet den Tieren.",
+          "image": "1F30A",
+          "richtig": true,
+          "regel": "Tiere verfangen sich darin oder fressen Plastik."
+        },
+        {
+          "text": "Der Biber baut Dämme aus Ästen.",
+          "image": "1F9AB",
+          "richtig": true,
+          "regel": "Mit dem Damm staut er das Wasser zu einem kleinen See."
+        },
+        {
+          "text": "Fische atmen mit einer Lunge.",
+          "image": "1F41F",
+          "richtig": false,
+          "regel": "Fische atmen mit Kiemen."
+        },
+        {
+          "text": "Am Ufer darf man Pflanzen ausreißen und Tiere mitnehmen.",
+          "image": "1FAB7",
+          "richtig": false,
+          "regel": "Pflanzen und Tiere am Wasser sind geschützt. Nur anschauen!"
+        }
+      ],
+      "suchbilder": [],
+      "ablaeufe": ["kette-teich"],
+      "id": "gewaesser",
+      "title": "Lebensraum Gewässer",
+      "icon": "🦆",
+      "term": 1,
+      "lehrplan": "HSU 3/4 3.1",
+      "quelle": "LehrplanPLUS HSU 3/4, 3.1: Lebensraum Gewässer, Tiere und Pflanzen, Einfluss des Menschen",
+      "forscherauftrag": "Beobachtet an einem Bach oder Teich: Welche Tiere seht ihr im Wasser, welche am Ufer? Schöpft vorsichtig etwas Wasser und schaut mit der Lupe hinein."
+    },
+    {
+      "klasse": 4,
+      "erkennen": [],
+      "sortieren": [
+        {
+          "id": "leiter",
+          "frage": "Leitet das den Strom?",
+          "optionen": true,
+          "gruppen": [
+            {
+              "id": "ja",
+              "title": "leitet",
+              "image": "26A1"
+            },
+            {
+              "id": "nein",
+              "title": "leitet nicht",
+              "image": "274C"
+            }
+          ],
+          "zuordnung": {
+            "nagel": "ja",
+            "muenze": "ja",
+            "loeffel": "ja",
+            "bueroklammer": "ja",
+            "holz": "nein",
+            "papier": "nein",
+            "wolle": "nein",
+            "glasflasche": "nein"
+          }
+        }
+      ],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Eine Lampe leuchtet nur, wenn der Stromkreis geschlossen ist.",
+          "image": "1F4A1",
+          "richtig": true,
+          "regel": "Der Strom muss im Kreis fließen können."
+        },
+        {
+          "text": "Mit Strom aus der Steckdose darf man experimentieren.",
+          "image": "1F50C",
+          "richtig": false,
+          "regel": "Strom aus der Steckdose ist lebensgefährlich. Experimente nur mit einer Batterie."
+        },
+        {
+          "text": "Metalle leiten den Strom.",
+          "image": "1F529",
+          "richtig": true,
+          "regel": "Darum sind Kabel innen aus Kupfer."
+        },
+        {
+          "text": "Holz leitet den Strom gut.",
+          "image": "1FAB5",
+          "richtig": false,
+          "regel": "Trockenes Holz leitet keinen Strom."
+        },
+        {
+          "text": "Licht ausmachen, wenn man den Raum verlässt, spart Energie.",
+          "image": "1F4A1",
+          "richtig": true,
+          "regel": "Energie sparen schont die Umwelt und kostet weniger."
+        },
+        {
+          "text": "Bei Gewitter ist man unter einem einzelnen Baum sicher.",
+          "image": "26C8",
+          "richtig": false,
+          "regel": "Bei Gewitter nie unter einen einzelnen Baum stellen. Am sichersten ist ein Haus oder ein Auto."
+        }
+      ],
+      "suchbilder": [],
+      "ablaeufe": [],
+      "id": "strom",
+      "title": "Strom",
+      "icon": "⚡",
+      "term": 1,
+      "lehrplan": "HSU 3/4 3.2",
+      "quelle": "LehrplanPLUS HSU 3/4, 3.2: elektrischer Strom, Leiter und Nichtleiter, Stromkreis, Sicherheit, Energie sparen",
+      "forscherauftrag": "Baut mit einer Flachbatterie, einem Lämpchen und zwei Kabeln einen Stromkreis. Testet: Welche Dinge leiten den Strom, wenn ihr sie dazwischen haltet?"
+    },
+    {
+      "klasse": 4,
+      "erkennen": ["kompass", "landkarte", "globus", "wegweiser"],
+      "sortieren": [],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Die Sonne geht im Osten auf.",
+          "image": "2600",
+          "richtig": true,
+          "regel": "Im Osten geht sie auf, im Süden steht sie mittags, im Westen geht sie unter."
+        },
+        {
+          "text": "Die Sonne geht im Norden unter.",
+          "image": "2600",
+          "richtig": false,
+          "regel": "Die Sonne geht im Westen unter."
+        },
+        {
+          "text": "Auf einer Karte ist Norden meistens oben.",
+          "image": "1F5FA",
+          "richtig": true,
+          "regel": "Darum zeigt der Pfeil auf Karten nach oben."
+        },
+        {
+          "text": "Die Legende erklärt die Zeichen auf der Karte.",
+          "image": "1F5FA",
+          "richtig": true,
+          "regel": "In der Legende steht zum Beispiel, welches Zeichen für eine Kirche steht."
+        },
+        {
+          "text": "Die Kompassnadel zeigt nach Süden.",
+          "image": "1F9ED",
+          "richtig": false,
+          "regel": "Die Kompassnadel zeigt nach Norden."
+        }
+      ],
+      "suchbilder": [],
+      "ablaeufe": [],
+      "id": "orientierung",
+      "title": "Orientierung und Karten",
+      "icon": "🧭",
+      "term": 1,
+      "lehrplan": "HSU 3/4 5.1",
+      "quelle": "LehrplanPLUS HSU 3/4, 5.1: Himmelsrichtungen, Karten, Kartenzeichen und Legende, Maßstab",
+      "forscherauftrag": "Stellt euch am Mittag nach draußen: Wo steht die Sonne? Dort ist Süden. Zeigt dann nach Norden, Osten und Westen."
+    },
+    {
+      "klasse": 4,
+      "erkennen": [],
+      "sortieren": [
+        {
+          "id": "fluss-gebirge",
+          "frage": "Ist das ein Fluss oder ein Gebirge?",
+          "optionen": true,
+          "gruppen": [
+            {
+              "id": "fluss",
+              "title": "Fluss",
+              "image": "1F30A"
+            },
+            {
+              "id": "gebirge",
+              "title": "Berg oder Gebirge",
+              "image": "26F0"
+            }
+          ],
+          "zuordnung": {
+            "donau": "fluss",
+            "isar": "fluss",
+            "main": "fluss",
+            "inn": "fluss",
+            "zugspitze": "gebirge",
+            "alpen": "gebirge",
+            "bayerischer-wald": "gebirge",
+            "fichtelgebirge": "gebirge"
+          }
+        }
+      ],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Die Hauptstadt von Bayern ist München.",
+          "image": "1F3F4-E0064-E0065-E0062-E0079-E007F",
+          "richtig": true,
+          "regel": "München ist die Landeshauptstadt."
+        },
+        {
+          "text": "Bayern hat sieben Regierungsbezirke.",
+          "image": "1F3F4-E0064-E0065-E0062-E0079-E007F",
+          "richtig": true,
+          "regel": "Oberbayern, Niederbayern, Oberpfalz, Oberfranken, Mittelfranken, Unterfranken und Schwaben."
+        },
+        {
+          "text": "Der höchste Berg Deutschlands ist die Zugspitze.",
+          "image": "1F3D4",
+          "richtig": true,
+          "regel": "Die Zugspitze liegt in Bayern und ist fast 3000 Meter hoch."
+        },
+        {
+          "text": "Bayern liegt am Meer.",
+          "image": "1F3F4-E0064-E0065-E0062-E0079-E007F",
+          "richtig": false,
+          "regel": "Bayern liegt im Süden Deutschlands, weit weg vom Meer."
+        },
+        {
+          "text": "Die Hauptstadt von Deutschland ist Nürnberg.",
+          "image": "1F1E9-1F1EA",
+          "richtig": false,
+          "regel": "Die Hauptstadt von Deutschland ist Berlin."
+        },
+        {
+          "text": "Deutschland gehört zur Europäischen Union.",
+          "image": "1F1EA-1F1FA",
+          "richtig": true,
+          "regel": "In der EU arbeiten viele Länder Europas zusammen."
+        }
+      ],
+      "suchbilder": [],
+      "ablaeufe": ["gemeinde-gross"],
+      "id": "bayern",
+      "title": "Bayern, Deutschland, Europa",
+      "icon": "🗺️",
+      "term": 2,
+      "lehrplan": "HSU 3/4 5.1",
+      "quelle": "LehrplanPLUS HSU 3/4, 5.1: Gemeinde, Landkreis, Regierungsbezirk, Bayern in Deutschland und Europa, Flüsse und Gebirge",
+      "forscherauftrag": "Sucht auf einer Bayernkarte euren Wohnort. In welchem Regierungsbezirk liegt er? Welcher Fluss ist in der Nähe?"
+    },
+    {
+      "klasse": 4,
+      "erkennen": [
+        "schild-vorfahrt-achten",
+        "schild-stop",
+        "schild-vorfahrtstrasse",
+        "schild-radweg",
+        "schild-fahrrad-verboten"
+      ],
+      "sortieren": [
+        {
+          "id": "sicher",
+          "frage": "Was gehört zu einem verkehrssicheren Fahrrad?",
+          "gruppen": [
+            {
+              "id": "ja",
+              "title": "gehört dazu",
+              "image": "2705"
+            },
+            {
+              "id": "nein",
+              "title": "gehört nicht dazu",
+              "image": "274C"
+            }
+          ],
+          "zuordnung": {
+            "klingel-rad": "ja",
+            "fahrradlicht": "ja",
+            "reflektor": "ja",
+            "luftballon": "nein",
+            "teddy": "nein",
+            "handy": "nein"
+          }
+        }
+      ],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Ein Fahrrad braucht zwei Bremsen, die unabhängig voneinander wirken.",
+          "image": "1F6B2",
+          "richtig": true,
+          "regel": "So steht es in der Straßenverkehrs-Ordnung."
+        },
+        {
+          "text": "Mit einem Helm bist du beim Sturz besser geschützt.",
+          "image": "26D1",
+          "richtig": true,
+          "regel": "Der Helm ist nicht Pflicht, aber er schützt deinen Kopf."
+        },
+        {
+          "text": "Beim Stoppschild darf man langsam weiterrollen.",
+          "image": "fibel-schild-stop",
+          "richtig": false,
+          "regel": "Beim Stoppschild musst du ganz anhalten."
+        },
+        {
+          "text": "Rechts vor links gilt, wenn keine Schilder da sind.",
+          "image": "1F6B2",
+          "richtig": true,
+          "regel": "Wer von rechts kommt, darf zuerst fahren."
+        },
+        {
+          "text": "Beim Abbiegen gibst du mit dem Arm ein Handzeichen.",
+          "image": "270B",
+          "richtig": true,
+          "regel": "So wissen die anderen, wohin du fährst."
+        },
+        {
+          "text": "Während der Fahrt darf man mit dem Handy telefonieren.",
+          "image": "1F4F1",
+          "richtig": false,
+          "regel": "Beim Radfahren ist das Handy verboten. Du brauchst beide Hände und deine Aufmerksamkeit."
+        }
+      ],
+      "suchbilder": [],
+      "ablaeufe": [],
+      "id": "radfahren",
+      "title": "Radfahren",
+      "icon": "🚲",
+      "term": 2,
+      "lehrplan": "HSU 3/4 5.3",
+      "quelle": "LehrplanPLUS HSU 3/4, 5.3: verkehrssicheres Fahrrad, Verkehrszeichen, Vorfahrt; Straßenverkehrs-Ordnung (StVO)",
+      "forscherauftrag": "Prüft zusammen dein Fahrrad: Bremsen, Klingel, Licht vorne und hinten, Reflektoren. Die App ersetzt nicht das Üben im Verkehr und die Radfahrausbildung."
+    },
+    {
+      "klasse": 4,
+      "erkennen": [],
+      "sortieren": [],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Die Bürgerinnen und Bürger wählen den Bürgermeister.",
+          "image": "1F5F3",
+          "richtig": true,
+          "regel": "In Bayern wird der Bürgermeister direkt gewählt."
+        },
+        {
+          "text": "Bei einer Wahl ist jede Stimme gleich viel wert.",
+          "image": "1F5F3",
+          "richtig": true,
+          "regel": "Das ist ein Grundsatz der Demokratie."
+        },
+        {
+          "text": "Der Bürgermeister entscheidet im Gemeinderat immer allein.",
+          "image": "1F3DB",
+          "richtig": false,
+          "regel": "Der Gemeinderat stimmt gemeinsam ab. Die Mehrheit entscheidet."
+        },
+        {
+          "text": "Kinder haben eigene Rechte.",
+          "image": "1F9D2",
+          "richtig": true,
+          "regel": "Zum Beispiel das Recht auf Bildung, auf Spiel und auf Schutz."
+        },
+        {
+          "text": "Bei einer Mehrheitsentscheidung gewinnt, wer am lautesten ist.",
+          "image": "270B",
+          "richtig": false,
+          "regel": "Es gewinnt der Vorschlag, für den die meisten stimmen."
+        }
+      ],
+      "suchbilder": [],
+      "ablaeufe": ["abstimmen"],
+      "id": "gemeinde",
+      "title": "Gemeinde und Demokratie",
+      "icon": "🏛️",
+      "term": 2,
+      "lehrplan": "HSU 3/4 1.1",
+      "quelle": "LehrplanPLUS HSU 3/4, 1.1: Gemeinde, Bürgermeister und Gemeinderat, Mehrheitsentscheidung, Kinderrechte",
+      "forscherauftrag": "Schaut auf der Internetseite eurer Gemeinde nach: Wie heißt eure Bürgermeisterin oder euer Bürgermeister? Gibt es ein Kinder- oder Jugendparlament?"
+    },
+    {
+      "klasse": 4,
+      "erkennen": [],
+      "sortieren": [],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Eine kleine Wunde deckt man mit einem Pflaster ab.",
+          "image": "1FA79",
+          "richtig": true,
+          "regel": "Vorher vorsichtig sauber machen."
+        },
+        {
+          "text": "Bei Nasenbluten legt man den Kopf weit nach hinten.",
+          "image": "1F443",
+          "richtig": false,
+          "regel": "Den Kopf leicht nach vorne beugen und einen kühlen Lappen in den Nacken legen."
+        },
+        {
+          "text": "Die 112 darf jeder anrufen, auch Kinder.",
+          "image": "260E",
+          "richtig": true,
+          "regel": "Der Notruf ist kostenlos und geht von jedem Handy."
+        },
+        {
+          "text": "Einem Verletzten Mut zuzusprechen hilft ihm.",
+          "image": "1F917",
+          "richtig": true,
+          "regel": "Trösten und dableiben gehört zur Ersten Hilfe."
+        },
+        {
+          "text": "Eine kleine Verbrennung kühlt man mit Eiswürfeln.",
+          "image": "1F9CA",
+          "richtig": false,
+          "regel": "Kühle sie kurz unter fließendem, nicht eiskaltem Wasser."
+        }
+      ],
+      "suchbilder": [],
+      "ablaeufe": ["erste-hilfe", "notruf"],
+      "id": "erste-hilfe",
+      "title": "Erste Hilfe und Notruf",
+      "icon": "🩹",
+      "term": 1,
+      "lehrplan": "HSU 3/4 2.1",
+      "quelle": "LehrplanPLUS HSU 3/4, 2.1: Verhalten in Notsituationen, Erste Hilfe, Notruf",
+      "forscherauftrag": "Schaut zusammen in euren Verbandskasten: Was ist darin? Übt einen Notruf, ohne wirklich zu wählen."
+    },
+    {
+      "klasse": 4,
+      "erkennen": ["hammer", "saege", "schere", "zahnrad-hsu", "kran", "bruecke", "roboter"],
+      "sortieren": [],
+      "paare": [],
+      "aussagen": [
+        {
+          "text": "Mit einem langen Hebel braucht man weniger Kraft.",
+          "image": "1F528",
+          "richtig": true,
+          "regel": "Je länger der Hebel, desto leichter geht es."
+        },
+        {
+          "text": "Eine Schere besteht aus zwei Hebeln.",
+          "image": "2702",
+          "richtig": true,
+          "regel": "Die beiden Hälften drehen sich um eine Schraube."
+        },
+        {
+          "text": "Zahnräder können eine Drehung weitergeben.",
+          "image": "2699",
+          "richtig": true,
+          "regel": "Greift ein Zahnrad in ein anderes, dreht sich das andere mit."
+        },
+        {
+          "text": "Ein kleines Zahnrad dreht sich langsamer als das große, in das es greift.",
+          "image": "2699",
+          "richtig": false,
+          "regel": "Das kleine Zahnrad dreht sich schneller."
+        },
+        {
+          "text": "Dreiecke machen Brücken und Kräne stabil.",
+          "image": "1F309",
+          "richtig": true,
+          "regel": "Ein Dreieck lässt sich nicht verschieben."
+        }
+      ],
+      "suchbilder": [],
+      "ablaeufe": ["werkzeug-maschine"],
+      "id": "technik",
+      "title": "Technik: Hebel, Zahnrad, Brücke",
+      "icon": "⚙️",
+      "term": 2,
+      "lehrplan": "HSU 3/4 6.1, 6.2",
+      "quelle": "LehrplanPLUS HSU 3/4, 6.1 und 6.2: Hebel, Zahnräder, vom Werkzeug zur Maschine, Stabilität von Bauwerken",
+      "forscherauftrag": "Hebt mit einem langen und einem kurzen Lineal ein Buch an, das auf einem Stift als Drehpunkt liegt. Womit geht es leichter?"
+    }
+  ]
+}

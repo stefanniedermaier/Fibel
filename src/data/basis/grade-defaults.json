@@ -17,8 +17,16 @@
     "recognitionTolerance": 1,
     "rewardDays": 14,
     "voiceURI": null,
+    "voiceURIEn": null,
+    "schreibschrift": null,
     "speechRate": 0.85,
-    "levels": {}
+    "levels": {},
+    "units": {},
+    "flashMs": 1500,
+    "lernwoerter": [],
+    "schreibwerkstatt": false,
+    "muelltonnen": ["papier", "gelb", "bio", "glas", "rest"],
+    "focus": {}
   },
   "grades": {
     "1": {

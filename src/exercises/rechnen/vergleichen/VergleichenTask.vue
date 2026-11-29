@@ -24,14 +24,14 @@ function answer(correct: boolean) {
     <div class="compare">
       <div class="side">
         <span class="number">{{ data.a }}</span>
-        <TenFrame :count="data.a" small />
+        <TenFrame :count="data.a" :cells="data.a > 10 || data.b > 10 ? 20 : 10" small />
       </div>
       <span class="sign" :class="{ shown: solved || revealed }">
         {{ solved || revealed ? data.correctKey : '?' }}
       </span>
       <div class="side">
         <span class="number">{{ data.b }}</span>
-        <TenFrame :count="data.b" small />
+        <TenFrame :count="data.b" :cells="data.a > 10 || data.b > 10 ? 20 : 10" small />
       </div>
     </div>
     <ChoiceButtons
@@ -51,11 +51,7 @@ function answer(correct: boolean) {
 
 <style scoped>
 .task {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
   gap: clamp(20px, 5vh, 40px);
-  width: 100%;
 }
 
 .compare {

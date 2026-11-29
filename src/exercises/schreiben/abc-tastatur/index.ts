@@ -5,7 +5,9 @@
 import type { ExerciseModule } from '../../types'
 import { findWord, itemId, spoken, writingPool, type SchreibenParams } from '../shared'
 import { tippenData, type TippenData } from '../tippen'
-import TippenTask from '../tippen/TippenTask.vue'
+import { lazy } from '../../lazy'
+
+const TippenTask = lazy(() => import('../tippen/TippenTask.vue'))
 
 export { marks, matches } from '../tippen'
 export type AbcTastaturData = TippenData

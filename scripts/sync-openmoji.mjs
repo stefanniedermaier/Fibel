@@ -1,7 +1,10 @@
 #!/usr/bin/env node
 /**
  * Copies exactly the OpenMoji SVGs the app uses into public/img/openmoji/.
- * Collects every "image" value from the JSON files under src/data/.
+ * Collects every "image" value (and the codes in "scene" and "images" lists) from the
+ * JSON files under src/data/.
+ * Codes starting with "fibel-" are our own drawings in src/data/bilder/ (MIT, in the
+ * style of OpenMoji), e.g. "fibel-ampel-rot" → src/data/bilder/ampel-rot.svg.
  * Usage: npm run data:openmoji
  */
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync } from 'node:fs'
@@ -12,6 +15,8 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const dataDir = join(root, 'src', 'data')
 const sourceDir = join(root, 'node_modules', 'openmoji', 'color', 'svg')
 const targetDir = join(root, 'public', 'img', 'openmoji')
+const ownDir = join(root, 'src', 'data', 'bilder')
+const OWN = 'fibel-'
 
 function jsonFiles(dir) {
   return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
@@ -21,11 +26,16 @@ function jsonFiles(dir) {
   })
 }
 
+/** Keys whose value is a list of OpenMoji codes (e.g. the picture of a sentence). */
+const IMAGE_LISTS = new Set(['scene', 'images'])
+
 function collectImages(value, found) {
   if (Array.isArray(value)) value.forEach((v) => collectImages(v, found))
   else if (value && typeof value === 'object') {
     for (const [key, v] of Object.entries(value)) {
       if (key === 'image' && typeof v === 'string') found.add(v)
+      else if (IMAGE_LISTS.has(key) && Array.isArray(v) && v.every((c) => typeof c === 'string'))
+        v.forEach((c) => found.add(c))
       else collectImages(v, found)
     }
   }
@@ -43,7 +53,9 @@ for (const file of jsonFiles(dataDir)) collectImages(JSON.parse(readFileSync(fil
 mkdirSync(targetDir, { recursive: true })
 const missing = []
 for (const code of codes) {
-  const source = join(sourceDir, `${code}.svg`)
+  const source = code.startsWith(OWN)
+    ? join(ownDir, `${code.slice(OWN.length)}.svg`)
+    : join(sourceDir, `${code}.svg`)
   if (existsSync(source)) copyFileSync(source, join(targetDir, `${code}.svg`))
   else missing.push(code)
 }

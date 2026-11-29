@@ -15,7 +15,9 @@ import {
   writingPool,
   type SchreibenParams,
 } from '../shared'
-import KaestchenTask from './KaestchenTask.vue'
+import { lazy } from '../../lazy'
+
+const KaestchenTask = lazy(() => import('./KaestchenTask.vue'))
 
 export interface KaestchenData {
   image?: string

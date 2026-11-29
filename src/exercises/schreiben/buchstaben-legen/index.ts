@@ -16,8 +16,10 @@ import {
   type SchreibenParams,
 } from '../shared'
 import { tippenData, type TippenData } from '../tippen'
-import TippenTask from '../tippen/TippenTask.vue'
-import LueckeTask from './LueckeTask.vue'
+import { lazy } from '../../lazy'
+
+const TippenTask = lazy(() => import('../tippen/TippenTask.vue'))
+const LueckeTask = lazy(() => import('./LueckeTask.vue'))
 
 export type BuchstabenLegenData = TippenData
 

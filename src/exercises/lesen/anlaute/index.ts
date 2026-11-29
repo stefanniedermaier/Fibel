@@ -7,7 +7,6 @@
 import { MIN_ANLAUT_GROUP, groupBy } from '@/core/hoeren'
 import { shuffle } from '@/core/random'
 import type { ExerciseModule, LearnerContext } from '../../types'
-import ListenPictureTask from '../hoeren/ListenPictureTask.vue'
 import {
   listenPool,
   pickDifferent,
@@ -18,6 +17,9 @@ import {
   type ListenPictureData,
 } from '../hoeren/shared'
 import { itemId, type LesenParams } from '../shared'
+import { lazy } from '../../lazy'
+
+const ListenPictureTask = lazy(() => import('../hoeren/ListenPictureTask.vue'))
 
 /** Initial-sound groups that are big enough to be asked. */
 function usableGroups(ctx: LearnerContext, params: LesenParams) {

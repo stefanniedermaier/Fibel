@@ -1,0 +1,420 @@
+[
+  {
+    "id": "million",
+    "text": "Million",
+    "syllables": ["Mil", "li", "on"],
+    "wortart": "nomen",
+    "artikel": "die",
+    "plural": "Millionen",
+    "category": "woerter",
+    "schwerpunkt": "doppel"
+  },
+  {
+    "id": "kilometer",
+    "text": "Kilometer",
+    "syllables": ["Ki", "lo", "me", "ter"],
+    "wortart": "nomen",
+    "artikel": "der",
+    "plural": "Kilometer",
+    "category": "woerter",
+    "schwerpunkt": "trennen"
+  },
+  {
+    "id": "fahrrad",
+    "text": "Fahrrad",
+    "syllables": ["Fahr", "rad"],
+    "wortart": "nomen",
+    "artikel": "das",
+    "plural": "Fahrräder",
+    "category": "fahrzeuge",
+    "schwerpunkt": "verhaertung",
+    "ableiten": {
+      "wort": "Fahrräder",
+      "von": "Fahrrad"
+    }
+  },
+  {
+    "id": "bremse",
+    "text": "Bremse",
+    "syllables": ["Brem", "se"],
+    "wortart": "nomen",
+    "artikel": "die",
+    "plural": "Bremsen",
+    "category": "fahrzeuge",
+    "schwerpunkt": "trennen"
+  },
+  {
+    "id": "klingel",
+    "text": "Klingel",
+    "syllables": ["Klin", "gel"],
+    "wortart": "nomen",
+    "artikel": "die",
+    "plural": "Klingeln",
+    "category": "fahrzeuge",
+    "schwerpunkt": "ng",
+    "image": "1F514"
+  },
+  {
+    "id": "verkehr",
+    "text": "Verkehr",
+    "syllables": ["Ver", "kehr"],
+    "wortart": "nomen",
+    "artikel": "der",
+    "plural": "Verkehre",
+    "category": "fahrzeuge",
+    "schwerpunkt": "h"
+  },
+  {
+    "id": "kreuzung",
+    "text": "Kreuzung",
+    "syllables": ["Kreu", "zung"],
+    "wortart": "nomen",
+    "artikel": "die",
+    "plural": "Kreuzungen",
+    "category": "fahrzeuge",
+    "schwerpunkt": "eu"
+  },
+  {
+    "id": "vorfahrt",
+    "text": "Vorfahrt",
+    "syllables": ["Vor", "fahrt"],
+    "wortart": "nomen",
+    "artikel": "die",
+    "plural": "Vorfahrten",
+    "category": "fahrzeuge",
+    "schwerpunkt": "h"
+  },
+  {
+    "id": "gemeinde",
+    "text": "Gemeinde",
+    "syllables": ["Ge", "mein", "de"],
+    "wortart": "nomen",
+    "artikel": "die",
+    "plural": "Gemeinden",
+    "category": "menschen",
+    "schwerpunkt": "ei"
+  },
+  {
+    "id": "buergermeister",
+    "text": "Bürgermeister",
+    "syllables": ["Bür", "ger", "meis", "ter"],
+    "wortart": "nomen",
+    "artikel": "der",
+    "plural": "Bürgermeister",
+    "category": "menschen",
+    "schwerpunkt": "r"
+  },
+  {
+    "id": "strom",
+    "text": "Strom",
+    "syllables": ["Strom"],
+    "wortart": "nomen",
+    "artikel": "der",
+    "plural": "Ströme",
+    "category": "natur",
+    "schwerpunkt": "st"
+  },
+  {
+    "id": "batterie",
+    "text": "Batterie",
+    "syllables": ["Bat", "te", "rie"],
+    "wortart": "nomen",
+    "artikel": "die",
+    "plural": "Batterien",
+    "category": "dinge",
+    "schwerpunkt": "doppel",
+    "image": "1F50B"
+  },
+  {
+    "id": "schalter",
+    "text": "Schalter",
+    "syllables": ["Schal", "ter"],
+    "wortart": "nomen",
+    "artikel": "der",
+    "plural": "Schalter",
+    "category": "dinge",
+    "schwerpunkt": "sch"
+  },
+  {
+    "id": "lampe",
+    "text": "Lampe",
+    "syllables": ["Lam", "pe"],
+    "wortart": "nomen",
+    "artikel": "die",
+    "plural": "Lampen",
+    "category": "dinge",
+    "schwerpunkt": "trennen"
+  },
+  {
+    "id": "karte",
+    "text": "Karte",
+    "syllables": ["Kar", "te"],
+    "wortart": "nomen",
+    "artikel": "die",
+    "plural": "Karten",
+    "category": "dinge",
+    "schwerpunkt": "r"
+  },
+  {
+    "id": "fluss",
+    "text": "Fluss",
+    "syllables": ["Fluss"],
+    "wortart": "nomen",
+    "artikel": "der",
+    "plural": "Flüsse",
+    "category": "natur",
+    "schwerpunkt": "doppel"
+  },
+  {
+    "id": "teich",
+    "text": "Teich",
+    "syllables": ["Teich"],
+    "wortart": "nomen",
+    "artikel": "der",
+    "plural": "Teiche",
+    "category": "natur",
+    "schwerpunkt": "ei"
+  },
+  {
+    "id": "ufer",
+    "text": "Ufer",
+    "syllables": ["U", "fer"],
+    "wortart": "nomen",
+    "artikel": "das",
+    "plural": "Ufer",
+    "category": "natur",
+    "schwerpunkt": "er"
+  },
+  {
+    "id": "ente-k4",
+    "text": "Ente",
+    "syllables": ["En", "te"],
+    "wortart": "nomen",
+    "artikel": "die",
+    "plural": "Enten",
+    "category": "tiere",
+    "schwerpunkt": "trennen",
+    "image": "1F986"
+  },
+  {
+    "id": "libelle",
+    "text": "Libelle",
+    "syllables": ["Li", "bel", "le"],
+    "wortart": "nomen",
+    "artikel": "die",
+    "plural": "Libellen",
+    "category": "tiere",
+    "schwerpunkt": "doppel"
+  },
+  {
+    "id": "pflaster",
+    "text": "Pflaster",
+    "syllables": ["Pflas", "ter"],
+    "wortart": "nomen",
+    "artikel": "das",
+    "plural": "Pflaster",
+    "category": "dinge",
+    "schwerpunkt": "pf",
+    "image": "1FA79"
+  },
+  {
+    "id": "verletzung",
+    "text": "Verletzung",
+    "syllables": ["Ver", "let", "zung"],
+    "wortart": "nomen",
+    "artikel": "die",
+    "plural": "Verletzungen",
+    "category": "koerper",
+    "schwerpunkt": "tz"
+  },
+  {
+    "id": "rechnung",
+    "text": "Rechnung",
+    "syllables": ["Rech", "nung"],
+    "wortart": "nomen",
+    "artikel": "die",
+    "plural": "Rechnungen",
+    "category": "woerter",
+    "schwerpunkt": "ch"
+  },
+  {
+    "id": "ergebnis",
+    "text": "Ergebnis",
+    "syllables": ["Er", "geb", "nis"],
+    "wortart": "nomen",
+    "artikel": "das",
+    "plural": "Ergebnisse",
+    "category": "woerter",
+    "schwerpunkt": "r"
+  },
+  {
+    "id": "nachricht",
+    "text": "Nachricht",
+    "syllables": ["Nach", "richt"],
+    "wortart": "nomen",
+    "artikel": "die",
+    "plural": "Nachrichten",
+    "category": "dinge",
+    "schwerpunkt": "ch"
+  },
+  {
+    "id": "zahnrad",
+    "text": "Zahnrad",
+    "syllables": ["Zahn", "rad"],
+    "wortart": "nomen",
+    "artikel": "das",
+    "plural": "Zahnräder",
+    "category": "dinge",
+    "schwerpunkt": "verhaertung",
+    "ableiten": {
+      "wort": "Zahnräder",
+      "von": "Zahnrad"
+    }
+  },
+  {
+    "id": "bruecke",
+    "text": "Brücke",
+    "syllables": ["Brü", "cke"],
+    "wortart": "nomen",
+    "artikel": "die",
+    "plural": "Brücken",
+    "category": "dinge",
+    "schwerpunkt": "ck",
+    "image": "1F309"
+  },
+  {
+    "id": "bremsen",
+    "text": "bremsen",
+    "syllables": ["brem", "sen"],
+    "wortart": "verb",
+    "er": "bremst",
+    "praeteritum": "bremste",
+    "perfekt": "hat gebremst",
+    "category": "tun",
+    "schwerpunkt": "trennen"
+  },
+  {
+    "id": "waehlen",
+    "text": "wählen",
+    "syllables": ["wäh", "len"],
+    "wortart": "verb",
+    "er": "wählt",
+    "praeteritum": "wählte",
+    "perfekt": "hat gewählt",
+    "category": "tun",
+    "schwerpunkt": "h"
+  },
+  {
+    "id": "entscheiden",
+    "text": "entscheiden",
+    "syllables": ["ent", "schei", "den"],
+    "wortart": "verb",
+    "er": "entscheidet",
+    "praeteritum": "entschied",
+    "perfekt": "hat entschieden",
+    "category": "tun",
+    "schwerpunkt": "ei"
+  },
+  {
+    "id": "verbinden",
+    "text": "verbinden",
+    "syllables": ["ver", "bin", "den"],
+    "wortart": "verb",
+    "er": "verbindet",
+    "praeteritum": "verband",
+    "perfekt": "hat verbunden",
+    "category": "tun",
+    "schwerpunkt": "en"
+  },
+  {
+    "id": "teilen",
+    "text": "teilen",
+    "syllables": ["tei", "len"],
+    "wortart": "verb",
+    "er": "teilt",
+    "praeteritum": "teilte",
+    "perfekt": "hat geteilt",
+    "category": "tun",
+    "schwerpunkt": "ei"
+  },
+  {
+    "id": "multiplizieren",
+    "text": "multiplizieren",
+    "syllables": ["mul", "ti", "pli", "zie", "ren"],
+    "wortart": "verb",
+    "er": "multipliziert",
+    "praeteritum": "multiplizierte",
+    "perfekt": "hat multipliziert",
+    "category": "tun",
+    "schwerpunkt": "ie"
+  },
+  {
+    "id": "dividieren",
+    "text": "dividieren",
+    "syllables": ["di", "vi", "die", "ren"],
+    "wortart": "verb",
+    "er": "dividiert",
+    "praeteritum": "dividierte",
+    "perfekt": "hat dividiert",
+    "category": "tun",
+    "schwerpunkt": "ie"
+  },
+  {
+    "id": "runden",
+    "text": "runden",
+    "syllables": ["run", "den"],
+    "wortart": "verb",
+    "er": "rundet",
+    "praeteritum": "rundete",
+    "perfekt": "hat gerundet",
+    "category": "tun",
+    "schwerpunkt": "en"
+  },
+  {
+    "id": "vergleichen",
+    "text": "vergleichen",
+    "syllables": ["ver", "glei", "chen"],
+    "wortart": "verb",
+    "er": "vergleicht",
+    "praeteritum": "verglich",
+    "perfekt": "hat verglichen",
+    "category": "tun",
+    "schwerpunkt": "ei"
+  },
+  {
+    "id": "gefaehrlich",
+    "text": "gefährlich",
+    "syllables": ["ge", "fähr", "lich"],
+    "wortart": "adjektiv",
+    "steigerung": ["gefährlicher", "am gefährlichsten"],
+    "category": "eigenschaften",
+    "schwerpunkt": "h"
+  },
+  {
+    "id": "vorsichtig",
+    "text": "vorsichtig",
+    "syllables": ["vor", "sich", "tig"],
+    "wortart": "adjektiv",
+    "steigerung": ["vorsichtiger", "am vorsichtigsten"],
+    "category": "eigenschaften",
+    "schwerpunkt": "ch"
+  },
+  {
+    "id": "wichtig",
+    "text": "wichtig",
+    "syllables": ["wich", "tig"],
+    "wortart": "adjektiv",
+    "steigerung": ["wichtiger", "am wichtigsten"],
+    "category": "eigenschaften",
+    "schwerpunkt": "ch"
+  },
+  {
+    "id": "sicher",
+    "text": "sicher",
+    "syllables": ["si", "cher"],
+    "wortart": "adjektiv",
+    "steigerung": ["sicherer", "am sichersten"],
+    "category": "eigenschaften",
+    "schwerpunkt": "er"
+  }
+]

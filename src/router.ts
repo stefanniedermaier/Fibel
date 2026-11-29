@@ -1,5 +1,8 @@
 import { createRouter, createWebHashHistory } from 'vue-router'
+import { TOPICS } from './core/types'
 import { useAppStore } from './stores/app'
+
+const TOPIC_PATTERN = TOPICS.join('|')
 import HomeView from './views/HomeView.vue'
 
 // Hash history: deep links work on GitHub Pages without a 404 fallback.
@@ -13,9 +16,21 @@ export const router = createRouter({
       component: () => import('./views/ProfileSelectView.vue'),
     },
     {
-      path: '/einheit/:grade(\\d+)/:topic(lesen|schreiben|rechnen|uhr)',
+      path: `/einheit/:grade(\\d+)/:topic(${TOPIC_PATTERN})/:category?`,
       name: 'session',
       component: () => import('./views/SessionView.vue'),
+      meta: { needsProfile: true },
+    },
+    {
+      path: `/fach/:grade(\\d+)/:topic(${TOPIC_PATTERN})`,
+      name: 'topic',
+      component: () => import('./views/TopicView.vue'),
+      meta: { needsProfile: true },
+    },
+    {
+      path: '/schreibwerkstatt',
+      name: 'werkstatt',
+      component: () => import('./views/WerkstattView.vue'),
       meta: { needsProfile: true },
     },
     {

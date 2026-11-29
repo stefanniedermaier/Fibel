@@ -193,10 +193,16 @@ describe('Uhr stellen', () => {
 })
 
 describe('Uhr als eigener Bereich', () => {
-  it('hat in Klasse 1 und 2 genau „Uhr lesen“ und „Uhr stellen“', () => {
+  it('hat in Klasse 1 und 2 „Uhr lesen“ und „Uhr stellen“ (Klasse 1 dazu den Kalender)', () => {
     for (const grade of [1, 2]) {
       const ids = availableEntries(catalogFor('DE-BY', grade, 'uhr'), ctxFor(grade), getExercise)
-      expect(ids.map((e) => e.id)).toEqual([`k${grade}.uhr.lesen`, `k${grade}.uhr.stellen`])
+        .filter((e) => e.category === 'uhr.uhrzeit')
+        .map((e) => e.id)
+      expect(ids.slice(0, 2)).toEqual([`k${grade}.uhr.lesen`, `k${grade}.uhr.stellen`])
+      // Grade 2 adds the digital clock (U2-3).
+      expect(ids.slice(2)).toEqual(
+        grade === 2 ? ['k2.uhr.digital.tageszeit', 'k2.uhr.digital.analog'] : [],
+      )
     }
   })
 

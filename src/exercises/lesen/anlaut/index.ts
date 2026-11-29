@@ -7,7 +7,9 @@ import type { Letter } from '@/core/types'
 import { LETTERS } from '@/core/words'
 import type { ExerciseModule, LearnerContext } from '../../types'
 import { findWord, gradeWords, itemId, spoken, withImage, type LesenParams } from '../shared'
-import AnlautTask from './AnlautTask.vue'
+import { lazy } from '../../lazy'
+
+const AnlautTask = lazy(() => import('./AnlautTask.vue'))
 
 export interface AnlautData {
   image: string

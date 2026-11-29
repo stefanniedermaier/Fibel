@@ -1,55 +1,37 @@
-/** All exercise modules. A new exercise = new module + entry here + catalog entries. */
-import { anlaut } from './lesen/anlaut'
-import { anlautFremd, anlautGleich } from './lesen/anlaute'
-import { reimen } from './lesen/reimen'
-import { bildWort } from './lesen/bild-wort'
-import { silbenHoeren } from './lesen/silben-hoeren'
-import { silbenKlatschen } from './lesen/silben-klatschen'
-import { wortBild } from './lesen/wort-bild'
-import { mengeLegen } from './rechnen/menge-legen'
-import { mengen } from './rechnen/mengen'
-import { plusMinus } from './rechnen/plus-minus'
-import { reihen } from './rechnen/reihen'
-import { vergleichen } from './rechnen/vergleichen'
-import { zahlenhaus } from './rechnen/zahlenhaus'
-import { abcTastatur } from './schreiben/abc-tastatur'
-import { buchstabenLegen, luecke } from './schreiben/buchstaben-legen'
-import { kaestchen } from './schreiben/kaestchen'
-import { nachspuren } from './schreiben/nachspuren'
-import { silbenLegen } from './schreiben/silben-legen'
-import { uhrLesen } from './uhr/lesen'
-import { uhrStellen } from './uhr/stellen'
+/**
+ * All exercise modules: every module exported from a file under src/exercises is found
+ * here by itself. A new exercise = new module (exported) + catalog entries.
+ */
 import type { ExerciseModule } from './types'
 
-const modules = new Map<string, ExerciseModule>()
+const FILES = import.meta.glob<Record<string, unknown>>(
+  ['./**/*.ts', '!./registry.ts', '!./types.ts'],
+  { eager: true },
+)
 
-function register<P, D>(module: ExerciseModule<P, D>) {
-  if (modules.has(module.id)) throw new Error(`Übung "${module.id}" doppelt registriert`)
-  modules.set(module.id, module as unknown as ExerciseModule)
+function isModule(value: unknown): value is ExerciseModule {
+  const m = value as Partial<ExerciseModule> | null
+  return (
+    typeof m === 'object' &&
+    m !== null &&
+    typeof m.id === 'string' &&
+    typeof m.topic === 'string' &&
+    typeof m.items === 'function' &&
+    typeof m.generate === 'function' &&
+    'component' in m
+  )
 }
 
-register(silbenHoeren)
-register(wortBild)
-register(bildWort)
-register(anlaut)
-register(silbenKlatschen)
-register(reimen)
-register(anlautGleich)
-register(anlautFremd)
-register(mengen)
-register(mengeLegen)
-register(vergleichen)
-register(zahlenhaus)
-register(plusMinus)
-register(reihen)
-register(uhrLesen)
-register(uhrStellen)
-register(silbenLegen)
-register(luecke)
-register(buchstabenLegen)
-register(abcTastatur)
-register(nachspuren)
-register(kaestchen)
+const modules = new Map<string, ExerciseModule>()
+for (const [file, exports] of Object.entries(FILES)) {
+  for (const value of Object.values(exports)) {
+    if (!isModule(value)) continue
+    const known = modules.get(value.id)
+    // The same module re-exported elsewhere is fine; two modules with one id are not.
+    if (known && known !== value) throw new Error(`Übung "${value.id}" doppelt (${file})`)
+    modules.set(value.id, value)
+  }
+}
 
 export function getExercise(id: string): ExerciseModule | undefined {
   return modules.get(id)

@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import EmojiPicture from '@/components/EmojiPicture.vue'
-import { catalogFor, visibleGrades } from '@/core/content'
-import { availableEntries } from '@/core/session'
-import { TOPICS, TOPIC_INFO } from '@/core/types'
+import { visibleGrades } from '@/core/content'
+import { practiceEntries, topicRoute } from '@/core/practice'
+import { OPTIONAL_TOPICS, TOPICS, TOPIC_INFO, topicLabel } from '@/core/types'
 import { getExercise } from '@/exercises/registry'
 import { useAppStore } from '@/stores/app'
 
@@ -12,12 +12,17 @@ const store = useAppStore()
 const tiles = computed(() => {
   const ctx = store.context
   if (!ctx) return []
-  return TOPICS.map((topic) => ({
-    topic,
-    ...TOPIC_INFO[topic],
-    available:
-      availableEntries(catalogFor(ctx.land, ctx.grade, topic), ctx, getExercise).length > 0,
-  }))
+  return (
+    TOPICS.map((topic) => ({
+      topic,
+      ...TOPIC_INFO[topic],
+      label: topicLabel(topic, ctx.land),
+      available: practiceEntries(ctx, topic, getExercise).length > 0,
+      to: topicRoute(ctx, topic, getExercise),
+    }))
+      // HSU only shows up where there is content; the others say "kommt bald".
+      .filter((t) => t.available || !OPTIONAL_TOPICS.includes(t.topic))
+  )
 })
 
 const otherGrades = computed(() => {
@@ -52,11 +57,7 @@ const otherGrades = computed(() => {
 
     <div class="tiles">
       <template v-for="t in tiles" :key="t.topic">
-        <RouterLink
-          v-if="t.available"
-          class="tile"
-          :to="{ name: 'session', params: { grade: store.active.grade, topic: t.topic } }"
-        >
+        <RouterLink v-if="t.available" class="tile" :to="t.to">
           <span class="icon" aria-hidden="true">{{ t.icon }}</span>
           <span>{{ t.label }}</span>
         </RouterLink>

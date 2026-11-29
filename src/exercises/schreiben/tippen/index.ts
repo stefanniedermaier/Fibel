@@ -2,6 +2,7 @@
  * Shared by the writing exercises that type a word on the device's own keyboard
  * (S2 "Buchstaben legen" and S3 "ABC-Tastatur").
  */
+import { capitalize } from '@/core/text'
 import type { Word } from '@/core/types'
 import type { LearnerContext } from '../../types'
 import { isCapitalised, spoken } from '../shared'
@@ -16,10 +17,21 @@ export interface TippenData {
   autoCapitalize: boolean
   /** One box per letter: the child sees how long the word is (easier variant). */
   slots: boolean
+  /** Satz-Diktat (grade 3): spaces and punctuation are typed too, capitals count. */
+  sentence?: boolean
 }
+
+/** A typed sentence: letters, spaces and punctuation only. */
+export function cleanSentence(text: string): string {
+  return text.replace(/[^\p{L} .,!?-]/gu, '')
+}
+
+/** Sentences compare without extra spaces. */
+export const normalSentence = (text: string) => text.trim().replace(/\s+/g, ' ')
 
 /** Compares the typed word with the target. */
 export function matches(typed: string, target: string, strictCase: boolean): boolean {
+  if (target.includes(' ')) return normalSentence(typed) === normalSentence(target)
   return strictCase ? typed === target : typed.toLowerCase() === target.toLowerCase()
 }
 
@@ -35,7 +47,7 @@ export function onlyLetters(text: string): string {
 
 /** What is shown: with auto capitalisation the first letter appears as a capital. */
 export function display(typed: string, autoCapitalize: boolean): string {
-  return autoCapitalize && typed ? typed.charAt(0).toUpperCase() + typed.slice(1) : typed
+  return autoCapitalize && typed ? capitalize(typed) : typed
 }
 
 export function tippenData(ctx: LearnerContext, word: Word, slots: boolean): TippenData {

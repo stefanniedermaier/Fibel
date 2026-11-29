@@ -4,10 +4,14 @@
 import { numberWord } from '@/core/numbers'
 import { randomInt, shuffle } from '@/core/random'
 import type { ExerciseModule } from '../../types'
-import MengenTask from './MengenTask.vue'
+import { lazy } from '../../lazy'
+
+const MengenTask = lazy(() => import('./MengenTask.vue'))
 
 export interface MengenParams {
   max: number
+  /** Only counts above this (e.g. 10 for the Zwanzigerfeld unit). */
+  above?: number
 }
 
 export interface MengenData {
@@ -30,7 +34,8 @@ export const mengen: ExerciseModule<MengenParams, MengenData> = {
 
   items(_ctx, params) {
     const max = Math.min(params.max, 20)
-    return Array.from({ length: max }, (_, i) => `rechnen.mengen:${i + 1}`)
+    const above = params.above ?? 0
+    return Array.from({ length: max - above }, (_, i) => `rechnen.mengen:${above + i + 1}`)
   },
 
   generate(_ctx, params, itemKey, rng) {

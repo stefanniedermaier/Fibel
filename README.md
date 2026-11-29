@@ -1,7 +1,13 @@
 # Fibel
 
-Lern-PWA für Grundschulkinder: Lesen, Schreiben, Rechnen und die Uhr in kurzen Einheiten.
-Läuft komplett offline auf dem Gerät – kein Server, kein Konto. Details: [PLAN.md](PLAN.md).
+Lern-PWA für Grundschulkinder der Klassen 1–4 in kurzen Einheiten: Lesen, Schreiben, Sprache,
+Rechnen, Formen, Messen, Uhr, Heimat- und Sachunterricht und ab Klasse 3 Englisch – nach dem
+LehrplanPLUS Bayern. Läuft komplett offline auf dem Gerät – kein Server, kein Konto.
+
+- [PLAN.md](PLAN.md): Konzept, Architektur, Datenmodell
+- [plaene/](plaene/README.md): Inhalte pro Klasse nach dem Lehrplan und ihr Umsetzungsstand
+- [docs/entwicklung.md](docs/entwicklung.md): Code-Aufbau, neue Übungen, Katalog, Schreibschrift
+- [CHANGELOG.md](CHANGELOG.md): was sich in welcher Version geändert hat
 
 ## Entwicklung
 
@@ -18,9 +24,14 @@ npm run build      # Typecheck + Produktions-Build nach dist/
 npm run preview    # Build lokal ansehen (mit Service Worker)
 npm run data:check     # Wörterbücher, Lauttreue, Bilder, Schrift-Vorlagen prüfen
 npm run data:openmoji  # benötigte OpenMoji-Bilder nach public/img/openmoji kopieren
+node scripts/catalog-add.mjs spec.json  # Einheiten und Katalogeinträge ergänzen
+node scripts/schreibschrift.mjs         # Vorlagen der Schreibschriften VA und SAS erzeugen
 npm run dist:check     # nach dem Build: strenge CSP, keine externen Zugriffe in dist/
 npm run licenses:check # Lizenzen der Laufzeit-Abhängigkeiten gegen die Erlaubt-Liste
 ```
+
+Wie man eine Übung, Katalogeinträge oder Buchstaben ergänzt, steht in
+[docs/entwicklung.md](docs/entwicklung.md).
 
 Für `npm run e2e` einmalig den Browser laden (`npx playwright install chromium`) und vorher
 `npm run build` ausführen. Ein schon installiertes Chromium lässt sich mit
@@ -43,8 +54,9 @@ durchlaufen dieselben Prüfungen, werden aber nicht veröffentlicht.
   keine Source-Maps – „nichts verlässt das Gerät“), SBOM im CycloneDX-Format (Artefakt `sbom`).
   Bei Releases wird zusätzlich eine signierte Build-Provenienz (Attestation) erzeugt.
 - **E2E und Barrierefreiheit:** Genau das gebaute Artefakt läuft in Chromium (Pixel-7-Profil):
-  erster Start, Profil anlegen, eine Einheit je Fach, keine Konsolenfehler, keine Anfragen an
-  fremde Server, Manifest und Service Worker, dazu axe-Prüfungen nach WCAG 2.1 AA.
+  erster Start, Profil anlegen, eine Einheit je Fach, jede Kategorie der Klassen 2–4, keine
+  Konsolenfehler, keine Anfragen an fremde Server, Manifest und Service Worker, dazu
+  axe-Prüfungen nach WCAG 2.1 AA.
 
 **Sicherheit** (`security.yml`, bei Push, Pull Request und montags; blockiert kein Deployment):
 `npm audit` aller Abhängigkeiten samt Signaturen, Lizenzprüfung, Gitleaks gegen Geheimnisse im
@@ -90,7 +102,8 @@ auf dem Gerät.
 ## Auf dem Android-Tablet einrichten
 
 1. **Deutsche Offline-Stimme laden:** Einstellungen → System → Sprachen → Sprachausgabe →
-   Google-Sprachausgabe → Sprachdaten installieren → Deutsch.
+   Google-Sprachausgabe → Sprachdaten installieren → Deutsch. Ab Klasse 3 (Englisch) dort
+   zusätzlich Englisch (Großbritannien) laden.
 2. Die App-Adresse in Chrome öffnen → Menü ⋮ → **App installieren**.
 3. Die App einmal online öffnen, dann im Flugmodus erneut starten.
 4. Unter **Gerätetest** prüfen: installiert, offline startklar, Speicher dauerhaft,
@@ -100,7 +113,8 @@ auf dem Gerät.
 
 ## Lizenz
 
-Der Code und die eigenen Inhalte (Wortlisten, Übungskatalog, Logo) stehen unter der
+Der Code und die eigenen Inhalte (Wortlisten, Übungskatalog, Texte, Schrift-Vorlagen, Logo)
+stehen unter der
 [MIT-Lizenz](LICENSE).
 
 Eingebundene Werke Dritter behalten ihre eigene Lizenz:

@@ -15,7 +15,9 @@ import {
   toTotal,
   type ClockParams,
 } from '../time'
-import UhrStellenTask from './UhrStellenTask.vue'
+import { lazy } from '../../lazy'
+
+const UhrStellenTask = lazy(() => import('./UhrStellenTask.vue'))
 
 export interface UhrStellenData {
   target: number

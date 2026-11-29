@@ -3,7 +3,9 @@ import { shuffle } from '@/core/random'
 import { baseSyllables, syllablesForSettings } from '@/core/words'
 import type { ExerciseModule } from '../../types'
 import { itemId, type LesenParams } from '../shared'
-import SilbenHoerenTask from './SilbenHoerenTask.vue'
+import { lazy } from '../../lazy'
+
+const SilbenHoerenTask = lazy(() => import('./SilbenHoerenTask.vue'))
 
 export interface SilbenHoerenData {
   target: string

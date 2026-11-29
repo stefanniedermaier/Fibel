@@ -12,7 +12,9 @@ import {
   writingPool,
   type SchreibenParams,
 } from '../shared'
-import SilbenLegenTask from './SilbenLegenTask.vue'
+import { lazy } from '../../lazy'
+
+const SilbenLegenTask = lazy(() => import('./SilbenLegenTask.vue'))
 
 export interface SilbenLegenData {
   /** Optional: words without a picture are only heard (🔊). */

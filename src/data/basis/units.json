@@ -1,0 +1,1612 @@
+[
+  {
+    "id": "k1.lesen.silben",
+    "grade": 1,
+    "topic": "lesen",
+    "title": "Silben hören und klatschen",
+    "term": 1
+  },
+  {
+    "id": "k1.lesen.laute",
+    "grade": 1,
+    "topic": "lesen",
+    "title": "Anlaute, Laute und Reime",
+    "term": 1
+  },
+  {
+    "id": "k1.lesen.zuhoeren",
+    "grade": 1,
+    "topic": "lesen",
+    "title": "Zuhören",
+    "term": 1
+  },
+  {
+    "id": "k1.lesen.woerter",
+    "grade": 1,
+    "topic": "lesen",
+    "title": "Wörter lesen",
+    "term": 1
+  },
+  {
+    "id": "k1.lesen.saetze",
+    "grade": 1,
+    "topic": "lesen",
+    "title": "Sätze lesen",
+    "term": 1
+  },
+  {
+    "id": "k1.lesen.geschichten",
+    "grade": 1,
+    "topic": "lesen",
+    "title": "Bildergeschichten ordnen",
+    "term": 1
+  },
+  {
+    "id": "k1.lesen.texte",
+    "grade": 1,
+    "topic": "lesen",
+    "title": "Kurze Texte lesen",
+    "term": 2
+  },
+  {
+    "id": "k1.schreiben.buchstaben",
+    "grade": 1,
+    "topic": "schreiben",
+    "title": "Buchstaben nachspuren",
+    "term": 1
+  },
+  {
+    "id": "k1.schreiben.woerter",
+    "grade": 1,
+    "topic": "schreiben",
+    "title": "Wörter schreiben",
+    "term": 1
+  },
+  {
+    "id": "k1.schreiben.merkwoerter",
+    "grade": 1,
+    "topic": "schreiben",
+    "title": "Merkwörter und Lernwörter",
+    "term": 1
+  },
+  {
+    "id": "k1.schreiben.vokale",
+    "grade": 1,
+    "topic": "schreiben",
+    "title": "Selbstlaute",
+    "term": 2
+  },
+  {
+    "id": "k1.schreiben.saetze",
+    "grade": 1,
+    "topic": "schreiben",
+    "title": "Satzanfang und Satzzeichen",
+    "term": 2
+  },
+  {
+    "id": "k1.rechnen.zahlen-10",
+    "grade": 1,
+    "topic": "rechnen",
+    "title": "Zahlen bis 10",
+    "term": 1
+  },
+  {
+    "id": "k1.rechnen.ziffern",
+    "grade": 1,
+    "topic": "rechnen",
+    "title": "Ziffern schreiben",
+    "term": 1
+  },
+  {
+    "id": "k1.rechnen.rechnen",
+    "grade": 1,
+    "topic": "rechnen",
+    "title": "Zerlegen, Plus und Minus",
+    "term": 1
+  },
+  {
+    "id": "k1.rechnen.geschichten",
+    "grade": 1,
+    "topic": "rechnen",
+    "title": "Rechengeschichten",
+    "term": 1
+  },
+  {
+    "id": "k1.rechnen.zahlen-20",
+    "grade": 1,
+    "topic": "rechnen",
+    "title": "Zahlen bis 20",
+    "term": 2
+  },
+  {
+    "id": "k1.rechnen.strategien",
+    "grade": 1,
+    "topic": "rechnen",
+    "title": "Rechenstrategien (Päckchen)",
+    "term": 2
+  },
+  {
+    "id": "k1.rechnen.muster",
+    "grade": 1,
+    "topic": "rechnen",
+    "title": "Muster und Reihen",
+    "term": 1
+  },
+  {
+    "id": "k1.rechnen.formen",
+    "grade": 1,
+    "topic": "rechnen",
+    "title": "Lage und Formen",
+    "term": 1
+  },
+  {
+    "id": "k1.rechnen.geld",
+    "grade": 1,
+    "topic": "rechnen",
+    "title": "Geld bis 20 €",
+    "term": 2
+  },
+  {
+    "id": "k1.rechnen.laengen",
+    "grade": 1,
+    "topic": "rechnen",
+    "title": "Länger und kürzer",
+    "term": 2
+  },
+  {
+    "id": "k1.uhr.uhrzeit",
+    "grade": 1,
+    "topic": "uhr",
+    "title": "Volle und halbe Stunden",
+    "term": 1
+  },
+  {
+    "id": "k1.uhr.kalender",
+    "grade": 1,
+    "topic": "uhr",
+    "title": "Wochentage und Monate",
+    "term": 2
+  },
+  {
+    "id": "k2.uhr.uhrzeit",
+    "grade": 2,
+    "topic": "uhr",
+    "title": "Viertelstunden und Minuten",
+    "term": 1
+  },
+  {
+    "id": "k1.sache.verkehr",
+    "grade": 1,
+    "topic": "sache",
+    "title": "Sicher zu Fuß",
+    "term": 1
+  },
+  {
+    "id": "k1.sache.obst-gemuese",
+    "grade": 1,
+    "topic": "sache",
+    "title": "Obst und Gemüse",
+    "term": 1
+  },
+  {
+    "id": "k1.sache.sinne",
+    "grade": 1,
+    "topic": "sache",
+    "title": "Meine Sinne",
+    "term": 1
+  },
+  {
+    "id": "k1.sache.sichtbar",
+    "grade": 1,
+    "topic": "sache",
+    "title": "Gut sichtbar im Dunkeln",
+    "term": 1
+  },
+  {
+    "id": "k1.sache.jahreszeiten",
+    "grade": 1,
+    "topic": "sache",
+    "title": "Zeit und Jahreszeiten",
+    "term": 1
+  },
+  {
+    "id": "k1.sache.feste",
+    "grade": 1,
+    "topic": "sache",
+    "title": "Feste im Jahr",
+    "term": 1
+  },
+  {
+    "id": "k1.sache.wetter",
+    "grade": 1,
+    "topic": "sache",
+    "title": "Wetter",
+    "term": 1
+  },
+  {
+    "id": "k1.sache.gesund",
+    "grade": 1,
+    "topic": "sache",
+    "title": "Gesund essen, gesunde Zähne",
+    "term": 1
+  },
+  {
+    "id": "k1.sache.gefuehle",
+    "grade": 1,
+    "topic": "sache",
+    "title": "Gefühle erkennen",
+    "term": 1
+  },
+  {
+    "id": "k1.sache.zuhause",
+    "grade": 1,
+    "topic": "sache",
+    "title": "Sicher zu Hause",
+    "term": 2
+  },
+  {
+    "id": "k1.sache.wiese",
+    "grade": 1,
+    "topic": "sache",
+    "title": "Auf der Wiese",
+    "term": 2
+  },
+  {
+    "id": "k1.sache.muell",
+    "grade": 1,
+    "topic": "sache",
+    "title": "Müll trennen",
+    "term": 2
+  },
+  {
+    "id": "k1.sache.tiere",
+    "grade": 1,
+    "topic": "sache",
+    "title": "Haustiere und Nutztiere",
+    "term": 2
+  },
+  {
+    "id": "k1.sache.hecke",
+    "grade": 1,
+    "topic": "sache",
+    "title": "In der Hecke: Wer frisst wen?",
+    "term": 2
+  },
+  {
+    "id": "k1.sache.raum",
+    "grade": 1,
+    "topic": "sache",
+    "title": "Von oben gesehen",
+    "term": 2
+  },
+  {
+    "id": "k1.sache.bauen",
+    "grade": 1,
+    "topic": "sache",
+    "title": "Bauen: Was steht sicher?",
+    "term": 2
+  },
+  {
+    "id": "k1.sache.berufe",
+    "grade": 1,
+    "topic": "sache",
+    "title": "Berufe und Werkzeuge",
+    "term": 2
+  },
+  {
+    "id": "k1.sache.wirklich",
+    "grade": 1,
+    "topic": "sache",
+    "title": "Gibt es das wirklich?",
+    "term": 2
+  },
+  {
+    "id": "k1.sache.frueher",
+    "grade": 1,
+    "topic": "sache",
+    "title": "Früher und heute",
+    "term": 2
+  },
+  {
+    "id": "k1.schreiben.wortbildung",
+    "grade": 1,
+    "topic": "schreiben",
+    "title": "Wörter zusammensetzen (Zusatz)",
+    "term": 2
+  },
+  {
+    "id": "k1.rechnen.pfeilwege",
+    "grade": 1,
+    "topic": "rechnen",
+    "title": "Wege nach Pfeilen (Zusatz)",
+    "term": 2
+  },
+  {
+    "id": "k1.rechnen.symmetrie",
+    "grade": 1,
+    "topic": "rechnen",
+    "title": "Symmetrie (Zusatz)",
+    "term": 2
+  },
+  {
+    "id": "k1.rechnen.daten",
+    "grade": 1,
+    "topic": "rechnen",
+    "title": "Strichlisten (Zusatz)",
+    "term": 2
+  },
+  {
+    "id": "k2.rechnen.stellenwert",
+    "grade": 2,
+    "topic": "rechnen",
+    "title": "Zehner und Einer",
+    "term": 1
+  },
+  {
+    "id": "k2.rechnen.orientierung",
+    "grade": 2,
+    "topic": "rechnen",
+    "title": "Zahlen bis 100: Zahlenstrahl und Nachbarzahlen",
+    "term": 1
+  },
+  {
+    "id": "k2.rechnen.vergleichen",
+    "grade": 2,
+    "topic": "rechnen",
+    "title": "Zahlen vergleichen bis 100",
+    "term": 1
+  },
+  {
+    "id": "k2.rechnen.zerlegen",
+    "grade": 2,
+    "topic": "rechnen",
+    "title": "Zahlen zerlegen",
+    "term": 1
+  },
+  {
+    "id": "k2.rechnen.einspluseins",
+    "grade": 2,
+    "topic": "rechnen",
+    "title": "Einspluseins bis 20",
+    "term": 1
+  },
+  {
+    "id": "k2.rechnen.plusminus",
+    "grade": 2,
+    "topic": "rechnen",
+    "title": "Plus und Minus bis 100",
+    "term": 1
+  },
+  {
+    "id": "k2.rechnen.strategien",
+    "grade": 2,
+    "topic": "rechnen",
+    "title": "Rechenstrategien",
+    "term": 1
+  },
+  {
+    "id": "k2.rechnen.muster",
+    "grade": 2,
+    "topic": "rechnen",
+    "title": "Zahlenmuster fortsetzen",
+    "term": 2
+  },
+  {
+    "id": "k2.rechnen.malnehmen",
+    "grade": 2,
+    "topic": "rechnen",
+    "title": "Malnehmen verstehen",
+    "term": 2
+  },
+  {
+    "id": "k2.rechnen.kernaufgaben",
+    "grade": 2,
+    "topic": "rechnen",
+    "title": "Einmaleins: Kernaufgaben",
+    "term": 2
+  },
+  {
+    "id": "k2.rechnen.einmaleins",
+    "grade": 2,
+    "topic": "rechnen",
+    "title": "Einmaleins: alle Reihen",
+    "term": 2
+  },
+  {
+    "id": "k2.rechnen.teilen",
+    "grade": 2,
+    "topic": "rechnen",
+    "title": "Teilen mit Rest",
+    "term": 2
+  },
+  {
+    "id": "k2.schreiben.endungen",
+    "grade": 2,
+    "topic": "schreiben",
+    "title": "Endungen -er, -el, -en",
+    "term": 1
+  },
+  {
+    "id": "k2.schreiben.gruppen",
+    "grade": 2,
+    "topic": "schreiben",
+    "title": "Buchstabengruppen: ei, eu, sp, st, ch, sch, pf, qu, ng, nk",
+    "term": 1
+  },
+  {
+    "id": "k2.schreiben.r",
+    "grade": 2,
+    "topic": "schreiben",
+    "title": "r nach einem Selbstlaut",
+    "term": 1
+  },
+  {
+    "id": "k2.schreiben.ie",
+    "grade": 2,
+    "topic": "schreiben",
+    "title": "Wörter mit ie",
+    "term": 1
+  },
+  {
+    "id": "k2.schreiben.doppel",
+    "grade": 2,
+    "topic": "schreiben",
+    "title": "Doppelte Mitlaute",
+    "term": 2
+  },
+  {
+    "id": "k2.schreiben.umlaut",
+    "grade": 2,
+    "topic": "schreiben",
+    "title": "Umlaute ableiten",
+    "term": 2
+  },
+  {
+    "id": "k2.schreiben.verlaengern",
+    "grade": 2,
+    "topic": "schreiben",
+    "title": "Verlängern: d oder t, b oder p, g oder k?",
+    "term": 2
+  },
+  {
+    "id": "k2.schreiben.besonderheiten",
+    "grade": 2,
+    "topic": "schreiben",
+    "title": "Wörter mit ß, tz, ck, C, V, y, x, h, ä, ai",
+    "term": 2
+  },
+  {
+    "id": "k2.schreiben.haeufig",
+    "grade": 2,
+    "topic": "schreiben",
+    "title": "Häufige Wörter richtig schreiben",
+    "term": 1
+  },
+  {
+    "id": "k2.schreiben.lernwoerter",
+    "grade": 2,
+    "topic": "schreiben",
+    "title": "Lernwörter-Diktat",
+    "term": 1
+  },
+  {
+    "id": "k2.schreiben.abc",
+    "grade": 2,
+    "topic": "schreiben",
+    "title": "Alphabet und Nachschlagen",
+    "term": 2
+  },
+  {
+    "id": "k2.lesen.woerter",
+    "grade": 2,
+    "topic": "lesen",
+    "title": "Wörter mit Besonderheiten lesen",
+    "term": 1
+  },
+  {
+    "id": "k2.lesen.blitz",
+    "grade": 2,
+    "topic": "lesen",
+    "title": "Blitzlesen: häufige Wörter",
+    "term": 1
+  },
+  {
+    "id": "k2.lesen.endungen",
+    "grade": 2,
+    "topic": "lesen",
+    "title": "Wortbausteine: ver-, vor-, un-, -er, -el, -en",
+    "term": 1
+  },
+  {
+    "id": "k2.lesen.satz-bild",
+    "grade": 2,
+    "topic": "lesen",
+    "title": "Satz lesen, Bild finden",
+    "term": 1
+  },
+  {
+    "id": "k2.lesen.satz-luecke",
+    "grade": 2,
+    "topic": "lesen",
+    "title": "Lückensätze",
+    "term": 2
+  },
+  {
+    "id": "k2.lesen.texte",
+    "grade": 2,
+    "topic": "lesen",
+    "title": "Kurze Texte verstehen",
+    "term": 2
+  },
+  {
+    "id": "k2.lesen.reihenfolge",
+    "grade": 2,
+    "topic": "lesen",
+    "title": "Was passiert zuerst?",
+    "term": 2
+  },
+  {
+    "id": "k2.uhr.digital",
+    "grade": 2,
+    "topic": "uhr",
+    "title": "Digitale Uhrzeit",
+    "term": 2
+  },
+  {
+    "id": "k2.uhr.zeitspanne",
+    "grade": 2,
+    "topic": "uhr",
+    "title": "Zeitspannen",
+    "term": 2
+  },
+  {
+    "id": "k2.uhr.kalender",
+    "grade": 2,
+    "topic": "uhr",
+    "title": "Kalender",
+    "term": 1
+  },
+  {
+    "id": "k2.sprache.laute",
+    "grade": 2,
+    "topic": "sprache",
+    "title": "Selbstlaute und Mitlaute",
+    "term": 1
+  },
+  {
+    "id": "k2.sprache.nomen",
+    "grade": 2,
+    "topic": "sprache",
+    "title": "Nomen und Artikel",
+    "term": 1
+  },
+  {
+    "id": "k2.sprache.mehrzahl",
+    "grade": 2,
+    "topic": "sprache",
+    "title": "Einzahl und Mehrzahl",
+    "term": 1
+  },
+  {
+    "id": "k2.sprache.verben",
+    "grade": 2,
+    "topic": "sprache",
+    "title": "Verben: ich, du, er",
+    "term": 2
+  },
+  {
+    "id": "k2.sprache.adjektive",
+    "grade": 2,
+    "topic": "sprache",
+    "title": "Nomen, Verb oder Adjektiv?",
+    "term": 2
+  },
+  {
+    "id": "k2.sprache.gross",
+    "grade": 2,
+    "topic": "sprache",
+    "title": "Großschreibung: Nomen und Satzanfang",
+    "term": 1
+  },
+  {
+    "id": "k2.sprache.satzzeichen",
+    "grade": 2,
+    "topic": "sprache",
+    "title": "Punkt, Fragezeichen, Ausrufezeichen",
+    "term": 2
+  },
+  {
+    "id": "k2.sprache.wortfamilie",
+    "grade": 2,
+    "topic": "sprache",
+    "title": "Wortfamilien",
+    "term": 2
+  },
+  {
+    "id": "k2.sprache.zusammensetzen",
+    "grade": 2,
+    "topic": "sprache",
+    "title": "Zusammengesetzte Nomen",
+    "term": 2
+  },
+  {
+    "id": "k2.sprache.wortfeld",
+    "grade": 2,
+    "topic": "sprache",
+    "title": "Wortfelder",
+    "term": 2
+  },
+  {
+    "id": "k2.messen.geld",
+    "grade": 2,
+    "topic": "messen",
+    "title": "Münzen und Scheine bis 100 €, Cent",
+    "term": 1
+  },
+  {
+    "id": "k2.messen.legen",
+    "grade": 2,
+    "topic": "messen",
+    "title": "Geld legen und wechseln",
+    "term": 1
+  },
+  {
+    "id": "k2.messen.einkaufen",
+    "grade": 2,
+    "topic": "messen",
+    "title": "Einkaufen und Rückgeld",
+    "term": 2
+  },
+  {
+    "id": "k2.messen.lineal",
+    "grade": 2,
+    "topic": "messen",
+    "title": "Mit dem Lineal messen, Meter und Zentimeter",
+    "term": 2
+  },
+  {
+    "id": "k2.messen.schaetzen",
+    "grade": 2,
+    "topic": "messen",
+    "title": "Längen schätzen",
+    "term": 2
+  },
+  {
+    "id": "k2.rechnen.sachaufgaben",
+    "grade": 2,
+    "topic": "rechnen",
+    "title": "Sachaufgaben",
+    "term": 2
+  },
+  {
+    "id": "k2.rechnen.kombinatorik",
+    "grade": 2,
+    "topic": "rechnen",
+    "title": "Kombinieren: Wie viele Möglichkeiten?",
+    "term": 2
+  },
+  {
+    "id": "k2.rechnen.daten",
+    "grade": 2,
+    "topic": "rechnen",
+    "title": "Strichliste, Tabelle und Schaubild",
+    "term": 2
+  },
+  {
+    "id": "k2.rechnen.zufall",
+    "grade": 2,
+    "topic": "rechnen",
+    "title": "Zufall: sicher, möglich, unmöglich",
+    "term": 2
+  },
+  {
+    "id": "k2.formen.lage",
+    "grade": 2,
+    "topic": "formen",
+    "title": "Lagebegriffe und Wege",
+    "term": 1
+  },
+  {
+    "id": "k2.formen.flaechenformen",
+    "grade": 2,
+    "topic": "formen",
+    "title": "Flächenformen: Ecken und Seiten",
+    "term": 1
+  },
+  {
+    "id": "k2.formen.koerper",
+    "grade": 2,
+    "topic": "formen",
+    "title": "Körper: Würfel, Quader, Kugel, Zylinder, Kegel, Pyramide",
+    "term": 2
+  },
+  {
+    "id": "k2.formen.symmetrie",
+    "grade": 2,
+    "topic": "formen",
+    "title": "Achsensymmetrie",
+    "term": 2
+  },
+  {
+    "id": "k2.formen.muster",
+    "grade": 2,
+    "topic": "formen",
+    "title": "Muster fortsetzen",
+    "term": 1
+  },
+  {
+    "id": "k2.formen.flaeche",
+    "grade": 2,
+    "topic": "formen",
+    "title": "Flächen vergleichen, Umfang",
+    "term": 2
+  },
+  {
+    "id": "k2.sache.stoffe",
+    "grade": 2,
+    "topic": "sache",
+    "title": "Stoffe und ihre Eigenschaften",
+    "term": 1
+  },
+  {
+    "id": "k2.sache.arbeitsfelder",
+    "grade": 2,
+    "topic": "sache",
+    "title": "Berufe nach Arbeitsfeldern",
+    "term": 2
+  },
+  {
+    "id": "k3.rechnen.stellenwert",
+    "grade": 3,
+    "topic": "rechnen",
+    "title": "Hunderter, Zehner, Einer",
+    "term": 1
+  },
+  {
+    "id": "k3.rechnen.orientierung",
+    "grade": 3,
+    "topic": "rechnen",
+    "title": "Zahlenstrahl bis 1000, Zahlenfolgen",
+    "term": 1
+  },
+  {
+    "id": "k3.rechnen.vergleichen",
+    "grade": 3,
+    "topic": "rechnen",
+    "title": "Vergleichen bis 1000",
+    "term": 1
+  },
+  {
+    "id": "k3.rechnen.kopfrechnen",
+    "grade": 3,
+    "topic": "rechnen",
+    "title": "Kopfrechnen mit analogen Aufgaben",
+    "term": 1
+  },
+  {
+    "id": "k3.rechnen.einmaleins",
+    "grade": 3,
+    "topic": "rechnen",
+    "title": "Einmaleins: alle Reihen",
+    "term": 1
+  },
+  {
+    "id": "k3.rechnen.halbschriftlich-plus",
+    "grade": 3,
+    "topic": "rechnen",
+    "title": "Halbschriftlich addieren und subtrahieren",
+    "term": 1
+  },
+  {
+    "id": "k3.rechnen.halbschriftlich-mal",
+    "grade": 3,
+    "topic": "rechnen",
+    "title": "Halbschriftlich multiplizieren und dividieren",
+    "term": 2
+  },
+  {
+    "id": "k3.rechnen.schriftlich-plus",
+    "grade": 3,
+    "topic": "rechnen",
+    "title": "Schriftliche Addition",
+    "term": 2
+  },
+  {
+    "id": "k3.rechnen.schriftlich-minus",
+    "grade": 3,
+    "topic": "rechnen",
+    "title": "Schriftliche Subtraktion (Abziehen mit Entbündeln)",
+    "term": 2
+  },
+  {
+    "id": "k3.rechnen.ueberschlag",
+    "grade": 3,
+    "topic": "rechnen",
+    "title": "Überschlag",
+    "term": 2
+  },
+  {
+    "id": "k3.schreiben.trennen",
+    "grade": 3,
+    "topic": "schreiben",
+    "title": "Silbentrennung am Zeilenende",
+    "term": 1
+  },
+  {
+    "id": "k3.schreiben.r",
+    "grade": 3,
+    "topic": "schreiben",
+    "title": "r nach einem Selbstlaut",
+    "term": 1
+  },
+  {
+    "id": "k3.schreiben.ie",
+    "grade": 3,
+    "topic": "schreiben",
+    "title": "Wörter mit ie, auch Verbformen",
+    "term": 1
+  },
+  {
+    "id": "k3.schreiben.doppel",
+    "grade": 3,
+    "topic": "schreiben",
+    "title": "Doppelte Mitlaute, tz und ck",
+    "term": 1
+  },
+  {
+    "id": "k3.schreiben.h",
+    "grade": 3,
+    "topic": "schreiben",
+    "title": "Silbentrennendes h",
+    "term": 2
+  },
+  {
+    "id": "k3.schreiben.ableiten",
+    "grade": 3,
+    "topic": "schreiben",
+    "title": "Verlängern und Umlaute ableiten",
+    "term": 2
+  },
+  {
+    "id": "k3.schreiben.nachschlagen",
+    "grade": 3,
+    "topic": "schreiben",
+    "title": "Nachschlagen: ABC und Grundform",
+    "term": 2
+  },
+  {
+    "id": "k3.schreiben.diktat",
+    "grade": 3,
+    "topic": "schreiben",
+    "title": "Satz-Diktat, Lernwörter und Merkwörter",
+    "term": 2
+  },
+  {
+    "id": "k3.lesen.blitz",
+    "grade": 3,
+    "topic": "lesen",
+    "title": "Lange Wörter auf einen Blick",
+    "term": 1
+  },
+  {
+    "id": "k3.lesen.geschichten",
+    "grade": 3,
+    "topic": "lesen",
+    "title": "Geschichten verstehen",
+    "term": 1
+  },
+  {
+    "id": "k3.lesen.sachtexte",
+    "grade": 3,
+    "topic": "lesen",
+    "title": "Sachtexte verstehen",
+    "term": 1
+  },
+  {
+    "id": "k3.lesen.belegen",
+    "grade": 3,
+    "topic": "lesen",
+    "title": "Am Text belegen: Wo steht das?",
+    "term": 2
+  },
+  {
+    "id": "k3.lesen.anleitungen",
+    "grade": 3,
+    "topic": "lesen",
+    "title": "Anleitungen und Rezepte",
+    "term": 2
+  },
+  {
+    "id": "k3.lesen.textarten",
+    "grade": 3,
+    "topic": "lesen",
+    "title": "Textarten erkennen",
+    "term": 2
+  },
+  {
+    "id": "k3.sprache.wortarten",
+    "grade": 3,
+    "topic": "sprache",
+    "title": "Wortarten: Nomen, Verb, Adjektiv, Artikel",
+    "term": 1
+  },
+  {
+    "id": "k3.sprache.steigerung",
+    "grade": 3,
+    "topic": "sprache",
+    "title": "Adjektive steigern",
+    "term": 1
+  },
+  {
+    "id": "k3.sprache.zeitformen",
+    "grade": 3,
+    "topic": "sprache",
+    "title": "Zeitformen: Gegenwart und Vergangenheit",
+    "term": 1
+  },
+  {
+    "id": "k3.sprache.nachsilben",
+    "grade": 3,
+    "topic": "sprache",
+    "title": "Wortbausteine: -ung, -heit, -keit, -ig, -lich",
+    "term": 2
+  },
+  {
+    "id": "k3.sprache.wortfamilie",
+    "grade": 3,
+    "topic": "sprache",
+    "title": "Wortfamilien mit Vokalwechsel",
+    "term": 2
+  },
+  {
+    "id": "k3.sprache.zusammensetzungen",
+    "grade": 3,
+    "topic": "sprache",
+    "title": "Zusammensetzungen und ihr Artikel",
+    "term": 2
+  },
+  {
+    "id": "k3.sprache.satzarten",
+    "grade": 3,
+    "topic": "sprache",
+    "title": "Satzarten und Satzzeichen",
+    "term": 1
+  },
+  {
+    "id": "k3.sprache.satzglieder",
+    "grade": 3,
+    "topic": "sprache",
+    "title": "Umstellprobe: Subjekt und Prädikat",
+    "term": 2
+  },
+  {
+    "id": "k3.sprache.verknuepfen",
+    "grade": 3,
+    "topic": "sprache",
+    "title": "Sätze verknüpfen, Wortfelder",
+    "term": 2
+  },
+  {
+    "id": "k3.englisch.hello",
+    "grade": 3,
+    "topic": "englisch",
+    "title": "Hello! Begrüßen und sich vorstellen",
+    "term": 1
+  },
+  {
+    "id": "k3.englisch.classroom",
+    "grade": 3,
+    "topic": "englisch",
+    "title": "Classroom phrases",
+    "term": 1
+  },
+  {
+    "id": "k3.englisch.farben-zahlen",
+    "grade": 3,
+    "topic": "englisch",
+    "title": "Colours and numbers 1–20",
+    "term": 1
+  },
+  {
+    "id": "k3.englisch.familie",
+    "grade": 3,
+    "topic": "englisch",
+    "title": "My family, pets and animals",
+    "term": 2
+  },
+  {
+    "id": "k3.englisch.schulsachen",
+    "grade": 3,
+    "topic": "englisch",
+    "title": "School things and subjects",
+    "term": 2
+  },
+  {
+    "id": "k3.englisch.lesen",
+    "grade": 3,
+    "topic": "englisch",
+    "title": "Bekannte Wörter lesen",
+    "term": 2
+  },
+  {
+    "id": "k3.messen.geld",
+    "grade": 3,
+    "topic": "messen",
+    "title": "Geld mit Komma",
+    "term": 1
+  },
+  {
+    "id": "k3.messen.laengen",
+    "grade": 3,
+    "topic": "messen",
+    "title": "Längen: mm, cm, m, km",
+    "term": 1
+  },
+  {
+    "id": "k3.messen.gewichte",
+    "grade": 3,
+    "topic": "messen",
+    "title": "Gewichte: g und kg",
+    "term": 2
+  },
+  {
+    "id": "k3.messen.hohlmasse",
+    "grade": 3,
+    "topic": "messen",
+    "title": "Hohlmaße: ml und l",
+    "term": 2
+  },
+  {
+    "id": "k3.messen.brueche",
+    "grade": 3,
+    "topic": "messen",
+    "title": "Brüche bei Größen: ½ l, ¼ kg, ¾ h",
+    "term": 2
+  },
+  {
+    "id": "k3.messen.schaetzen",
+    "grade": 3,
+    "topic": "messen",
+    "title": "Schätzen mit 1 kg, 1 l, 1 km",
+    "term": 1
+  },
+  {
+    "id": "k3.messen.zeit",
+    "grade": 3,
+    "topic": "messen",
+    "title": "Zeit: Sekunden, Minuten, Stunden, Tage",
+    "term": 2
+  },
+  {
+    "id": "k3.formen.winkel",
+    "grade": 3,
+    "topic": "formen",
+    "title": "Rechter Winkel bei Rechteck und Quadrat",
+    "term": 1
+  },
+  {
+    "id": "k3.formen.wuerfel-quader",
+    "grade": 3,
+    "topic": "formen",
+    "title": "Würfel und Quader: Ecken, Kanten, Flächen",
+    "term": 1
+  },
+  {
+    "id": "k3.formen.netze",
+    "grade": 3,
+    "topic": "formen",
+    "title": "Würfelnetze",
+    "term": 2
+  },
+  {
+    "id": "k3.formen.gebaeude",
+    "grade": 3,
+    "topic": "formen",
+    "title": "Würfelgebäude und Baupläne",
+    "term": 2
+  },
+  {
+    "id": "k3.formen.symmetrie",
+    "grade": 3,
+    "topic": "formen",
+    "title": "Achsensymmetrie und Spiegelbild",
+    "term": 1
+  },
+  {
+    "id": "k3.uhr.zeitspannen",
+    "grade": 3,
+    "topic": "uhr",
+    "title": "Zeitspannen mit Minuten",
+    "term": 1
+  },
+  {
+    "id": "k3.rechnen.sachaufgaben",
+    "grade": 3,
+    "topic": "rechnen",
+    "title": "Sachaufgaben mit zwei Schritten",
+    "term": 1
+  },
+  {
+    "id": "k3.rechnen.daten",
+    "grade": 3,
+    "topic": "rechnen",
+    "title": "Tabellen und Säulendiagramme",
+    "term": 2
+  },
+  {
+    "id": "k3.sache.wald",
+    "grade": 3,
+    "topic": "sache",
+    "title": "Lebensraum Wald",
+    "term": 1
+  },
+  {
+    "id": "k3.sache.entwicklung",
+    "grade": 3,
+    "topic": "sache",
+    "title": "Wie Tiere groß werden",
+    "term": 1
+  },
+  {
+    "id": "k3.sache.wolf-hund",
+    "grade": 3,
+    "topic": "sache",
+    "title": "Wolf und Hund",
+    "term": 2
+  },
+  {
+    "id": "k3.sache.essen",
+    "grade": 3,
+    "topic": "sache",
+    "title": "Woher kommt unser Essen?",
+    "term": 2
+  },
+  {
+    "id": "k3.sache.wasser",
+    "grade": 3,
+    "topic": "sache",
+    "title": "Wasser",
+    "term": 1
+  },
+  {
+    "id": "k3.sache.feuer",
+    "grade": 3,
+    "topic": "sache",
+    "title": "Feuer",
+    "term": 2
+  },
+  {
+    "id": "k3.sache.auge",
+    "grade": 3,
+    "topic": "sache",
+    "title": "Das Auge",
+    "term": 1
+  },
+  {
+    "id": "k3.sache.zeit",
+    "grade": 3,
+    "topic": "sache",
+    "title": "Zeit und Zeitleiste",
+    "term": 2
+  },
+  {
+    "id": "k3.formen.ornamente",
+    "grade": 3,
+    "topic": "formen",
+    "title": "Bandornamente fortsetzen",
+    "term": 2
+  },
+  {
+    "id": "k4.rechnen.million",
+    "grade": 4,
+    "topic": "rechnen",
+    "title": "Zahlen bis zur Million: Stellenwerttafel",
+    "term": 1
+  },
+  {
+    "id": "k4.rechnen.strahl",
+    "grade": 4,
+    "topic": "rechnen",
+    "title": "Zahlenstrahl bis zur Million und Runden",
+    "term": 1
+  },
+  {
+    "id": "k4.rechnen.ordnen",
+    "grade": 4,
+    "topic": "rechnen",
+    "title": "Vergleichen und ordnen bis zur Million",
+    "term": 1
+  },
+  {
+    "id": "k4.rechnen.kopfrechnen",
+    "grade": 4,
+    "topic": "rechnen",
+    "title": "Kopfrechnen mit großen Zahlen",
+    "term": 1
+  },
+  {
+    "id": "k4.rechnen.ueberschlag",
+    "grade": 4,
+    "topic": "rechnen",
+    "title": "Überschlag mit Tausendern",
+    "term": 1
+  },
+  {
+    "id": "k4.rechnen.schriftlich-plusminus",
+    "grade": 4,
+    "topic": "rechnen",
+    "title": "Schriftlich plus und minus bis zur Million",
+    "term": 1
+  },
+  {
+    "id": "k4.rechnen.rechenart",
+    "grade": 4,
+    "topic": "rechnen",
+    "title": "Rechenart wählen: Kopf oder schriftlich?",
+    "term": 2
+  },
+  {
+    "id": "k4.rechnen.mal1",
+    "grade": 4,
+    "topic": "rechnen",
+    "title": "Schriftlich multiplizieren mit einer Ziffer",
+    "term": 1
+  },
+  {
+    "id": "k4.rechnen.mal2",
+    "grade": 4,
+    "topic": "rechnen",
+    "title": "Schriftlich multiplizieren mit zwei Ziffern",
+    "term": 2
+  },
+  {
+    "id": "k4.rechnen.geteilt",
+    "grade": 4,
+    "topic": "rechnen",
+    "title": "Schriftlich dividieren, auch mit Rest",
+    "term": 2
+  },
+  {
+    "id": "k4.schreiben.flexion",
+    "grade": 4,
+    "topic": "schreiben",
+    "title": "Gebeugte Wörter im Satz: dem, den, im, zum",
+    "term": 1
+  },
+  {
+    "id": "k4.schreiben.praeteritum",
+    "grade": 4,
+    "topic": "schreiben",
+    "title": "Präteritum richtig schreiben",
+    "term": 1
+  },
+  {
+    "id": "k4.schreiben.ableiten",
+    "grade": 4,
+    "topic": "schreiben",
+    "title": "Umlaut und Verhärtung kombiniert",
+    "term": 1
+  },
+  {
+    "id": "k4.schreiben.wortstamm",
+    "grade": 4,
+    "topic": "schreiben",
+    "title": "Wortstamm und Wortfamilie",
+    "term": 2
+  },
+  {
+    "id": "k4.schreiben.gross",
+    "grade": 4,
+    "topic": "schreiben",
+    "title": "Großschreibung erkennen: das Lesen, etwas Schönes",
+    "term": 2
+  },
+  {
+    "id": "k4.schreiben.merkwoerter",
+    "grade": 4,
+    "topic": "schreiben",
+    "title": "Merkwörter: ß, v, ks, dt, h, aa/ee, ä, i",
+    "term": 1
+  },
+  {
+    "id": "k4.schreiben.diktat",
+    "grade": 4,
+    "topic": "schreiben",
+    "title": "Häufige Wörter und Satz-Diktat",
+    "term": 1
+  },
+  {
+    "id": "k4.sprache.pronomen",
+    "grade": 4,
+    "topic": "sprache",
+    "title": "Pronomen ersetzen Nomen",
+    "term": 1
+  },
+  {
+    "id": "k4.sprache.zeitformen",
+    "grade": 4,
+    "topic": "sprache",
+    "title": "Alle Zeitformen: Präsens, Präteritum, Perfekt, Futur",
+    "term": 1
+  },
+  {
+    "id": "k4.sprache.satzglieder",
+    "grade": 4,
+    "topic": "sprache",
+    "title": "Satzglieder: Subjekt, Prädikat, Ergänzungen, Ort und Zeit",
+    "term": 1
+  },
+  {
+    "id": "k4.sprache.faelle",
+    "grade": 4,
+    "topic": "sprache",
+    "title": "Fälle: Artikel und Nomen ändern sich",
+    "term": 2
+  },
+  {
+    "id": "k4.sprache.rede",
+    "grade": 4,
+    "topic": "sprache",
+    "title": "Wörtliche Rede",
+    "term": 1
+  },
+  {
+    "id": "k4.sprache.bausteine",
+    "grade": 4,
+    "topic": "sprache",
+    "title": "Mehrfach zusammengesetzte Wörter, Wortart ändern",
+    "term": 2
+  },
+  {
+    "id": "k4.sprache.textarten",
+    "grade": 4,
+    "topic": "sprache",
+    "title": "Bericht, Erzählung, Beschreibung",
+    "term": 2
+  },
+  {
+    "id": "k4.lesen.geschichten",
+    "grade": 4,
+    "topic": "lesen",
+    "title": "Längere Geschichten: Figuren und Wendepunkt",
+    "term": 1
+  },
+  {
+    "id": "k4.lesen.sachtexte",
+    "grade": 4,
+    "topic": "lesen",
+    "title": "Sachtexte: Informationen verbinden, Wörter klären",
+    "term": 1
+  },
+  {
+    "id": "k4.lesen.tabellen",
+    "grade": 4,
+    "topic": "lesen",
+    "title": "Fahrpläne und Preislisten",
+    "term": 1
+  },
+  {
+    "id": "k4.lesen.redewendungen",
+    "grade": 4,
+    "topic": "lesen",
+    "title": "Redewendungen und Sprichwörter",
+    "term": 2
+  },
+  {
+    "id": "k4.lesen.nachschlagen",
+    "grade": 4,
+    "topic": "lesen",
+    "title": "Wörter nachschlagen",
+    "term": 1
+  },
+  {
+    "id": "k4.lesen.meldungen",
+    "grade": 4,
+    "topic": "lesen",
+    "title": "Nachricht, Meinung oder Werbung?",
+    "term": 2
+  },
+  {
+    "id": "k4.rechnen.teiler",
+    "grade": 4,
+    "topic": "rechnen",
+    "title": "Teiler, Vielfache und Zahlenmuster",
+    "term": 2
+  },
+  {
+    "id": "k4.rechnen.sachaufgaben",
+    "grade": 4,
+    "topic": "rechnen",
+    "title": "Sachaufgaben mit mehreren Schritten, rückwärts rechnen",
+    "term": 1
+  },
+  {
+    "id": "k4.rechnen.daten",
+    "grade": 4,
+    "topic": "rechnen",
+    "title": "Diagramme, Tabellen und Zufall",
+    "term": 2
+  },
+  {
+    "id": "k4.messen.umwandeln",
+    "grade": 4,
+    "topic": "messen",
+    "title": "Umwandeln in allen Größenbereichen",
+    "term": 1
+  },
+  {
+    "id": "k4.messen.vergleichen",
+    "grade": 4,
+    "topic": "messen",
+    "title": "Größen vergleichen und schätzen",
+    "term": 1
+  },
+  {
+    "id": "k4.messen.preis",
+    "grade": 4,
+    "topic": "messen",
+    "title": "Preis und Menge",
+    "term": 2
+  },
+  {
+    "id": "k4.messen.genau",
+    "grade": 4,
+    "topic": "messen",
+    "title": "Genau rechnen oder überschlagen?",
+    "term": 2
+  },
+  {
+    "id": "k4.uhr.zeitspannen",
+    "grade": 4,
+    "topic": "uhr",
+    "title": "Zeitspannen über Mitternacht und mehrere Tage",
+    "term": 1
+  },
+  {
+    "id": "k4.uhr.fahrplan",
+    "grade": 4,
+    "topic": "uhr",
+    "title": "Fahrpläne lesen",
+    "term": 2
+  },
+  {
+    "id": "k4.formen.massstab",
+    "grade": 4,
+    "topic": "formen",
+    "title": "Vergrößern und verkleinern im Gitter",
+    "term": 1
+  },
+  {
+    "id": "k4.formen.plaene",
+    "grade": 4,
+    "topic": "formen",
+    "title": "Lagepläne und Maßstab",
+    "term": 2
+  },
+  {
+    "id": "k4.formen.kippen",
+    "grade": 4,
+    "topic": "formen",
+    "title": "Würfel kippen",
+    "term": 2
+  },
+  {
+    "id": "k4.formen.parkett",
+    "grade": 4,
+    "topic": "formen",
+    "title": "Parkettierungen und Ornamente",
+    "term": 2
+  },
+  {
+    "id": "k4.englisch.hobbies",
+    "grade": 4,
+    "topic": "englisch",
+    "title": "Hobbies and free time",
+    "term": 1
+  },
+  {
+    "id": "k4.englisch.feste",
+    "grade": 4,
+    "topic": "englisch",
+    "title": "Festivals and birthdays",
+    "term": 1
+  },
+  {
+    "id": "k4.englisch.uhrzeit",
+    "grade": 4,
+    "topic": "englisch",
+    "title": "What's the time?",
+    "term": 1
+  },
+  {
+    "id": "k4.englisch.shopping",
+    "grade": 4,
+    "topic": "englisch",
+    "title": "Shopping: food, clothes, prices",
+    "term": 2
+  },
+  {
+    "id": "k4.englisch.texte",
+    "grade": 4,
+    "topic": "englisch",
+    "title": "Kurze Texte lesen",
+    "term": 2
+  },
+  {
+    "id": "k4.englisch.abschreiben",
+    "grade": 4,
+    "topic": "englisch",
+    "title": "Wörter abschreiben",
+    "term": 2
+  },
+  {
+    "id": "k4.sache.gewaesser",
+    "grade": 4,
+    "topic": "sache",
+    "title": "Lebensraum Gewässer",
+    "term": 1
+  },
+  {
+    "id": "k4.sache.strom",
+    "grade": 4,
+    "topic": "sache",
+    "title": "Strom",
+    "term": 1
+  },
+  {
+    "id": "k4.sache.orientierung",
+    "grade": 4,
+    "topic": "sache",
+    "title": "Orientierung und Karten",
+    "term": 1
+  },
+  {
+    "id": "k4.sache.bayern",
+    "grade": 4,
+    "topic": "sache",
+    "title": "Bayern, Deutschland, Europa",
+    "term": 2
+  },
+  {
+    "id": "k4.sache.radfahren",
+    "grade": 4,
+    "topic": "sache",
+    "title": "Radfahren",
+    "term": 2
+  },
+  {
+    "id": "k4.sache.gemeinde",
+    "grade": 4,
+    "topic": "sache",
+    "title": "Gemeinde und Demokratie",
+    "term": 2
+  },
+  {
+    "id": "k4.sache.erste-hilfe",
+    "grade": 4,
+    "topic": "sache",
+    "title": "Erste Hilfe und Notruf",
+    "term": 1
+  },
+  {
+    "id": "k4.sache.technik",
+    "grade": 4,
+    "topic": "sache",
+    "title": "Technik: Hebel, Zahnrad, Brücke",
+    "term": 2
+  },
+  {
+    "id": "k2.schreiben.schreibschrift",
+    "grade": 2,
+    "topic": "schreiben",
+    "title": "Verbundene Schrift nachspuren",
+    "term": 2
+  },
+  {
+    "id": "k3.schreiben.schreibschrift",
+    "grade": 3,
+    "topic": "schreiben",
+    "title": "Schreibschrift: Wörter und Verbindungen",
+    "term": 1
+  }
+]
